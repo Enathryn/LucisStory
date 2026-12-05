@@ -1,5 +1,6 @@
 ---
 
+import { resolve } from "node:path";
 import ChapterReader from "../../../../components/contentReader.astro";
 import PageInfo from "../../../../components/pageInfo.astro";
 import Data from "../../../../content/about/lucisQuest/whatHerStoryIs-de.json";
@@ -8,7 +9,7 @@ import { navPathRootDe } from "../../../../scripts/navigationRoot";
 import { countWords } from "../../../../scripts/wordCount.ts"; 
 
 const language = "de";
-const filePath = new URL("../../../../content/about/lucisQuest/whatHerStoryIs-de.json", import.meta.url);
+const filePath = resolve(process.cwd(), "src", "content", "about", "lucisQuest", "whatHerStoryIs-de.json");
 const computedWordCount = countWords(Data.Data, language);
 const siteDescription = MetaData.SiteDescription.de;
 const title = MetaData.Title.de;

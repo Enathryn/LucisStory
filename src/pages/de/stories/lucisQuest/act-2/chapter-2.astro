@@ -1,5 +1,6 @@
 ---
 
+import { resolve } from "node:path";
 import ChapterReader from "../../../../../components/contentReader.astro";
 import PageInfo from "../../../../../components/pageInfo.astro";
 import Data from "../../../../../content/stories/lucisQuest/act-2/chapter-2-de.json";
@@ -13,7 +14,7 @@ import { getStoryTitle } from "../../../../../scripts/headingGatherer.ts";
 import { getOtherHeading } from "../../../../../scripts/headingGatherer.ts";
 
 const language = "de";
-const filePath = new URL("../../../../../content/stories/lucisQuest/act-2/chapter-2-de.json", import.meta.url);
+const filePath = resolve(process.cwd(), "src", "content", "stories", "lucisQuest", "act-2", "chapter-2-de.json");
 const computedWordCount = countWords(Data.Data, language);
 const siteDescription = MetaData.SiteDescription.de;
 const title = MetaData.Title.de;

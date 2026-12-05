@@ -1,5 +1,6 @@
 ---
 
+import { resolve } from "node:path";
 import ChapterReader from "../../components/contentReader.astro";
 import PageInfo from "../../components/pageInfo.astro";
 import Data from "../../content/contact-en.json";
@@ -9,7 +10,7 @@ import { countWords } from "../../scripts/wordCount.ts";
 import { getOtherHeading } from "../../scripts/headingGatherer.ts";
 
 const language = "en";
-const filePath = new URL("../../content/contact-en.json", import.meta.url);
+const filePath = resolve(process.cwd(), "src", "content", "contact-en.json");
 const computedWordCount = countWords(Data.Data, language);
 const siteDescription = MetaData.SiteDescription.en;
 const title = MetaData.Title.en;
