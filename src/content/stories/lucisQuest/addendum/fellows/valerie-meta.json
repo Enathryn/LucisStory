@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Valerie",
+        "de": "Lucis Suche - Addendum - Valerie"
+    },
+    "Keywords": {
+        "en": ["Valerie", "Supporting Character", "Bitterroot Academy", "Enchanted Dreams", "Friendship", "Encounter", "Reunion", "Mountains", "Humility", "Naturalness", "Modesty", "Popularity", "Self-Confidence", "Kindness", "Authenticity", "Memories", "Longing", "Small-Town Life", "Coming of Age", "Insecurity", "Trust", "Admiration", "Connection", "Character Portrait", "Transience"],
+        "de": ["Valerie", "Nebenfigur", "Bitterroot Academy", "Enchanted Dreams", "Freundschaft", "Begegnung", "Wiedersehen", "Berge", "Bescheidenheit", "Natürlichkeit", "Demut", "Beliebtheit", "Selbstbewusstsein", "Freundlichkeit", "Authentizität", "Erinnerungen", "Sehnsucht", "kleine Welt", "Erwachsenwerden", "Unsicherheit", "Vertrauen", "Bewunderung", "Verbundenheit", "Charakterporträt", "Vergänglichkeit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Valerie, who enjoyed a great deal of respect not only at Bitterroot Academy, and discover that it was for entirely different qualities that Luci always cherished her.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Valerie, die nicht nur an der Bitterroot Academy ein hohes Ansehen genoss, und erfahre, dass Luci sie doch immer für ganz andere Eigenarten zu schätzen wusste."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Valerie Scott",
+            "description": "Had fate, or perhaps a fortunate coincidence, not brought them together beforehand, Valerie would likely never have stood out to Luci at Bitterroot Academy. Like everyone else, Luci would have known who this widely admired young woman was, but she would never have learned that it is indeed possible to be respected and held in high regard without ever growing proud of it."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Valerie Scott",
+            "description": "Hätte sie das Schicksal oder ein glücklicher Zufall nicht bereits vorher zusammengeführt, wäre ihr Valerie an der Bitterroot Academy wohl kaum aufgefallen. Wie jeder andere hätte Luci gewusst, wer diese allseits beliebte junge Frau ist, doch sie hätte nie erfahren, dass es tatsächlich möglich ist, angesehen zu sein und respektiert zu werden, ohne sich etwas darauf einzubilden."
+        }
+    }
+}

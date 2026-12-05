@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 3: Lonely Guardians",
+        "de": "Lucis Suche - Akt 2 - Kapitel 3: Einsame Wächter"
+    },
+    "Keywords": {
+        "en": ["Lonely Guardians", "Luci", "Lara", "Friendship", "Trust", "Cascadia Bay", "Apartment", "Nerd Culture", "Coming of Age", "Trauma", "Loss", "Hope", "Fantasy Story", "Dragons", "Rilmíriel", "Enathryn", "AmlugTirn", "Drawings", "Music", "House of the Rising Sun", "Past", "Self-Discovery", "Emotional Healing", "Grief", "Memories", "Graphic Novel", "Art", "Loneliness", "Bond"],
+        "de": ["Einsame Wächter", "Luci", "Lara", "Freundschaft", "Vertrauen", "Cascadia Bay", "Apartment", "Nerd Culture", "Coming of Age", "Trauma", "Verlust", "Hoffnung", "Fantasygeschichte", "Drachen", "Rilmíriel", "Enathryn", "AmlugTirn", "Zeichnungen", "Musik", "House of the Rising Sun", "Vergangenheit", "Selbstfindung", "Emotionale Heilung", "Trauer", "Erinnerungen", "Graphic Novel", "Kunst", "Einsamkeit", "Bindung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Lara for a little while, but also hear the tale of a lonely dragon and a young elf, who have far more in common than it might seem at first glance.",
+        "de": "Begleite Luci und Lara ein kleines Stück, erfahre vor allem aber auch von einem einsamen Drachen und einer jungen Elfe, die sich viel ähnlicher sind, als es auf den ersten Blick scheinen mag."
+    },
+    "Characters": ["frank", "lara2", "luci", "mary", "missesCole", "timothy"],
+    "Places": ["cascadiaBay", "lucisParentsHouse", "lucisHome", "nerdCulture"]
+}

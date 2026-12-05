@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 21: Familiarity in the Unknown",
+        "de": "Lucis Suche - Akt 4 - Kapitel 21: Vertrautheit im Unbekannten"
+    },
+    "Keywords": {
+        "en": ["Bitterroot Academy", "Cascadia Bay", "College", "Beginning College", "Orientation Week", "Friendship", "Luci", "Kathy", "Jazzy", "Esther", "Art", "Literature", "Campus Life", "New Beginnings", "Self-Discovery", "Student Housing"],
+        "de": ["Bitterroot Academy", "Cascadia Bay", "College", "Studienbeginn", "Orientierungsveranstaltung", "Freundschaft", "Luci", "Kathy", "Jazzy", "Esther", "Kunst", "Literatur", "Campusleben", "Neuanfang", "Selbstfindung", "Student Housing"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Kathy for a little while as they become part of the Bitterroot community, forge a new friendship, and rediscover an old one.",
+        "de": "Begleite Luci und Kathy ein kleines Stück, während sie Teil der Bitterroot werden, eine neue Freundschaft knüpfen und eine alte wiederfinden."
+    },
+    "Characters": ["principalBlack", "esther", "greg", "jasmin", "kathy", "lara2", "luci", "missLao", "missesKryll"],
+    "Places": ["bitterroot", "dormAtBitterroot", "cascadiaBay", "chinook", "enchantedDreams", "stanleyHall"]
+}

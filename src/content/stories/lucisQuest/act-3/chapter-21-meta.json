@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 21: In Secret",
+        "de": "Lucis Suche - Akt 3 - Kapitel 21: Im Geheimen"
+    },
+    "Keywords": {
+        "en": ["In Secret", "Luci", "Lara", "Ashley Finley", "Kathy Villars", "Fiona", "Joshua Thornton", "Mr. Thornton", "Cascadia Bay", "Oceanside", "Cherry Hill Way", "Portland", "Bitterroot Academy", "Road Trip", "Friendship", "Love", "Trust", "Past", "Family Secret", "Memories", "Grief", "Loss", "Self-Discovery", "Coming of Age", "Mental Health", "Adventure", "Break-In", "Ninja Girls", "Identity", "Secret Journey", "Toyota Celica", "Oregon Wilderness", "Wilson River Highway", "Family Conflict", "Hope", "Healing", "A Change of Perspective"],
+        "de": ["Im Geheimen", "Luci", "Lara", "Ashley Finley", "Kathy Villars", "Fiona", "Joshua Thornton", "Mr. Thornton", "Cascadia Bay", "Oceanside", "Cherry Hill Way", "Portland", "Bitterroot Academy", "Roadtrip", "Freundschaft", "Liebe", "Vertrauen", "Vergangenheit", "Familiengeheimnis", "Erinnerungen", "Trauer", "Verlust", "Selbstfindung", "Coming of Age", "Mentale Gesundheit", "Abenteuer", "Einbruch", "Ninja-Girls", "Identität", "Geheime Reise", "Toyota Celica", "Natur Oregon", "Wilson River Highway", "Familienkonflikte", "Hoffnung", "Heilung", "Perspektivwechsel"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Lara for a little while through dubious deeds and grand adventures, as an unexpected secret comes to light and sinister schemes are finally uncovered.",
+        "de": "Begleite Luci und Lara ein kleines Stück zu zwielichtigen Taten und großen Abenteuern, während ein unerwartetes Geheimnis ans Licht kommt und finstere Machenschaften aufgedeckt werden."
+    },
+    "Characters": ["ashley", "fiona", "frank", "kathy", "lara2", "luci", "lucisMother", "lucisFather", "mary"],
+    "Places": ["cascadiaBay", "lucisParentsHouse", "lucisHome"]
+}

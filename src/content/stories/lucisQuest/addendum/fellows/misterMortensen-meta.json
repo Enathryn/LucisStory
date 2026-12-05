@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mr. Mortensen",
+        "de": "Lucis Suche - Addendum - Mr. Mortensen"
+    },
+    "Keywords": {
+        "en": ["Mr. Mortensen", "Attorney", "Legal Counsel", "Tris's Family", "Seattle", "Court Proceedings", "Past", "Luci", "Distance", "Prejudice", "Success", "Prestige", "Prosperity", "Emotions", "Expensive Suits", "Authority", "Distrust", "Character Description", "Social Criticism", "Self-Reflection"],
+        "de": ["Mr. Mortensen", "Rechtsanwalt", "Rechtsbeistand", "Tris Familie", "Seattle", "Gerichtsverfahren", "Vergangenheit", "Luci", "Distanz", "Vorurteile", "Erfolg", "Prestige", "Wohlstand", "Emotionen", "Teure Anzüge", "Autorität", "Misstrauen", "Charakterbeschreibung", "Gesellschaftskritik", "Selbstreflexion"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mr. Mortensen, an attorney from Seattle, and discover, above all, why she always felt so deeply uncomfortable in his presence.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mr. Mortensen, einem Anwalt aus Seattle, und erfahre doch vor allem, warum sie sich in seiner Gegenwart so unwohl gefühlt hat."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Patrick David Mortensen",
+            "description": "To Luci, Mr. Mortensen was nothing more than the Conrads’ legal counsel. Though he was undoubtedly much more than that, she always saw him as a missed opportunity."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Patrick David Mortensen",
+            "description": "Für Luci war Mr. Mortensen nur der Rechtsbeistand der Familie Conrad. Obwohl er sicher auch viel mehr gewesen ist, hat sie in ihm stets nur eine vertane Chance gesehen."
+        }
+    }
+}

@@ -1,0 +1,158 @@
+---
+import { ClientRouter } from "astro:transitions";
+
+import MenuBar from "../components/menuBar.astro";
+import NavigationDe from "../components/navigation.astro";
+import Footer from "../components/footer.astro";
+
+import '../styles/fonts.css';
+import '../styles/main.css';
+
+import '../styles/mainContainer.css';
+import '../styles/selectorsAndButtons.css';
+import '../styles/mobileLayout.css';
+import '../styles/story.css';
+import '../styles/diary.css';
+import '../styles/navMenu.css';
+
+const {title, description, navPath, language, schema} = Astro.props;
+
+const domainName = Astro.site ? Astro.site.origin : '';
+const pathName = Astro.url.pathname;
+const segments = pathName.split('/');
+
+const deSegments = [...segments];
+deSegments[1] = 'de';
+const dePath = deSegments.join('/');
+
+const enSegments = [...segments];
+enSegments[1] = 'en';
+const enPath = enSegments.join('/');
+
+const deUrl = `${domainName}${dePath}`;
+const enUrl = `${domainName}${enPath}`;
+
+// test with googles Rich Results Test 
+
+---
+
+<!DOCTYPE html>
+<html lang={language}>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="Content-Language" content={language}>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta property="og:type" content="book">
+    <meta property="og:title" content={title}>
+    <meta property="book:author" content={language === 'en' ? "https://lucisstory.com/en/about/aboutMe" : "https://lucisstory.com/de/about/aboutMe"}>
+    <meta property="book:release_date" content="2026-12-31">
+    <meta property="og:site_name" content="Luci's Story">
+    <meta property="og:description" content={description}>
+    <meta property="og:url" content={language === 'en' ? enUrl : deUrl}>
+    <meta property="og:image" content="https://lucisstory.com/assets/images/banner.jpg">
+    <meta property="og:image:width" content="1023">
+    <meta property="og:image:height" content="537">    
+    <meta property="og:locale" content={language}>
+
+    <meta name="twitter:title" content={title}>
+    <meta name="twitter:description" content={description}>
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://lucisstory.com/assets/images/banner.jpg">
+
+    <title>{title}</title>
+    <meta name="description" content={description}>
+
+    {language !== 'de' && <link rel="alternate" hreflang="de" href={deUrl} />}
+    {language !== 'en' && <link rel="alternate" hreflang="en" href={enUrl} />}
+
+    <ClientRouter />
+    
+    <slot name="schema" />
+    <slot name="head" />
+
+</head>
+
+<body>
+    
+    <MenuBar transition:persist />
+
+    <div id="outerContainer">
+
+        <div id="nav-menu-area" transition:persist>
+            <NavigationDe lang={language} />
+        </div>
+
+        <div id="outerStoryContainer">
+
+            <div id="story-title">
+                <span class="horizontalScrolling" id="story-title-path" set:html={navPath}></span>
+            </div>
+
+            <main id="story-area">
+                
+                <button id="prevHighlightedParagraph-btn">
+                    <img id="prevHighlightedParagraph-btn-img" src="/assets/images/ArrowUp(bright).png" alt="prev Highlighted Paragraph" />
+                </button>
+                <slot />
+                <button id="nextHighlightedParagraph-btn">
+                    <img id="nextHighlightedParagraph-btn-img" src="/assets/images/ArrowDown(bright).png" alt="next Highlighted Paragraph" />
+                </button>
+                
+            </main>
+
+        </div>
+
+        <aside id="diary-area">
+
+        </aside>
+
+    </div>
+
+    <Footer language={language} transition:persist />
+
+    <button id="menu-btn" class="menu-btn" transition:persist>
+        <img id="menu-btn-img" src="/assets/images/MenuIcon(bright).png" alt="Menu" />
+    </button>
+
+    <button id="diary-btn" class="diary-btn" transition:persist>
+        <img id="diary-btn-img" src="/assets/images/DiaryIcon(bright).png" alt="Journey Diary" />
+    </button>
+
+
+    
+    <script is:inline>
+
+        function loadSettingsWithoutAnimation() {
+            try {
+                document.documentElement.classList.add('no-transition');
+
+                const saved = JSON.parse(localStorage.getItem('userSettings') || '{}');
+                if (saved !== '{}') {
+                    if (saved.theme === 'dark') {
+                        document.body.classList.add('dark');
+                    }
+                    document.documentElement.style.fontSize = saved.fontSize;
+                }
+
+                requestAnimationFrame(() => {
+                    document.documentElement.classList.remove('no-transition');
+                });
+            } catch (e) {}
+        }
+
+        // 1. Apply immediately on initial hard load
+        loadSettingsWithoutAnimation();
+
+        // 2. Apply immediately during View Transitions BEFORE the new page paints
+        document.addEventListener('astro:before-swap', (ev) => {
+            loadSettingsWithoutAnimation();
+        });
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 8: Busy Little Bees",
+        "de": "Lucis Suche - Akt 2 - Kapitel 8: Fleißige Bienchen"
+    },
+    "Keywords": {
+        "en": ["Busy Little Bees", "Luci", "Lara", "Kathy Villars", "Cascadia Bay", "Friendship", "Music", "Violin", "Guitar", "Video Games", "World of Warcraft", "Fallout: New Vegas", "Creativity", "Project Work", "PowerPoint", "Photoshop", "School", "Togetherness", "Trust", "CCO", "Kristine", "Enchanted Dreams", "Self-Doubt", "Hope", "Coming of Age", "Artistic Growth", "Cooking Together", "Learning", "Cloverdale", "Black Attic", "Anxiety About the Future", "Relationships", "Cascadia"],
+        "de": ["Fleißige Bienchen", "Luci", "Lara", "Kathy Villars", "Cascadia Bay", "Freundschaft", "Musik", "Geige", "Gitarre", "Videospiele", "World of Warcraft", "Fallout New Vegas", "Kreativität", "Projektarbeit", "PowerPoint", "Photoshop", "Schule", "Zusammenhalt", "Vertrauen", "CCO", "Kristine", "Enchanted Dreams", "Selbstzweifel", "Hoffnung", "Coming of Age", "Künstlerische Entwicklung", "Gemeinsames Kochen", "Lernen", "Cloverdale", "Black Attic", "Zukunftsängste", "Beziehungen", "Cascadia"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness how she finds herself needed, while at the same time guiding Kathy a little deeper into the world where Luci so often hides from other people and from reality itself.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie sie gebraucht wird und Kathy gleichzeitig etwas mehr in die Welt geleitet, in der sich Luci oft vor den Menschen und der Wirklichkeit versteckt."
+    },
+    "Characters": ["dakota", "kathy", "kristine", "lara2", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "sky"],
+    "Places": ["blackAttic", "enchantedDreams", "lucisHome"]
+}

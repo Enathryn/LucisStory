@@ -1,0 +1,40 @@
+---
+
+import ChapterReader from "../../components/contentReader.astro";
+import PageInfo from "../../components/pageInfo.astro";
+import Data from "../../content/root-en.json";
+import MetaData from "../../content/root-meta.json";
+import { navPathRootEn } from "../../scripts/navigationRoot";
+import { countWords } from "../../scripts/wordCount.ts"; 
+
+const language = "en";
+const filePath = new URL("../../content/root-en.json", import.meta.url);
+const computedWordCount = countWords(Data.Data, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+
+---
+
+<ChapterReader 
+  contentID="root"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn}
+  language={language}
+  paragraphs={Data.Data}
+  kind="root"
+>
+
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/" lang={language}>
+  Accompanying Luci on her quest for reality.
+</a></p>
+<p class="pageBottomLink"><a href="/en/about/" lang={language}>
+  First, learn more about the project.
+</a></p>
+<p class="pageBottomLink"><a href="/en/about/englishTranslation/" lang={language}>
+  Read the notes on the English translation.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={0}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

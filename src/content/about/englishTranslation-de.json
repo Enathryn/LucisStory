@@ -1,0 +1,37 @@
+{
+    "lang": "de",
+    "type": "About",
+    "identifier": "englishTranslation",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Hinweise zur englischen Übersetzung"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Auch wenn Luci an der Westküste der Vereinigten Staaten zu Hause ist und gar kein Deutsch spricht, hat sie ihre Geschichte in eben dieser Sprache niedergeschrieben – Sachen gibt’s. Gern hätte ich sie professionell in die englische Sprache – oder andere – übersetzen lassen. Das ist mir finanziell jedoch nicht möglich. Da meine Englischkenntnisse dieser Unternehmung aber auch nicht genügen, habe ich auf den Einsatz von generativen KI-Tools zurückgreifen müssen."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Obwohl ich versucht habe und damit noch eine ganze Weile beschäftigt sein werde, die gröbsten Unstimmigkeiten zu beseitigen, ist das Endergebnis sicher nicht, was sie sich gewünscht hätte. Um mehr Menschen die Möglichkeit zu geben, sie auf ihrer Reise zu begleiten, habe ich mich trotzdem dazu entschlossen, auch diese Variante der Geschichte zur Verfügung zu stellen und sie fortlaufend – soweit es meine Fähigkeiten erlauben – zu überarbeiten. Für Anregungen, Anmerkungen oder dergleichen bin ich stets offen."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Ich hoffe sehr, dass du Lucis Geschichte dennoch genießen kannst und sie dir vielleicht auch in dieser Weise eine kleine Bereicherung ist."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Sollte jemand eine eigene Übersetzung anfertigen und zur Verfügung stellen wollen, würde ich sie liebend gern hier präsentieren."
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 10: Cause and Effect",
+        "de": "Lucis Suche - Akt 2 - Kapitel 10: Ursache und Wirkung"
+    },
+    "Keywords": {
+        "en": ["Cause and Effect", "Luci", "Lara", "Cascadia Bay", "Black Attic", "Cascadian Ghosts", "Kristine", "CCO", "Enchanted Dreams", "Liv", "Ashley Finley", "First Love", "Friendship", "Coming of Age", "Self-Discovery", "Concert", "Youth Culture", "Punk Rock", "Mental Health", "Therapy", "Panic Attack", "Healing", "Hope", "Relationship", "Queer Love", "Trust", "New Beginnings", "Art", "Bitterroot Academy", "Cyberbullying", "Tris", "Personal Growth", "Cascadia"],
+        "de": ["Ursache und Wirkung", "Luci", "Lara", "Cascadia Bay", "Black Attic", "Cascadian Ghosts", "Kristine", "CCO", "Enchanted Dreams", "Liv", "Ashley Finley", "erste Liebe", "Freundschaft", "Coming of Age", "Selbstfindung", "Konzert", "Jugendkultur", "Punkrock", "Mental Health", "Therapie", "Panikattacke", "Heilung", "Hoffnung", "Beziehung", "Queere Liebe", "Vertrauen", "Neuanfang", "Kunst", "Bitterroot Academy", "Cybermobbing", "Tris", "Persönliches Wachstum", "Cascadia"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Lara for a little while during a special evening, before Luci is finally forced to pay the price for neglecting both herself and her physical needs for far too long.",
+        "de": "Begleite Luci und Lara ein kleines Stück während eines besonderen Abends, bevor Luci doch noch den Preis dafür bezahlen muss, sich und ihr körperlichen Bedürfnisse so lange vernachlässigt zu haben."
+    },
+    "Characters": ["ashley", "dakota", "kathy", "kristine", "lara2", "liv", "luci", "lucisMother", "lucisFather", "misterThornton", "sky"],
+    "Places": ["bitterroot", "blackAttic", "cascadiaBay", "enchantedDreams", "harbor", "larasOldHome", "lucisHome"]
+}

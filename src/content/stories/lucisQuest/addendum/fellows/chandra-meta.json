@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Chandra",
+        "de": "Lucis Suche - Addendum - Chandra"
+    },
+    "Keywords": {
+        "en": ["Chandra", "Luci", "Supporting Character", "Friendly First Impression", "Missed Connection", "Konny", "Married Couple", "Friendship", "Admiration", "Physical Description", "Undercut", "Ponytail", "Dark Brown Eyes", "Black Hair", "Colorful Fashion Style", "Indian Heritage", "Identity", "Cultural Background", "Togetherness", "Relationships", "Character Portrait", "Memories", "Unfulfilled Acquaintance", "Likeable Person", "Fictional Character"],
+        "de": ["Chandra", "Luci", "Nebenfigur", "freundlicher Eindruck", "verpasste Bekanntschaft", "Konny", "Ehepaar", "Freundschaft", "Bewunderung", "äußere Beschreibung", "Undercut", "Pferdeschwanz", "dunkelbraune Augen", "schwarze Haare", "farbenfroher Kleidungsstil", "Indische Wurzeln", "Identität", "Herkunft", "Zusammenhalt", "Beziehungen", "Charakterporträt", "Erinnerungen", "unerfüllte Bekanntschaft", "sympathische Person", "Romanfigur"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Chandra, but discover first and foremost that while Luci usually kept her distance from other people, there were a few she would have genuinely liked to know better.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Chandra, erfahre aber vor allem, dass Luci zwar meist Abstand von den Menschen hielt, einige aber doch gern besser kennengelernt hätte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Chandra Bridges",
+            "description": "Although Chandra was never much more to Luci than the apparently devoted and loving woman at Konny’s side, and although their paths crossed far too rarely, Luci never forgot her."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Chandra Bridges",
+            "description": "Obwohl Chandra für Luci nie viel mehr gewesen ist als die offenbar sehr treue und liebe Frau an Konnys Seite, obschon ihre Wege sie nur viel zu selten zusammengebracht haben, hat Luci sie doch nie vergessen."
+        }
+    }
+}

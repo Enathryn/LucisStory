@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - The Enchanted Dreams",
+        "de": "Lucis Suche - Addendum - Das Enchanted Dreams"
+    },
+    "Keywords": {
+        "en": ["Enchanted Dreams", "Café", "Art Gallery", "Lake Adeline", "Cascadia", "Forest", "Culture", "Art", "Young Artists", "Exhibitions", "Hidden Gem", "Winding House", "Wood and Natural Stone", "Cozy Atmosphere", "Books", "Music", "Readings", "Discussions", "Community", "Tolerance", "Open-Mindedness", "Curiosity", "Liv", "Utopia", "Creativity", "Inspiration", "Meeting Place", "Support for Artists", "Alternative Culture", "Personal Growth"],
+        "de": ["Enchanted Dreams", "Café", "Kunstgalerie", "Lake Adeline", "Cascadia", "Wald", "Kultur", "Kunst", "junge Künstler", "Ausstellungen", "verstecktes Juwel", "verwinkeltes Haus", "Holz und Naturstein", "gemütliche Atmosphäre", "Bücher", "Musik", "Lesungen", "Diskussionen", "Gemeinschaft", "Toleranz", "Offenheit", "Neugier", "Liv", "Utopie", "Kreativität", "Inspiration", "Begegnungsort", "Künstlerförderung", "Alternative Kultur", "Persönliche Entwicklung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Enchanted Dreams, a place that appears to be a café at first glance, a gallery at second, but ultimately feels far more like a second home for those searching for a family of their own.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zum Enchanted Dreams, das auf den ersten Blick ein Café, auf den zweiten eine Galerie und am Ende doch eher wie ein zweites Zuhause ist für alle, die auf der Suche nach Familie sind."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "The Enchanted Dreams",
+            "description": "Located on the shores of Lake Adeline, Enchanted Dreams is an intimate arts café that strives to be a place of connection, conversation, and community. Run by Liv, it hosts readings, discussions, concerts, and a wide variety of exhibitions. Its mission is to support emerging and lesser-known artists, with each event often carrying a meaningful social message or offering something thoughtful and enlightening to those who attend."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Das Enchanted Dreams",
+            "description": "Gelegen am Lake Adeline ist das Enchanted Dreams ein familiäres Kunst-Café, das vor allem auch ein Ort der Begegnung und des Austausches sein möchte. Geführt von Liv bietet es Lesungen, Diskussionen, aber auch Konzerte und eben vielfältige Ausstellungen, wobei vor allem kleinere, unbekannte Künstler gefördert werden sollen und oft etwas gesellschaftlich Relevantes oder Lehrreiches mitschwingt."
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 20: Worlds of Knowledge",
+        "de": "Lucis Suche - Akt 3 - Kapitel 20: Welten des Wissens"
+    },
+    "Keywords": {
+        "en": ["Worlds of Knowledge", "Luci", "Lara", "Kathy", "Ashley", "Kristine", "Bitterroot Academy", "GED", "Education", "College", "Art", "Knowledge", "Self-Doubt", "Personal Growth", "Mental Health", "Friendship", "Love", "Future", "Learning", "Mathematics", "Curiosity", "Democracy", "Politics", "Society", "Cascadia Bay", "Enchanted Dreams", "Batman", "Cassandra Cain", "Coming of Age", "Hope"],
+        "de": ["Welten des Wissens", "Luci", "Lara", "Kathy", "Ashley", "Kristine", "Bitterroot Academy", "GED", "Bildung", "College", "Kunst", "Wissen", "Selbstzweifel", "Persönliche Entwicklung", "Mentale Gesundheit", "Freundschaft", "Liebe", "Zukunft", "Lernen", "Mathematik", "Neugier", "Demokratie", "Politik", "Gesellschaft", "Cascadia Bay", "Enchanted Dreams", "Batman", "Cassandra Cain", "Coming of Age", "Hoffnung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she dreams a familiar dream and finds herself faced with a difficult decision, only to be given, in the end, something she can still hold on to.",
+        "de": "Begleite Luci ein kleines Stück, während sie einen vertrauten Traum träumt und eine schwierige Entscheidung zu treffen hat, bevor ihr doch noch etwas geschenkt wird, an dem sie sich festhalten kann."
+    },
+    "Characters": ["ashley", "esther", "joshua", "kathy", "kristine", "lara2", "luci", "lucisGrandparents", "lucisFather", "misterThornton", "tris"],
+    "Places": ["bitterroot", "chinook", "enchantedDreams", "lucisHome"]
+}

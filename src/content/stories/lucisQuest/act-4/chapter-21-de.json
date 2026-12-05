@@ -1,0 +1,1364 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "act": 4,
+    "chapter": 21,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Kapitel 21: Vertrautheit im Unbekannten"
+        },
+        {
+            "styles": [
+                "establisher"
+            ],
+            "de": "Mittwoch, 10. September 2014 09:39<br>Cascadia Bay, 51 Main Street, Bitterroot Academy<br>Lucis Erinnerungen"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Verspielt und doch mit stoischer Ruhe fuhr mir ein aufgeweckter Wind durchs Haar, während ich eine kleine Weile bereits auf den breiten Stufen saß, die zu der einfachen und doch ziemlich beeindruckenden Treppe gehörten, die von der ebenfalls recht breiten und oft etwas verloren wirkenden Straße hinauf zu der weitläufigen Grünanlage führte, die ganz zauberhaft vor dem Hauptgebäude der Bitterroot Academy dalag. Die Musik, die nur ich zu hören vermochte, verstärkte das Gefühl, von ihm getragen zu werden, sogar noch etwas."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Obwohl ich kein Problem damit hatte, auf dem Boden zu sitzen, tat ich es eher selten. Das lag wahrscheinlich auch daran, dass ich gar nicht so oft auf jemanden warten musste. Damals fühlte es sich aber nur deshalb etwas merkwürdig an, weil ich meine Beine in einer etwas ungewohnten Position hatte anwinkeln müssen. Grund dafür waren wiederum die Kleider, die ich trug, doch daran dachte ich damals schon gar nicht mehr."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Da war ganz schön was los in beiden Richtungen die Straße entlang, die sich ansonsten eher ruhig zeigte, da es keinen Grund gab, von der Stadt in die Berge zu fahren, wenn man nicht vorhatte, die Bitterroot zu besuchen. Nachdem ich eine kleine Weile ein paar Jungs auf der anderen Straßenseite beim Footballspielen zugesehen und mich gefragt hatte, ob Kathy sich vielleicht hin und wieder ein Spiel anschauen würde, musste ich mir doch eingestehen, dass ich dafür nicht zu begeistern war."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Es war ein wirklich schöner Tag. Es war nicht zu warm, aber auch nicht kalt. Man hätte vielleicht bemängeln können, dass es etwas wolkig und recht windig war, doch das hatte mich nie gestört. Ich mochte es sogar ganz gern. So wanderten meine Augen auch schnell wieder nach oben, wo ich weiße und einige gräulich blaue, aber hier und da auch eine wirklich dunkle Wolke beobachtete, die aufgeregt über mich hinwegeilten und immer ganz anders zu sein schienen, wenn ich für einen kurzen Augenblick eher gedanklichen Wolken gefolgt war oder mich wieder etwas dem Buch in meinen Händen gewidmet hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Meine erste Nacht an der Bitterroot war… nicht unbedingt erholsam gewesen. Ich war ständig aufgewacht und hatte wirklich merkwürdiges Zeug geträumt. Es waren Träume von der Sorte gewesen, die dich sehr verstören, obwohl du dich, schon bevor du richtig wach bist, nicht mehr an sie erinnerst. Obwohl du sie dann schon kaum mehr greifen kannst. Vielleicht macht gerade das aber auch das Problem. Trotzdem hatten sie mich nicht losgelassen. Und das Schlimme war gewesen: Hatte ich mich wieder beruhigt und war nach einigen Minuten erneut eingeschlafen, hatten sie einfach von Neuem begonnen. Es waren sicher aber auch all die Geräusche gewesen und dass sich alles anders angefühlt hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Obwohl diese erste Nacht nun schon etwas hinter mir lag und die folgenden auch nicht mehr so schlimm gewesen waren, hatte ich mich noch nicht richtig eingewöhnen können. Neben der latenten Unruhe fühlte ich mich vor allem sehr unwohl, wenn es um das Benutzen der Waschräume ging. Obwohl ich lange darüber nachgedacht hatte, war mir kein anderer Weg eingefallen, um damit umzugehen, als nur zu hoffen, dass niemand kommen würde, während ich mich so sehr beeilte, wie ich konnte. Wirklich schön war das nicht und ich hoffte sehr, dass ich mich noch daran gewöhnen würde, große Hoffnung hatte ich jedoch nicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Am Wochenende hatte ich mich jedoch gut ablenken können, denn ich hatte viel Zeit damit verbracht, mein Zimmer ein wenig mehr einzurichten. Das hatte ich auch getan, weil ich mich nicht wirklich rausgetraut hatte. Ich hatte es zwar ins Enchanted Dreams geschafft, war danach aber schnell wieder in meinem Zimmer verschwunden, nachdem ich auf dem Weg über den Campus und durch das Wohnheim niemanden angesehen hatte. Am Montag wollte ich aber nicht mehr so sein, also hatte ich mir etwas Musik geschnappt und den Campus erkundet. Es war wirklich aufregend, denn es gab so viel zu entdecken. Leider vermutete ich, dass ich vieles, das die Bitterroot zu bieten hatte, nie erleben würde, da ich fürchtete, mich nicht dazu überwinden zu können, mich mit anderen zusammenzutun. Das waren unheimlich bedrückende Gedanken, die – wie sie das immer taten – nur dazu führten, dass ich mich selbst und meine Unzulänglichkeiten weniger und weniger mochte, doch neu war das alles ja leider nicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Vielleicht war ich auch deshalb eine ganze Weile in den Bibliotheken gewesen und am Ende hatte ich mir sogar ein Buch über Theorienbildung in Kunst und Kultur ausgeliehen. Es war wirklich interessant, wenn auch recht schwer zu verstehen, und erklärte, wie in diesen Bereichen theoretische Grundlagen und Ansätze erarbeitet werden sollten, die wiederum zur Einordnung, Deutung und Kritik der jeweiligen in ihnen zu findenden Gegenständen herangezogen werden können. Das war gar nicht so trocken und langweilig, wie es vielleicht klingen mag, da es deutlich machte, wie wichtig es ist, etwa ein Kunstwerk immer auch in seinem sozialen Umfeld und den historischen Bedingungen zu sehen. Das war zumindest, was ich damals bereits mitgenommen hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Weil ich das Quietschen des an dem etwas einsam wirkenden Schild haltenden Busses dann sogar unter meiner Musik klar hören konnte, verabschiedete ich mich stumm vorerst von all den Wölkchen und beobachtete versucht unauffällig all die Menschen, die aus ihm ausstiegen. Es war nicht der erste gewesen und immer wieder hatten auch Autos entlang der Straße gehalten, denn – so viel hatte ich bereits herausfinden können – aufgrund des oft felsigen Geländes rund um den Campus gab es nur wenig Stellplätze. Da lag zwar ein kleiner Parkplatz zwischen den dichten Bäumen nördlich von ihm, wo auch mein kleiner Flitzer einen Platz gefunden hatte, doch ansonsten konnte man nur an der Straße parken, was jedoch in weiten Teilen – auch wenn es kaum jemand zu interessieren schien – verboten war. Sinnvoll war das zwar nicht, da die Straße mehr als breit genug war, doch wie ich noch merken sollte, war das normalerweise kein Problem. Wenn jedoch besondere Veranstaltungen anstanden oder auf dem Rasenfeld auf der anderen Straßenseite ein wichtiges Spiel anstand, konnte es durchaus drunter und drüber gehen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich sah mich dann schon ein wenig enttäuscht seufzen, während ich begann, mir doch Sorgen zu machen, als Kathy als letzte eilig aus dem Bus hüpfte. Sofort hatte sie mich entdeckt, denn auch wenn ich mich anders gekleidet hatte, stach ich doch weiter deutlich aus allen anderen heraus. Daraufhin lächelte sie mich kurz strahlend an und kam zu mir. Sie trug das nette rosa Sommerkleid mit der dünnen schwarzen Strickjacke und den netzartigen Strumpfhosen mit dem Blumenmuster. Weil sie ihr hellbraunes, fast bernsteinfarbenes Haar seltenerweise offen trug, sah sie sogar noch viel hübscher aus, als sie das während unserer kleinen Shoppingtour getan hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Nachdem sie die untersten zwei oder drei Stufen hinter sich gelassen hatte und vor mir stand, sah sie ruhig und abwartend zu mir herab."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schmunzelte, tat zuerst das Buch in meine Tasche und nahm anschließend die Kopfhörer aus meinen Ohren, die ich ebenfalls sicher verstaute, bevor ich erneut zu ihr aufsah. „Du siehst wirklich hübsch aus.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie lächelte verlegen. „Findest du? Ich fühle mich fast etwas… verwegen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Vorsichtig stand ich auf, bevor ich mir ein wenig unbeholfen den doch sehr kurzen Rock zurecht zog. Ich mochte ihn wirklich gern. Er kam eigentlich ganz einfach daher, war schwarz, hatte an den Seiten jedoch zwei Streifen eines leicht anthrazitfarbenen Brokatmusters. Er war nur halt wirklich kurz und zeigte so mehr von mir, als ich eigentlich zeigen wollte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Du hast dich offenbar aber auch besonders schick gemacht. Die Strumpfhosen erinnern mich an Halloween.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie kamen mit etwas weniger Stoff daher als jene von Kathy und erinnerten an Spinnenweben – sodass ihre Assoziation aber doch sehr naheliegend ist. Dazu trug ich noch sowas wie eine schulterfreie, mehr oder weniger ärmellose, dabei aber nicht zu freizügige Bluse aus einem seidigen und wirklich schön glänzenden schwarzen Stoff, die oben herum sowie an den angedeuteten Ärmeln mit Rüschen besetzt war. Wie ich das immer tat, hatte ich sie mit dünnen, fingerlosen Handschuhen kombiniert, die in Armstulpen übergingen, die mir bis über die Ellenbogen reichten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schluckte. „Und das ist etwas Gutes?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie nickte eifrig. „Ich mag sie. Also deine Strumpfhosen. Spinnen eher nicht. Um ehrlich zu sein, finde ich sie furchtbar gruselig. Selbst die kleinen, obwohl ich ja weiß, dass sie mir nichts tun.“ Einen winzigen Moment schien sie fast etwas ängstlich, dann zuckte sie jedoch nur mit den Schultern. „Ich habe dich doch nicht zu lange warten lassen, oder?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Hm.“ Ich tat, als würde ich nachdenken. „Ich denke nicht. Ich habe mir gerade erst dieses schöne Plätzchen auf meiner sehr bequemen Treppe gesucht.“ Das war natürlich ein wenig geschwindelt, aber ich wollte auch nicht, dass sie sich schlecht fühlt."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Deine Treppe?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich zögerte, nickte dann aber. „Ich denke, sie könnte mir gefallen.“ Außerdem sah ich mich in den folgenden Wochen, Monaten, vielleicht aber sogar Jahren oft so auf Kathy warten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das verstehe ich. Und du hast dir nicht das Spiel angesehen?“ Interessiert sah sie hinter sich und über die Straße."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schmunzelte. „Hast du deshalb fast vergessen, auszusteigen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie wurde etwas kleiner und senkte den Blick."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Um es ihr ein wenig einfacher zu machen, wechselte ich das Thema. „Wollen wir uns auf den Weg machen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Schon nickte sie aber wieder beruhigend eifrig, sodass wir wenig später beide von der Treppe gestiegen waren und der Straße entlang der steilen grünen Böschung folgten, die etwa zwei bis drei Meter anstieg, bevor sie in eine flache Mauer überging, hinter der sich der Campus fand."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Was hast du da eigentlich gelesen? Sah nicht wie ein Roman aus.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Weil es keiner gewesen ist. Es ist ein wissenschaftliches Buch, glaube ich. Über Theorien zur Beschreibung von Kunst und Kultur.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Uiii. Da kann es jemand offenbar kaum erwarten.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schmunzelte leicht. „Wir werden sehen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es klingt auf jeden Fall sehr interessant. Du musst mir unbedingt davon erzählen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Mache ich. Sobald ich es verstanden habe.“ Und weil ich nicht glaubte, dass das bald der Fall sein würde, wand ich mich einmal mehr elegant aus der Schlinge. „Und? Haben sich deine Brüder gefreut, wieder bei dir zu sein?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Einmal mehr nickte sie mit stummer Begeisterung, hielt dann aber inne und seufzte. „Ich glaube aber, ich habe sie viel mehr vermisst, als das andersherum der Fall gewesen ist. Offenbar kommen sie langsam in das Alter, wo ihnen ihr große Schwester nicht mehr so wichtig ist.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das glaube ich nicht.“ Obwohl ich nie Geschwister gehabt hatte – jedenfalls nicht richtig – und ich mir deshalb wahrscheinlich nicht wirklich sicher sein konnte, hatte ich da keinen Zweifel. „Bestimmt werden sie älter und dann ändern sich manchmal manche Dinge, aber… Ich denke, es ist ausgeschlossen, dass sie vergessen, was du alles für sie getan hast. Und wie wichtig Zusammenhalt ist. All das, was du ihnen immer vorgelebt hast. Vielleicht werdet ihr euch, wenn sie groß sind, nicht mehr so oft sehen, aber du wirst immer ihre große Schwester sein.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie zögerte, schmunzelte dann aber schon wieder wundervoll leicht. „Du hast sicher recht. Es ist nur irgendwie… Sie sind so groß geworden. Alles scheint so schnell zu gehen.“ Sie lachte. „Ich klinge wirklich schon wie eine alte Jungfer, was?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schüttelte eifrig den Kopf. „Und wie sind sie wieder nach Cascadia gekommen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Sie sind geflogen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ganz allein?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie nickte. „Ich habe sie dann von Portland abgeholt.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich blieb stehen und sah sie groß an. „Aber du hättest doch etwas sagen können. Ich hätte dich doch gefahren.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich weiß. Aber ich wollte dir keine Umstände machen.“ Bevor ich protestieren konnte, fügte sie hinzu: „Die Sache ist, dass du dich wahrscheinlich nicht wohlgefühlt hättest. Die beiden sind immer furchtbar aufgeregt, wenn sie mit dem Flugzeug fliegen. Du hast es ja erlebt. Und wenn sie allein unterwegs sind, ist das noch viel mehr so. Sie sind unheimlich aufgedreht und laut gewesen und…“ Einfühlsam sah sie mich an. „Ich kenne dich.“ Sie erkannte offenbar, wie sehr mich das traf. „Aber ich weiß, dass du immer für mich und sie da sein würdest und das ist wirklich schön.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kurz noch verharrten wir, dann gingen wir langsam weiter."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Es ließ mich nicht los, dass sie recht hatte und es mir sicher nicht leichtgefallen wäre. Damals wollte ich aber nicht weiter darüber nachdenken. „Dann gehen sie schon wieder zur Schule?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie nickte. „Eigentlich beginnt sie erst nächste Woche, aber es gibt… Kurse oder so für Kinder, die noch ein bisschen was aufzuholen haben. Ich meine, ich hoffe wirklich, dass sie sich bei unseren Großeltern wenigstens ein bisschen mit Mathe beschäftigt und Schreiben geübt haben. Sie sagen, sie hätten, aber… ich kenne meine Großeltern.“ Sie schmunzelte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Den Bergen so nah zu sein, war wirklich immer noch beeindruckend, denn während wir das Stückchen Fußgängerweg entlangschlenderten, das es zwischen der Bitterroot und der großen Veranstaltungshalle gab, hatte man einen wirklich guten Blick auf sie, weshalb ich mich gleich wieder ein wenig in ihnen verlor."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Wie waren deine ersten Tage in deinem neuen Zuhause?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Mit einem innerlichen Seufzen wandte ich mich wieder von ihnen ab. „Gut.“ Glücklicherweise konnte dieses Wort mal unheimlich viel bedeuten, mal gar nichts, also hatte ich, zumindest technisch gesehen, nicht geflunkert. Deswegen wollte ich dann auch bestimmt nicht ablenken. „Ich denke immer noch an deine Geschichte. Es war so schön. Wird sich dein Roman genauso anfühlen? So als würde man Josie und Payton begleiten?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie schmunzelte wissend, vielleicht aber auch etwas wehmütig. „Das ist das Ziel. Auch wenn es sich sicher sehr unterscheiden wird von dem, was ja nur eine… grobe Zusammenfassung gewesen ist.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Aber gerade deswegen bin ich ja so gespannt. Ich meine… wie lange wirst du denn daran arbeiten müssen? Es klang alles schon so…“ Ich seufzte nur."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie zuckte mit den Schultern. „Bis ich fertig bin. Ich glaube, ich habe mir da ganz schön was vorgenommen. Das ist auch gar nicht schlimm. Auch wenn man mal das Gefühl hat, nicht weiterzukommen, darf man einfach nur nicht den Mut verlieren, aber ich habe auch gelernt, dass solche Sachen immer viel länger brauchen, als ich anfangs gedacht habe.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und das heißt?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie überlegte. „Dass ich sicher drei oder sogar vier Jahre damit beschäftigt sein werde.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Hui…“ Das war nicht, was ich mir erhofft hatte. Gleichzeitig war ich aber auch wirklich beeindruckt. „Ich kann mir nicht vorstellen, so lange an einem Bild zu sitzen. Mich so lange mit etwas zu beschäftigen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Was ja aber auch kein Wunder ist, oder? Wenn du noch nie etwas geschrieben hast, solltest du vielleicht nicht gleich mit einer fünf Bände umfassenden Romanreihe beginnen. Das heißt gar nicht, dass es nicht funktionieren kann, aber…“ Sie dachte darüber nach und zuckte anschließend mit den Schultern. „Man wächst mit seinen Aufgaben. Außerdem können viele kleine Werke ebenso erfüllend sein, wie ein großes. Es ist halt etwas anderes.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Etwas in mir wies darauf hin, dass das nicht stimmt. Ich versuchte die beschwörende Stimme zu ignorieren. „Dann werde ich wohl warten müssen und versuchen, nicht ganz so ungeduldig zu sein.“ Vielsagend sah ich sie an, während ich versuchte, mich zu erinnern, wie oft ich sie allein in den letzten Wochen bereits danach gefragt hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Und sie enttäuschte mich nicht. „Wenn du willst, kann ich dir ja immer mal wieder was schicken. Wenn es dir nichts ausmacht, dass du die Geschichte nur stückchenweise und sicher nicht in ihrer besten Form erlebst. Dann könntest du mir Feedback geben.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und wie ich das will!“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dann machen wir das so. Du bist mir also nicht böse?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich verstand nicht. „Warum sollte ich dir böse sein?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Weil… ich dir deine Geschichte gemopst habe? Ich meine, die Grundidee kommt noch aus einer Zeit, bevor wir uns kennengelernt haben aber… es ist in großen Teilen irgendwie auch eine Geschichte über dich und…“ Sie schluckte. „Und Lara. Und du hast ja selbst in deinem Comic von diesen Dingen erzählt und…“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Aufmunternd ging ich dazwischen. „Wir alle lassen uns irgendwo inspirieren. Alles lässt sich letztlich darauf zurückführen, dass wir etwas beschreiben oder darstellen, das wir schon kennen. Es geht vielmehr darum, wie wir es tun. Und deshalb freue ich mich schon riesig darauf, zu erleben, was du aus alldem machst.“ Ich schmunzelte verlegen. „Und ich mag den Gedanken, deine Inspiration zu sein.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kathy blieb stehen und schien wieder beruhigt, bevor sie sich etwas irritiert umsah. „Kann es sein, dass wir hier falsch sind?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Wir hatten die große Halle inzwischen fast erreicht, doch auch zuvor war sie kaum zu übersehen gewesen, denn sie war viel moderner als die anderen Gebäude des Campus, sodass sie vor den grünen Bergen deutlich mehr wie ein Fremdkörper wirkte, weshalb ich gar nicht wusste, was sie meinte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Schließlich sah ich sie aber nur groß an. „Wir müssen zu der kleinen Halle hinter dem Hauptgebäude, oder?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich denke schon. Ich meine, das würde sicher auch erklären, warum uns bisher alle anderen entgegengekommen sind und hier niemand mehr ist, nicht?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Einen Moment sahen wir uns ein wenig verlegen an, bevor wir beide lachten und uns eilig auf den Weg machten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Es dauerte gar nicht lang, bis wir die kleine Einfahrt zwischen dem Hauptcampus und dem Wohnheim erreicht hatten, wo es Unterstände für beeindruckend viele Fahrräder gab und eine kleine Treppe hinauf in die parkähnliche Anlage führte. Nach ihr folgten wir einigen der kleinen Wege am großen, so wundervoll rot schimmernden Gebäude vorbei und durch die Gärten, die hinter ihm angelegt waren. Schnell waren wir dabei nicht mehr allein gewesen und schließlich entdeckten wir die mitunter ziemlich gedrängt stehende Menschenmenge, die sich vor dem etwas kleineren Gebäude versammelt hatte, das möglicherweise aber auch eine Halle war. Neben vielen Jungs und Mädels in unserem Alter, die gar nicht selten ähnlich aufgeregt schienen wie wir, waren da auch deutlich mehr Eltern und kleinere Geschwister, als ich gedacht hätte. Da waren etwa so viele Menschen wie auf unserer Abschlussfeier – und die war mir schon alles andere als angenehm gewesen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Etwas abseits im schützenden Schatten eines großen Baumes waren wir stehengeblieben."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich versuchte, mir nichts anmerken zu lassen. „Hast du geahnt, dass da so viele Menschen sein würden?“ Was mir wahrscheinlich nur sehr bedingt gelang, denn für einen Moment überwältigte mich das alles ziemlich."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Doch es war nicht Kathy, die mir antwortete."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Da sind immerhin einhundertzwanzig von uns.“ Plötzlich stand Jazzy neben uns und traf Abwägung, während sie ebenfalls den Blick über die Menge schweifen ließ. „Mehr oder weniger. Und während manch einer ganz offensichtlich allein kommt“, sie schaute uns vielsagend an, „haben andere anscheinend ihre ganze Familie mitgebracht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Oh, hey, ähm… Jasmin richtig?“ Natürlich hatte sich Kathy an ihren Namen erinnert. Mir wäre das sicher nicht so leichtgefallen, obwohl wir uns in den vergangenen Tagen hin und wieder begegnet waren."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie nickte und erwiderte dann mein Winken – tatsächlich hatten wir bei diesen Gelegenheiten stets sogar ein paar flüchtige und doch immer ganz nette Worte gewechselt."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dann…“ Kathy überlegte. „Wird dich niemand begleiten heute? Keine Freunde oder Familie? Ich meine, wenn du von weiter her kommst, konnten sie es ja vielleicht nicht einrichten.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich habe keine Freunde. Hier.“ Deutlich leiser ergänzte sie: „Oder sonst wo.“ Kurz schüttelte sie sich, schien dann aber wieder unbeschwert und wundervoll aufgeweckt. „Und ich komme zwar von weiter her, aber das hat damit nichts zu tun, denn Kalifornien ist jetzt nicht gerade die andere Seite der Welt und…“ Kurz musterte sie uns interessiert, bevor sie uns mit einem leichten Nicken offenbar als vertrauenswürdig erachtete. „Meine Eltern haben sich zwar nach langem Hin und Her dazu durchgerungen, mir die Studiengebühren zu zahlen, aber sie haben das eher gemacht, damit ich verschwinde und mein Leben nicht mehr verschwende.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich seufzte. „Ich weiß, was du meinst.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie schien mir zu glauben. „Und ihr?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Wir sind auch nur zu zweit.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Und Kathy ergänzte. „Aber wir könnten uns ja zusammen ein Platz suchen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie zeigte es kaum, schien sich aber wirklich zu freuen. „Gern, auch wenn ich offenbar furchtbar underdressed bin.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie trug an diesem Tag einen ziemlich ausgewaschenen blauen Kapuzenpulli, von dem sie die Ärmel abgeschnitten hatte – obwohl es eher aussah, als hätte sie sie abgerissen. Auf dem Rücken war mit drei geflissentlichen Strichen sehr gezielt und doch grob ein schwarzes A in einem Kreis gesprayt worden. Er war ganz eindeutig bereits sehr alt und wurde oft getragen. Dadurch war er schon sehr dünn und löchrig. Dazu trug sie eine schwarze Jeans mit einigen aufgenähten Reißverschlüssen und kleinen Ketten, die zwischen ihnen hingen, deren Hosenbeine sich unten in den offenen Stiefeln versteckten. Obwohl die meisten anderen sich tatsächlich etwas festlicher zurechtgemacht hatten, fand ich nicht, dass sie irgendwie auffiel – schon gar nicht negativ."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich zuckte mit den Schultern. „Ich würde sagen, du hast es deutlich geschickter gemacht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kaum merklich und doch sehr angetan – was mir damals aber entging – musterte sie mich. „Da würde ich widersprechen, aber gut. Schauen wir uns an, was drinnen abgeht?“ Sie nickte in Richtung das mehr oder weniger direkt an den Wald angrenzenden Gebäudes."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Und genau das taten wir dann auch."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Während wir uns an all den Menschen vorbeiwagten, glaubt ich kurz, etwas – oder jemanden – gesehen zu haben, doch als ich mich danach – oder nach ihr – umdrehte, war da niemand mehr und ich konnte auch nicht mehr sicher sagen, was es gewesen war, das ich aus den Augenwinkeln gesehen hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Nachdem wir es an all den Menschen vorbeigeschafft hatten, betraten wir die kleinere, aber immer noch wirklich beeindruckende Veranstaltungshalle, in der es einen großen Saal mit hohen Fenstern auf der Seite zu den Bergen gab. Es fanden sich aber auch kleinere Räume in ihr und eine Treppe führte auf eine Art Rang im hinteren Bereich über dem Eingang, von dem man sich ein wenig wie in einem Theater fühlte und tatsächlich auf eine sehr beeindruckende Bühne sehen konnte. Vor dieser waren unzählige Reihen aus Stühlen aufgebaut, doch nachdem wir einen Blick die Treppe hinauf riskiert hatten, ließen wir sie links liegen – die Stühle, nicht die Treppe, denn die erklommen wir nämlich – und weil die anderen nur langsam ihren Weg hinein fanden, ergatterten wir noch wirklich gute Plätze oben in der ersten Reihe, wo ich schließlich zwischen den beiden saß und wir alles ganz fantastisch überblicken konnten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Kirsch-Kaugummi?“ Jazzy bot mir die Packung an."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich überlegte kurz, denn ich hatte schon ewig keine Kaugummis mehr probiert, entschied mich dann aber dazu, es zu versuchen. Tatsächlich war er wirklich gut. Jedenfalls für den Moment, denn – wie das leider oft der Fall ist – bald schon schmeckte er nach gar nichts mehr und ich wusste nicht, wie ich ihn am besten loswerden sollte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Auch Kathy nahm einen. „Was hat es mit dem Zeichen auf deinem Rücken auf sich?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Jazzy dachte einen Moment darüber nach. „Niemand hat das Recht, Menschen zu regieren. Oder niemand sollte es haben.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schmunzelte unwillkürlich, denn das kam mir beruhigend vertraut vor. „Heißt es nicht eigentlich etwas anderes?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das…“ Sie sah nach oben weg und schmunzelte dann ebenfalls. „Es ist meine Auslegung davon.“ Sie schnappte sich ihr Smartphone und tippte etwas auf ihm herum."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ohne wirklich etwas wahrzunehmen, sah ich ihr noch kurz zu, bevor ich mich zu Kathy drehte. „Wie waren deine ersten Tage im Enchanted Dreams?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie grinste freudig und doch auch ein wenig ungläubig. „Es ist wirklich ganz wundervoll gewesen. Es gibt so viel zu tun und zu sehen, aber vor allem…“ Sie seufzte schwer. „Alle sind furchtbar lieb. Ich freue mich so sehr. Ich konnte sogar in meiner Pause am See sitzen und es ist so viel besser als die Arbeit im doofen Walmart und…“ Sie sah mich an und ich glaube, sie wäre mir am liebsten um den Hals gefallen. „Ich bin dir so dankbar, dass du mir das möglich gemacht hast.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Auch ich freute mich riesig. Für sie. „Ich habe doch gar nichts getan.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und wie du das hast!“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Auch wenn ich das nicht so sah, wusste ich, dass es nichts bringen würde, ihr das ausreden zu wollen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Was ist das Enchanted Dreams?“ Interessiert sah Jazzy zu uns rüber."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich sah kurz zu ihr, dann aber wieder zu Kathy. Als ich jedoch bemerkte, dass sie mir das Antworten überlassen wollte, sah ich erneut zurück und versuchte mich daran. „Es ist ein kleines Café, in dem Kunst ausgestellt wird und kleinere Veranstaltungen, Konzerte oder Diskussionen stattfinden.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Oh, wirklich?“ Sie schien überrascht. „Hier in Cascadia? Sorry, ich hatte noch nicht die Gelegenheit, mich hier wirklich umzusehen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich nickte eifrig. „Es liegt am Lake Adeline. Wenn du der Main Street von hier in Richtung New Cascadia folgst, kommst du quasi direkt daran vorbei.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Cool. Das muss ich mir unbedingt mal anschaut. Und ihr arbeitet dort?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Nun übernahm Kathy doch. „Ich erst seit dieser Woche, aber meine Luci hier schon eine ganze Weile.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Glücklicherweise ging Jazzy nicht weiter darauf ein. „Dann seid ihr auch schon etwas älter? Oder hast du schon während der High School gearbeitet? Ich selbst bin nämlich schon ein Jahr raus.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schüttelte den Kopf. „Ich habe erst diesen Sommer angefangen. Kathy hat davor aber schon lange gearbeitet.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Bei Walmart?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kathy seufzte. „Daran will ich gar nicht mehr denken.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Verstehe ich. Ich kann diese Läden auch nicht leiden.“ Und schon kümmerte sie sich wieder um ihr Smartphone."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Unten, auf der anderen Seite des Saals, waren noch letzte Vorbereitungen getroffen worden. Diese schienen dann abgeschlossen, sodass sich eine trügerische Ruhe über die Bühne gelegt hatte, von der man zwischen den Stühlen davor offenbar kaum etwas mitbekam."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Weißt du was?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich drehte mich erneut zu Kathy."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich hatte auch endlich Zeit, mir deine Ausstellung richtig anzuschauen. Es ist wirklich beeindruckend, dass da immer wieder neue Eindrücke sind, selbst wenn ich mir die Sachen ansehen, die ich bereits wirklich ausgiebig angeschaut habe.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich wusste nicht, was ich sagen soll."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Trotzdem hoffe ich aber immer noch darauf, dass… du mir auch noch den Rest zeigst? Wir konnten die kleine private Führung ja nicht zu Ende bringen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich denke, das können wir einrichten.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Jazzy schien beeindruck, vielleicht aber auch ein wenig irritiert. So oder so behielt sie ihre Gedanken für sich."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Weil sich der Saal – aber auch unsere gar nicht mehr so gemütliche Empore – dann doch recht schnell gefüllt hatte und auf der Bühne immer wieder Gestalten auftauchten, die auffällig unauffällig zu wirken versuchten, aber eindeutig wichtig waren, verfolgten wir das Geschehen daraufhin sehr interessiert."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Lange dauerte es auch gar nicht mehr, bis ein älterer Herr und zwei – recht jung wirkende – Frauen die Bühne betraten. Die drei besprachen sich noch einmal kurz, dann trat ersterer an das bereitgestellte Mikrofon heran und wartete einige Momente, bis die allermeisten der aufgeregten Stimmen vor ihm ehrfürchtig verstummt waren. Und das verstand ich gut, denn er bot wirklich eine imposante Erscheinung. Er war groß und für sein Alter wahrscheinlich durchaus gut gebaut. Darüber hinaus trug er eine einfache und recht langweilige schwarze Anzughose und ein weißes Hemd, hatte beides jedoch mit einem lockeren weinroten Jackett kombiniert. Er wirkte wirklich nett."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Leicht und ein wenig erhaben lächelnd überblickte er sein Publikum, bevor er sich verhalten räusperte. „Da wären wir also…“ Er hatte eine warme, recht tiefe und leicht brummende Stimme, die ich durchaus angenehm fand. Er wartete, bis ihm tatsächlich alle Aufmerksamkeit gewiss war. „Ich bin mir sicher, dass viele von ihnen die Reise, die sie hinter sich bringen mussten, um heute hier zu sein, mit Erstaunen betrachtet haben. Dass ihnen vieles unheimlich weit – vielleicht sogar unerreichbar – fern geschienen ist. Es gab sicher viele Hürden zu überwinden und trotzdem haben sie es alle geschafft.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Er straffte sich noch einmal etwas, bevor er kaum merklich, aber doch anerkennend nickte. „Es ist mir eine große Ehre, sie alle in diesem Jahr persönlich an der Bitterroot Academy, in der Familie, als die wir uns hier betrachten, begrüßen zu dürfen. Sie, die sie bei uns studieren werden, aber auch ihre Freunde und alle Verwandten, die wir nicht ausschließen wollen. Die ebenfalls Familie sind. Auch wenn es schon ewig her zu sein scheint, erinnere ich mich noch sehr lebhaft daran, wie aufregend diese Zeit für mich gewesen ist. Wie erwartungsvoll ich gewesen bin, als ich endlich von zu Hause aufbrechen konnte, um aufs College zu gehen. Es ist wirklich lange her. Viel länger als sie es sich sicher vorstellen können.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Er seufzte betont theatralisch. „Die Sache ist: Noch immer bin ich unendlich dankbar dafür, dass da so viele interessante Menschen, hilfsbereite Kommilitonen, aber auch engagierte und offene Professoren gewesen sind, die mir die Welt in all ihren so faszinierenden Aspekten nähergebracht haben. Die mir Lust darauf gemacht und mir die kostbare Möglichkeit gegeben haben, sie entdecken und vor allem auch verstehen zu wollen. Das ist ein Geschenk sondergleichen gewesen. Für mich war es das, doch bin ich mir sicher, dass es das für sie ebenso sein wird, denn nur wenn wir erkennen, was um uns herum geschieht, nur wenn wir verstehen, wie die Welt funktioniert, werden wir in der Lage sein, sie besser zu machen oder zu schützen. Genau darin sehe ich auch meine Aufgabe. Ich will sie dazu befähigen und ihnen ermöglichen, die Welt ein wenig besser zu verstehen. Und ganz egal welche Kurse sie bei uns belegen werden, welche Richtung sie auch einschlagen, solange sie ihre Zeit hier mit Engagement und Neugier angehen, werden wir ihnen genau das bieten können.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Er wartete einen verhaltenen Applaus ab. „Vielleicht stelle ich meine reizende Begleitung und mich aber erstmal vor. Als Direktor der Bitterroot Academy werden sie mit mir, Jonathan Black, wahrscheinlich nur selten direkt etwas zu tun haben, doch ist es mir wichtig, dass sie wissen, dass ihnen meine Tür immer offensteht, sollte sie einmal auf anderem Wege nicht weiterkommen.“ Er deutete zu der neben ihm fast etwas zu jung wirkenden Frau, mit dem kurzen, fast ein wenig verspielten Haaren, die in einem warmen Blond im Licht der Scheinwerfer strahlten. „Die Kollegin zu meiner Rechten – und ich freue mich sehr, dass sie es einrichten konnte – ist die Studiendekanin der kunstwissenschaftlichen und damit auch größten Fakultät unter dem Dach der Bitterroot Academy. Da sie eine zentrale Rolle auch in der Ausrichtung der anderen Lehrzweige spielt, werden sie wahrscheinlich auch mit Mrs. Beverly Kryll in Berührung kommen, wenn sich ihr Studium nicht direkt um Kunst ausrichten wird.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie nickte leicht, als da erneut Applaus war."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Er wandte sich auf die andere Seite. „Weil ich mich leider hauptsächlich mit Dingen zu beschäftigen habe, die nur wenige von ihnen interessant finden dürften, will ich das Wort gleich an jemanden übergeben, der sie in den nächsten Jahren viel direkter begleiten wird. Als Dezernentin für Studienangelegenheiten wird Ms. Sela Loa sie bei allen Fragen rund um ihr Studium, die Zulassungen und Prüfungen unterstützen. Aber das sollten sie lieber von ihr selbst hören.“ Er trat etwas zur Seite."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie nahm seinen Platz am Mikrofon ein und wartete, bis wieder Ruhe eingekehrt war. Sie wirkte ähnlich jung, aber nicht ganz so ernst wie ihre Kollegin, hatte langes glattes Haar in einem natürlichen Schwarz, das leicht glänzte und einen interessanten Kontrast zu ihrer hellen Haut bot."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Schließlich drehte sie sich noch einmal zum Direktor. „Danke, Jonathan.“ Daraufhin richtete sie das Wort ebenfalls an uns. „Obwohl das Wichtigste wahrscheinlich bereits gesagt wurde, möchte auch ich alle Wissenssuchenden herzlich an der Bitterroot Academy begrüßen. Mit ihrer Entscheidung, nach Cascadia Bay und an unser kleines College zu kommen, haben sie die richtige Wahl getroffen, denn die Bitterroot bietet nicht nur herausragende Bildung und exzellente Forschung, sondern auch ein internationales Netzwerk, das für eine Einrichtung dieser Größe beispiellos ist.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Klar…“, flüsterte Jazzy neben mir."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Weil sie recht grummelig geklungen hatte, sah ich leicht zu ihr rüber, doch sie saß – zumindest äußerlich – weiterhin gelassen in dem roten, angenehm gepolsterten Sitz, weshalb ich mich schnell wieder nach vorn wandte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich bin mir sicher, dass sie sich alle schnell sehr wohl bei uns fühlen werden, denn alle Lehrpersonen, die Wissenschaftler und Mitarbeiter teilen ihre Neugier und den Wunsch, sich mit den drängenden Fragen der Gegenwart zu beschäftigen. Dabei ist man – viel öfter als man das wahrscheinlich annehmen möchte – gut beraten, sich mit der Vergangenheit zu beschäftigen, denn auch wenn wir uns oft – und nicht immer in unzutreffender Weise – abgrenzen von anderen und dem, was war, auch wenn wir gern auf Unterschiede aufmerksam machen, auf das, was uns besonders macht, sind wir den Menschen, die hundert oder tausend Jahre oder noch viel länger vor uns gelebt haben, viel ähnlicher, als wir oft denken.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie gab allen einen Moment, um das verarbeiten zu können, bevor sie ihrer Kollegin ein Lächeln schenkte und hinzufügte: „Man sollte aber auch die schönen Dinge nie aus den Augen lassen.“ Schon sah sie wieder zu uns. „Vor allem möchte ich sie jedoch ermutigen, ins Gespräch zu kommen, neue Wege und Lösungen zu suchen und immer nachzufragen. Ich, aber auch alle anderen Menschen, die ihnen an der Bitterroot über den Weg laufen werden, unterstützen sie, wie auch immer wir das können, mit vielfältigen Angeboten, von denen einige verpflichtend, die meisten aber freiwillig sind. Seien es Veranstaltungen außerhalb des Lehrplans, Initiativen, Beratung in allen Lebenslagen oder – auch wenn wir sie nur ungern wieder gehen lassen – eine Begleitung auf ihrem Weg zum Auslandsstudium.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "[t]Aber was…[/t] Ich erinnerte mich daran, wie viel auch schon die Chinook geboten hatte. [t]Was ist, wenn man sich gar nicht traut…[/t] Doch ich wollte diesen bedrückenden Gedanken nicht fortführen. Ich wollte einfach nicht weiter so sein. Also verbannte ich ihn in die dunklen Tiefen meiner selbst – auch wenn er weiterhin lauernd auf den richtigen Moment wartete."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich möchte ihnen raten, sich die Zeit zu nehmen, die sehr unterschiedlichen Möglichkeiten zu entdecken, die sie über ihr Studium hinaus haben, denn der Campus der Bitterroot bietet immer etwas zu erleben und zu entdecken. Außerdem freue ich mich sehr darauf, mit ihnen zusammenzuarbeiten, denn schon immer lag der Bitterroot Academy viel daran, dass sich ihre Studenten und Studentinnen auch hinter den Kulissen einbringen, um so die Entwicklung der ältesten und einzigen Bildungseinrichtung dieser Art an Oregons Küste mitzugestalten. Sie könnten sich beispielsweise in den Fachschaften oder akademischen Gremien engagieren oder für den Bitterroot Beacon schreiben.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Es hatte mich nicht losgelassen. Immer mehr war ich abgerutscht und immer stärker zweifelte ich daran, meinen Platz zwischen alldem zu finden. Ein wirklicher Teil von alldem zu werden. Kathy merkte das schließlich, tippte mich leicht an und schenkte mir ein Lächeln, bevor sie kurz meine Hand nahm und sie liebevoll drückte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Eine Sache möchte ich ihnen aber auf jeden Fall noch mit auf den Weg geben, bevor ich das Wort erstmal wieder abgebe. Was auch immer sie mitbringen, irgendwann wird der Moment kommen, an dem sie sich überfordert fühlen werden. Ein Studium ist harte Arbeit. Es ist zwar oft und vor allem auf lange Sicht ebenso sehr belohnend, aber halt auch eine gewaltige Aufgabe. Wenn sie also irgendwann das Gefühl haben, nicht mehr hinterherzukommen oder etwas nicht zu verstehen, sollten sie nicht gleich aufgeben, so wie das etwa zehn Prozent unserer Schützlinge jedes Jahr tun – auch wenn es dafür vielfältige Gründe geben kann und auch andere Wege sie ans Ziel bringen können. Wenn dieser Moment für sie gekommen ist, ist es vielmehr ein Zeichen dafür, etwas anderes auszuprobieren oder sich Hilfe zu suchen. Ich möchte sie alle sehr ermutigen, Lerngruppen zu bilden, da es sich in Gemeinschaft leichter lernt und es letztlich kaum möglich ist, sich alles allein zu erarbeiten.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich seufzte innerlich. [t]Und die, die niemanden haben oder sich nicht trauen, auf jemanden zuzugehen? Wenn man weiß, dass es allein nicht schaffbar ist, sollte man nicht vielleicht etwas daran ändern, anstatt darauf hinzuweisen, dass es schwer wird?[/t] Ich erinnerte mich an die Schilder, die darauf hinweisen, dass nach ihnen der Gehweg in keinem guten Zustand ist. Ich hatte nie verstanden, warum es solche Schilder gibt. Warum man ihn nicht in Ordnung bringt, wenn es doch bereits aufgefallen ist. Natürlich ging und geht es immer ums Geld. Die Bitterroot hatte diese Ausrede – denn offensichtlich war ja mehr als genug davon da – jedoch nicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Sollten sie vor allem zu Beginn Schwierigkeiten haben, sich an die Art und Weise, mit der an einem College gelehrt und gelernt wird, zu gewöhnen, die sich von jener, die sie von der High School her kennen, doch noch einmal deutlich unterscheidet, bieten wir in den kommenden Wochen viele Kurse und Tutorien an, um es ihnen möglich zu machen, Strategien und Soft Skills zu entwickeln, die ihnen in den kommenden Jahren, aber auch weit darüber hinaus helfen werden. Denn, wie sie vielleicht schon wissen, alles will gelernt sein. Das Erschließen von Texten und Themen, aber auch das Lernen selbst sind da keine Ausnahmen. Ich freue mich wirklich sehr darauf, sie alle etwas besser kennenzulernen, und gebe damit wieder an den guten Direktor zurück.“ Sie trat zur Seite."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Der Direktor trat an das Mikrofon, ließ ihr aber noch ihren Applaus, bevor er fortfuhr. „Bevor ich Mrs. Kryll Gelegenheit geben, ihnen einige Worte mit auf den Weg zu geben, möchte ich kurz die Menschen vorstellen, die den Dekanaten der anderen Fakultäten vorstehen und damit für all jene Ansprechpartner sind, die kein künstlerisches Hauptfach belegen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Die Personen, die er dann vorstellte, saßen in der ersten Reihe, standen kurz auf und drehten sich für einen Moment zu uns um, bevor sie sich wieder setzten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Zum einen hätten wir Mrs. Margaret Whitford, von der Literaturwissenschaftlichen Fakultät… Mr. Marcus Delgado von der Sozialwissenschaftlichen und Journalistischen Fakultät… Mrs. Gabriel Marlowe von der Musisch-Dramatischen Fakultät… und nicht zuletzt Ms. Priya Narayanan von der Mathematisch-Informationstechnischen Fakultät, die wir erst vor einigen Jahren schaffen konnte, die sich aber schon einen eigenen, sehr respektablen Ruf erarbeiten konnte. Da wir eine kleine – und wie angedeutet sehr familiäre – Einrichtung sind, zögern sie bitte nicht, jeden von uns direkt anzusprechen.“ Er folgte kurz einigen eigenen Gedanken, bevor er knapp nickte. „Und nun möchte ich ihnen nicht länger vorenthalten, weshalb viele von ihnen ihren Weg in das kleine Cascadia Bay gefunden haben.“ Er deutete zu der neben ihm stehenden Frau. „Die Gewinnerin des renommierten America Beyond Art Awards, Mrs. Beverly Kryll.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Tatsächlich war da deutlich mehr Applaus als zuvor, während sie ans Mikrofon trat. Warum das so war, wusste ich damals gar nicht. Schnell sollte ich jedoch herausfinden, dass sie schon in recht jungen Jahren einiges Aufsehen mit ihrer Fotografie gemacht und dann an einigen größeren Universitäten gelehrt hatte, bevor sie – erst zwei Jahre zuvor – nach Cascadia gekommen war."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nun… vielen Dank für die lieben Worte und den netten Empfang. Auch ich will sie herzlich bei uns begrüßen. Sich für ein Studium zu entscheiden, um in diesen neuen Lebensabschnitt zu starten, wird sich – da bin ich mir sicher – als die zweitbeste Wahl herausstellen, die sie hätten treffen können.“ Sie schmunzelte. „Die erstbeste war die Bitterroot und damit das Studieren an einer Einrichtung mit einem starken Fokus auf Kunst, Kultur und gesellschaftliche Zusammenhänge.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Jazzy deutete ein Augenrollen an, bevor sie sich leicht zu mir rüberlehnte und nicht sonderlich leise flüsterte: „Ich wette mit dir, dass sie das gleiche an jedem anderen College der Welt und in den meisten anderen Fachrichtungen auch sagen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Hm.“ Ich dachte darüber nach und obwohl ich es trotzdem ganz nett fand, nickte ich schließlich. „Ich war vor zwei Jahren einmal während eines Sommerkurses in Vancouver, also das in Kanada, an einer großen Uni und da hat einer der Kursleiter, der eigentlich Professor für Geschichte gewesen ist, mehr oder weniger das gleiche über sein Fach gesagt.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Vielsagend sah sie mich an, bevor wir beide wieder von der Empore und in Richtung Bühne sahen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ein Studium von Kunst und Literatur ist das Tor zum Verständnis der Welt, da in ihnen all das verborgen liegt, was die Menschen ausmacht. Somit kann man mit einem tieferen Verständnis von beidem auch erklären, warum die Welt ist, wie sie ist, oder warum der Mensch sie in gerade der Weise verändert, die wir weit über die urbanisierten Gegenden hinaus beobachten können. Dabei kann Kunst – ob aus einem soziologischen Winkel betrachtet, einem ästhetischen oder sogar mathematischen – Aufschluss über die Beweggründe geben und…“ Sie lächelte leicht. „Ich sollte wohl nicht zu weit vorgreifen, denn viele von ihnen werden sich damit noch genug beschäftigen. Ich will die Studierenden meiner Fakultät aber auch darin bestärken, so viele Module wie möglich aus den anderen Fachbereichen auszuprobieren und als Nebenfach zu belegen, da ein breites Verständnis der Welt schon immer resilient gemacht hat gegen Ignoranz und Lügen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "So ging das dann noch eine ganze Weile hin und her und obwohl die drei wirklich nette Worte fanden und ich durchaus glaubte, dass sie es ehrlich meinten, kam ich nicht umher, das Gefühl zu empfinden, dass es eher darum ging, ein Produkt oder eben eine Marke zu präsentieren. Am Ende verabschiedete man uns alle und verwies darauf, dass in den kommenden Tagen und über das Wochenende viele Kurse und Initiativen neugierigen Geistern präsentieren würden, was sie zu bieten hätten. Weil es dann recht trubelig war, warteten wir, bis die meisten sich bereits auf den Weg gemacht hatten, bevor auch wir erst von der Empore herabstiegen und die Halle daraufhin sehr gemächlich verließen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„An welcher Fakultät seid ihr?“ Erwartungsvoll sah Jazzy zwischen uns hin und her. „Also, was belegt ihr im Hauptfach?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Kunst“, entgegnete ich sofort – und zum ersten Mal merkte ich, dass es sich irgendwie wirklich gut anfühlte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ha!“ Jazzy grinste. „Hatte ich vermutet.“ Sie wandte sich an Kathy. „Und du?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Naja… ich will Literatur und Theater studieren. Es ist nur… ich weiß gar nicht genau, zu welcher Fakultät ich damit gehöre.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie dachte darüber nach. „Ich denke, das wird man dir noch mitteilen, wenn es die Einführung zu den Hauptfächern gibt.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kathy nickte. „Das hoffe ich. Was wirst du studieren?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Mathe und Informatik.“ Weil sie sah, wie Kathy und ich sie ansahen, schmunzelte sie leicht. „Das ist gar nicht so schlimm, wie es klingt.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Daraufhin sahen wir uns gegenseitig an, bevor Kathy energisch den Kopf schüttelte. „Ich bin mehr als froh, mich nicht mehr mit Mathe beschäftigen zu müssen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich nickte zustimmend."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Verstehe ich“, erwiderte Jazzy einfühlsam. „Ich habe es aber schon immer sehr gemocht, wie einfach und elegant man selbst sehr abgefahrene Sachen in beiden Fächern beschreiben kann.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kathy schien ein Gedanke zu kommen. „Ich habe wirklich mal gelesen, dass… ich glaube, es war Albert Einstein, das auch über die Physik gesagt hat. Dass sie nach einfachen und eleganten Regeln funktionieren sollte.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich lachte knapp und verstohlen höhnisch. „War das bevor oder nachdem er sich das mit der Relativität ausgedacht hat?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kathy zuckte mit den Schultern."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Jazzy schmunzelte erneut. „Die eigentliche mathematische Beschreibung der Relativitätstheorie ist gar nicht sooo kompliziert, wie die meisten denken. Erst wenn man sie auf die reale Welt anwendet, wenn man zum Beispiel die Bewegung von mehreren durch die jeweilige Schwerkraft gebundenen Objekten beschreiben möchte, wird es haarig. Deshalb nutzt die NASA ja auch weiterhin meist Newtons Physik. Ich verstehe aber, was du meinst.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich war wirklich beeindruck, sodass mir dazu sicher auch nichts eingefallen wäre, wenn mich nicht jemand zögerlich an der Schulter angetippt hätte. Ich erschreckte mich trotzdem ein bisschen, bevor ich stehenblieb, mich umdrehte und meinen Augen nicht traute."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Hey, Luci.“ Überglücklich lächelte Esther mich an. Sie wirkte etwa älter, was möglicherweise daran lag, dass ich sie das erste Mal geschminkte sah, vielleicht aber auch nur freier. Außerdem versteckte sich eine unheimlich schöne, verspielte blaue Strähne in ihrem geflochtenen Haar. So oder so war sie es ganz eindeutig."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich konnte es kaum glauben, denn so oft hatte ich an sie gedacht und so oft hatte es mich furchtbar traurig gemacht, nicht mehr getan zu haben, um mit ihr in Kontakt zu bleiben. „Was…“ Meine Gedanken überschlugen sich. „Was machst du denn hier?“ Es war sicher offensichtlich, aber… was soll ich sagen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es wirklich versuchen.“ Weil ich nicht verstand, erklärte sie weiter: „Ich habe immer daran gedacht, was du mir erzählt hast. Über das, was du in deinen Bildern findest und über deine Zeit in Kanada.“ Sie überlegte und zuckte schließlich mit den Schultern. „Ich habe Greg um Hilfe gebeten und zusammen haben wir uns darum gekümmert. Ich habe meinen Abschluss noch machen können, bevor ich das Stanley Hall verlassen habe. Er hat mir dann sogar geholfen, an die Bitterroot gehen zu können. Offenbar gibt es ein eigenes Stipendium für Menschen wie mich.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Du meinst…“ Ich schluckte schwer."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Die psychisch krank sind.“ Sie sagte das völlig unbekümmert. „Aber da hat es wenigstens auch etwas Gutes, nicht?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Weil ich nicht wusste, wie ich damit umgehen sollte, weil ich mich immer etwas unwohlfühlte, wenn sie so von ihren Besonderheiten sprach, wandte ich mich hilfesuchend an Kathy und Jasmin, die kurz nach mir stehengeblieben und dann wieder zu mir zurückgekommen waren, doch schon das genügt, um mir einen Ausweg aufzuzeigen. „Ähm… das sind übrigens Kathy und Jazzy. Zwei wirklich liebe Freunde.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Oh.“ Sie schenkte auch ihnen ein freundliches Lächeln. „Hallo ihr zwei beiden.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich nickte. „Und das ist Esther. Oder Tess. Wir kennen uns aus dem… Krankenhaus im Norden der Stadt.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Jazzy winkte nur."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kathy sah sie mit einem sanften Lächeln an. „Wie schön, dich wiederzusehen. Heißt das, dass wir uns nun öfter begegnen werden?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich verstand nicht, erinnerte mich dann aber daran, dass Kathy mich im Stanley Hall besucht hatte. Mir war sogar so, als habe sie es nicht allein getan."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Davon gehe ich aus.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dann haben wir ja sicher Zeit, uns ein wenig besser kennenzulernen.“ Kurz sah Kathy zwischen uns beiden hin und her, bevor sie sich an Jasmin wandte. „Schauen wir uns zusammen etwas um?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie verstand sofort, nickte und dann ließen die beiden uns etwas allein."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Erneut wusste ich nicht weiter."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Glücklicherweise schien Tess etwas zu wissen. „Wollen wir uns auch ein wenig umsehen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich nickte erleichtert, bevor wir uns in Bewegung setzten. „Wie lange…“ Ich zögerte, wollte es dann aber einfach wissen. „Wie lange bist du noch in der Klinik gewesen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Hm. Eine ganze Weile, denke ich. Tatsächlich bin ich nicht mehr nach Tillamook zurückgegangen und gleich in das Wohnheim am Rande der Stadt gezogen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Wie schön. Ich meine… dir gefällt es dort?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ganz gut sogar, denke ich. Es ist alles etwas… eintönig, nicht so aufregend wie hier, aber die meisten anderen sind wirklich nett.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Erneut zögerte ich, während meine Augen nach etwas Halt suchten. „Und… wie geht es dir?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie zuckte unbekümmert mit den Schultern. „Ich komme zurecht. Und du?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es… ist, wie es ist.“ Ich wusste damals gar nicht so genau, warum ich das gesagt hatte. Mir wurde jedoch klar, dass ich darüber nicht gern nachdenken mochte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Einen Moment sah sie mich nur einfühlsam an. „Hast du noch etwas vor?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Das überrumpelte mich etwas. „Nicht unbedingt. Fragst du aus einem bestimmten Grund?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Weiß nicht. Aber wir könnten ja etwas zusammen essen, wenn deine Freundinnen dich nicht zu sehr vermissen werden.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schmunzelte. „Ich denke, sie kommen klar. Hast du an etwas Bestimmtes gedacht?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nicht wirklich. Ich weiß ja gar nicht so genau, was du magst, aber da gibt es einen kleinen Laden in der Nähe, von wo ich wohne, der ganz tolles Schawarma macht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich sah sie nur fragend an."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das ist ein orientalisches oder arabisches Gericht mit gegrilltem Lammfleisch und wenn man mag auch Gemüse, das in ein unheimlich leckeres dünnes Fladenbrot gewickelt wird.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das… klingt wirklich lecker, aber… ich esse ja gar kein Fleisch.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das macht nichts, denn es schmeckt auch ganz toll mit Halloumi. Also, was sagst du?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich überlegte, hatte mich aber eigentlich bereits entschieden. „Das würde ich gern probieren.“ Vor allem wollte ich etwas Zeit mit ihr verbringen, aber ich denke, es war trotzdem nicht geschwindelt."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Während wir uns alles und auch die anderen Menschen ganz genau ansahen und ich ihr das ein oder andere erklärte oder zeigte, da Esther offenbar noch nicht dazu gekommen war, sich die Bitterroot richtig anzuschauen, machten wir uns lose auf den Weg zum Bus, mit dem wir schließlich hinunter in die Stadt fuhren."
+        },
+        {
+            "styles": [
+                "establisher"
+            ],
+            "de": "Mittwoch, 10. September 2014 12:21<br>Cascadia Bay, Gardenside Student Housing, Esthers Zimmer<br>Lucis Erinnerungen"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Bevor wir es uns schmecken lassen wollten, waren wir noch einmal bei ihr vorbeigegangen, weil Tess etwas holen wollte. Der Komplex, in dem sie lebte, bestand aus einem großen, recht klobigen Gebäude und kleinen Häuschen daneben. Während es in dem einen vor allem kleinere, deutlich einfacherer Zimmer gab, die sich von jenen an der Bitterroot nur dadurch unterschieden, dass sie deutlich moderner – und damit nicht annähernd so heimelig – daherkamen, schienen die anderen für deutlich anspruchsvollere oder eben wohlhabender Menschen gedacht. Warum man sie – die Menschen ganz generell – immer so sehr trennte, hatte ich nie verstanden, weil doch offensichtlich war, dass es immer zu Problemen führt, wenn man Menschen nach sozialem oder finanziellem Status, Herkunft oder sonst irgendwelchen Unwichtigkeiten aufteilt und ihnen einen entsprechenden Platz zuweist."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Während die schmucklosen in Weiß und Grau gehaltenen Gänge eher an ein Bürogebäude erinnerten, fand ich Esthers Zimmer wirklich nett. Es war klein, aber sie hatte es für sich allein. Es gab ein Bett, einen Schreibtisch am Fenster, von dem man über die Stadt und sogar den Ozean schauen konnte, und zwei einfache Schränke. Offenbar hatte sie sich – viel besser als mir das bis dahin gelungen war – auch schon richtig eingerichtet, denn überall standen kleine Pflanzen und Blumen und die Wände waren mit kleinen Postern, Postkarten und anderen Bildern dekoriert."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Neugierig, aber ganz unauffällig sah ich mich um."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Weißt du, ich habe wirklich gehofft, du würdest dich bei mir melden.“ Tess klang kein Stück vorwurfsvoll."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich sah sie entschuldigend, vor allem aber schuldig an. „Das hätte ich so gern, aber… ich habe mich einfach nicht getraut, zurückzukommen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das verstehe ich, doch…“ Sie schien irritiert. „Heißt das, dass du meine kleine Nachricht nicht gefunden hast?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Damit konnte ich nichts anfangen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich hatte dir ein Zettelchen in dein Tagebuch getan, auf dem ich dir meine Nummer geschrieben habe.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Es dauerte erschreckend lange, bis ich ihre Worte verarbeitet hatte. „Einen Zettel?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie nickte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Nachdem ich einige Male etwas überfordert gezwinkert hatte, griff ich in meine Tasche und sah nach."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Er müsste vorn irgendwo sein.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Und tatsächlich fand ich ihn. Er hatte sich zwischen einigen anderen versteckt und kam nicht nur mit einer unheimlich lieben Botschaft, sondern auch ihrer Handynummer. Ich seufzte. „Es tut mir so leid. Hätte ich gewusst…“ Doch dann fühlte ich mich so schlecht, dass ich es nicht schaffte, den Satz zu Ende zu bringen. Das war sicher auch deshalb der Fall, weil es leider nicht zwingend etwas einfacher gemacht hätte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Aber es ist doch gar nicht schlimm.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und ob!“, entgegnete ich trotzig, hatte mich dann aber schnell wieder beruhigt. „So oder so… Es tut mir auch leid, dass ich dich nie besuchen gekommen bin.“ Ich verbarg mein Tagebuch wieder in meiner Tasche."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Aber warum? Ich wollte doch gar nicht, dass du mich besuchen kommst.“ Weil sie bemerkte, dass ich das nicht verstand, präzisierte sie es etwas. „Ich hätte mich sicher gefreut, aber ich wollte nicht, dass du das Stanley Hall noch einmal betreten musst. Ich bin okay, Luci. Und außerdem…“ Sie überlegte, dann zuckte sie mit den Schultern. „Jetzt weißt du ja, wie du mich erreichen kannst und besuchen kannst du mich nun auch so oft du willst.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ja… Und das werde ich ganz bestimmt.“ Ich ließ meinen Blick wieder etwas schweifen und obwohl ich dann noch etwas sagen wollte, lenkte mich eines der Bilder ab, das neben ihrem Schreibtisch an der Wand hing. Es war deshalb besonders, weil ich es kannte. Und ich kannte es, weil ich es gezeichnet hatte. Das sah ich sofort, obwohl ich mich nicht mehr genau daran erinnern konnte. Es war das Bild von Lara. Jenes, das sie mit blauen Haaren zeigte. "
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Unwillkürlich und leicht ehrfürchtig kam ich näher. Ich erinnerte mich nur verschwommen an die junge Frau, die mich aus liebevollen und aufgeweckten, doch aber auch ein wenig traurigen und müden Augen ansah. Ihr leichtes, kaum wahrnehmbares Lächeln verzauberte mich sofort und tatsächlich erinnerte ich mich in diesem Moment sogar an ihre Stimme. An sie und noch so viel mehr. An ein wundervolles Gefühl von Nähe, Wärme und einer Liebe, in der ich mich für einen flüchtigen Moment und doch auf wundervolle Weise zu verlieren schien. Das alles richtig einzuordnen, fiel mir jedoch sehr schwer."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Tess erschien grinsend neben mir. „Ich habe es aufgehoben und immer gut darauf aufgepasst.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich sah sie ein wenig überfordert an."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und ich habe mich getraut.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Auch damit konnte ich nichts anfangen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich habe die Haarfarbe benutzt.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schmunzelte schwer und besah mir einmal mehr die blauen Strähnchen, die ganz wundervoll mit ihrem eher dunkelblonden Haar harmonierten. „Und es steht dir wirklich gut.“ Ich glaube nicht, dass ich das in diesem Moment auch nur im Geringsten glaubwürdig rüberbringen konnte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kurz schien sie nicht zu wissen, was sie mit mir machen sollte, bevor sie sich richtig entschied und mich – im übertragenen Sinne – an die Hand nah. „Ich hätte dann alles. Wollen wir?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich zögerte, nickte dann aber."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Fein. Dann komm. Du wirst es sicher mögen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Und so machten wir uns auf den Weg, nachdem ich mir noch ein letztes Mal angesehen hatte, was mich daraufhin immer begleiten sollte. Während ich unterbewusst ohne Unterlass an das von seidigem Haar eingerahmte Gesicht dachte, hatte ich mich schnell wieder gefangen und wir unterhielten uns ausgelassen, während vor allem ich es war, die erzählte, was sich getan hatte, seit wir uns drei Monate zuvor das letzte Mal gesehen hatten – und da gab es so viel mehr, als mir klargewesen ist. Es war unheimlich schön und auch die würzigen Fladenbrotwickel, die wir auf der Veranda eines verlassenen Hauses aßen, mochte ich unheimlich gern."
+        }
+    ]
+}

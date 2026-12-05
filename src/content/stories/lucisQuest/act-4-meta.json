@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4: Emptiness",
+        "de": "Lucis Suche - Akt 4: Leere"
+    },
+    "Keywords": {
+        "en": ["Luci", "Lucienne", "Emptiness", "Search for Reality", "Fantasy Novel", "Fantasy Series", "Coming of Age", "Identity", "Memories", "Forgetting", "Loss", "Coming to Terms with Grief", "Family Secrets", "Family Bonds", "Self-Discovery", "Psychological Fantasy", "Emotional Journey", "Friendship", "Love", "Loneliness", "Hope", "Healing", "Parallel Worlds", "Reality and Perception", "Inner Conflicts", "Personal Growth", "Diary", "Mental Health", "Depression", "Character Drama", "Character-Driven Fantasy", "Young Adults", "Emotional Novel", "Contemporary Fantasy", "Magical Realism", "Loss and Memory", "Strong Female Protagonist", "Secrets of the Past", "Hope in the Darkness", "Philosophical Fantasy", "Friendship and Solidarity", "Thought-Provoking Fantasy"],
+        "de": ["Luci", "Lucienne", "Leere", "Suche nach der Wirklichkeit", "Fantasy-Roman", "Fantasy-Serie", "Coming of Age", "Identität", "Erinnerungen", "Vergessen", "Verlust", "Trauerbewältigung", "Familiengeheimnisse", "Familienbande", "Selbstfindung", "Psychologische Fantasy", "Emotionale Reise", "Freundschaft", "Liebe", "Einsamkeit", "Hoffnung", "Heilung", "Parallelwelten", "Wirklichkeit und Wahrnehmung", "Innere Konflikte", "Persönliche Entwicklung", "Tagebuch", "Mentale Gesundheit", "Depression", "Charakterdrama", "Charaktergetriebene Fantasy", "Junge Erwachsene", "Emotionaler Roman", "Contemporary Fantasy", "Magischer Realismus", "Verlust und Erinnerung", "Starke weibliche Hauptfigur", "Geheimnisse der Vergangenheit", "Hoffnung trotz Dunkelheit", "Philosophische Fantasy", "Freundschaft und Zusammenhalt", "Fantasy mit Tiefgang"]
+    },
+    "SiteDescription": {
+        "en": "Accompany a dedicated, more mature Luci, who achieves so much, yet is ultimately overtaken by her darkness. A darkness in which, now and then, a loving light still awaits.",
+        "de": "Begleite eine engagierte, erwachsenere Luci, die so viel erreicht, am Ende aber doch von ihrer Dunkelheit eingeholt wird. Einer Dunkelheit, in der manchmal aber auch ein liebevolles Licht wartet."
+    },
+    "Characters": ["ashley", "chandra", "dakota", "principalBlack", "esther", "fiona", "frank", "jasmin", "joshua", "kathy", "konny", "kristine", "lara2", "liv", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "mary", "mimi", "missLao", "missWilkerson", "missWilliams", "missesCole", "missesKryll", "misterBenson", "misterThornton", "nessie", "shelby", "sky", "timothy", "tris", "valerie"],
+    "Places": ["ashleysPlace", "bitterroot", "dormAtBitterroot", "blackAttic", "cascadiaBay", "cco", "chinook", "enchantedDreams", "harbor", "kathysHome", "larasOldHome", "lucisParentsHouse", "lucisHome", "nerdCulture"]
+}

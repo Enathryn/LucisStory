@@ -1,0 +1,61 @@
+---
+
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+
+		<title>Lucis Story</title>
+
+		<script>
+			document.addEventListener('DOMContentLoaded', () => {
+				try {
+					const userSettings = JSON.parse(
+						localStorage.getItem('userSettings') || '{}'
+					);
+
+					let language = userSettings?.lang;
+
+					// Fall back to browser languages if no user preference exists
+					if (!language) {
+						const browserLanguages =
+							navigator.languages || [navigator.language];
+
+						const germanLanguage = browserLanguages.find(lang =>
+							lang.toLowerCase().startsWith('de')
+						);
+
+						language = germanLanguage || browserLanguages[0] || 'en';
+					}
+
+					if (language.toLowerCase().startsWith('de')) {
+						if (window.location.pathname !== '/de/root/') {
+							window.location.replace('/de/root/');
+						}
+					} else {
+						if (window.location.pathname !== '/en/root/') {
+							window.location.replace('/en/root/');
+						}
+					}
+				} catch (err) {
+					console.error('Redirect failed:', err);
+					window.location.replace('/en/root/');
+				}
+			});
+		</script>
+
+	</head>
+	<body>
+		<!-- Fallback content -->
+		<noscript>
+			<meta http-equiv="refresh" content="0; url=/en/root.html">
+			<p>Please enable JavaScript or choose your language:</p>
+			<a href="/de/root/" lang="de">Deutsch</a> | <a href="/en/root/" lang="en">English</a>
+		</noscript>
+	</body>
+</html>

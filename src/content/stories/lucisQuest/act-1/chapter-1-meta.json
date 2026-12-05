@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1 - Chapter 1: Tristesse",
+        "de": "Lucis Suche - Akt 1 - Kapitel 1: Tristesse"
+    },
+    "Keywords": {
+        "en": ["Luci", "Cascadia Bay", "Cape Esperance", "Lighthouse", "Kathy", "Kathryn", "Lara", "Friendship", "Loneliness", "Isolation", "Coming of Age", "Self-Discovery", "Chinook High School", "New Cascadia", "School Life", "Outsiderhood", "Art", "Drawings", "Oregon", "Hope"],
+        "de": ["Luci", "Cascadia Bay", "Cape Esperance", "Leuchtturm", "Kathy", "Kathryn", "Lara", "Freundschaft", "Einsamkeit", "Isolation", "Coming of Age", "Selbstfindung", "Chinook High", "New Cascadia", "Schulalltag", "Außenseitertum", "Kunst", "Zeichnungen", "Oregon", "Hoffnung"]
+    },
+    "SiteDescription": {
+        "en": "Join Luci at the beginning of a tear-filled, often difficult, yet just as often dreamlike journey, and meet alongside her someone who will soon turn her entire life upside down.",
+        "de": "Begleite Luci am Anfang einer tränenreichen, oft sehr schweren, nicht selten aber auch träumerischen Reise und lerne mit ihr jemanden kennen, der ihr Leben schnell völlig auf den Kopf stellen wird."
+    },
+    "Characters": ["joshua", "kathy", "lara", "luci", "mia", "missWilliams", "missesCole", "sophie", "tris"],
+    "Places": ["bitterroot", "cascadiaBay", "chinook", "harbor", "lighthouse", "lucisParentsHouse", "lucisHome"]
+}

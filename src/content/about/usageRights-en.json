@@ -1,0 +1,85 @@
+{
+    "lang": "en",
+    "type": "About",
+    "identifier": "usageRights",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Using Luci’s Story"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "As I’ve explained elsewhere, I never wanted Luci’s story to become something that belongs to me alone. If you’d like to know more, feel free to visit <a href=\"/en/about/lucisQuest/myIntention/\" lang=\"en\">here</a>."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Either way, that also means I would like to let others—if such people exist—use what I’ve created in their own creative projects. There is, however, an important distinction to keep in mind:"
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "en": "<b>The text itself</b>, Luci’s story, is protected by copyright. It may not be copied in full or in substantial part, nor published or redistributed elsewhere. Short quotations, clearly identified as such and within customary bounds, are of course unaffected."
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "en": "If you’d like to use <b>the universe, its lore, and its characters</b> in a project of your own, of any kind, I encourage you to do so. No separate permission is required."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "I also consider the following fair:"
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "en": "Whatever you set out to create should become a distinct work through your own creative effort."
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "en": "Please make it clear in an appropriate way that your work is based on my universe, my characters, or my story. You needn’t use any particular wording; what matters most to me is that its origins remain clear."
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "en": "Though I see my universe more as a point of departure than as something fixed, I ask you to preserve its fundamental qualities (its open, conciliatory, and humane spirit, for instance)."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "In any case:"
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "en": "Commercial use is <b>not</b> something I have in mind, and it is certainly not permitted without prior agreement. This has less to do with any fundamental desire for control than with the fact that commercial exploitation would run counter to my vision of making Luci and her stories accessible to everyone, without barriers."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "I’m truly glad you’re interested in Luci and her world, and that they seem to have inspired you. I could hardly have hoped for more."
+        }  
+    ]
+}

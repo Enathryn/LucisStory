@@ -1,0 +1,47 @@
+---
+
+import ChapterReader from "../../../../../../components/contentReader.astro";
+import PageInfo from "../../../../../../components/pageInfo.astro";
+import Data from "../../../../../../content/stories/lucisQuest/addendum/fellows/mia-en.json";
+import MetaData from "../../../../../../content/stories/lucisQuest/addendum/fellows/mia-meta.json";
+import { navPathRootEn } from "../../../../../../scripts/navigationRoot";
+import { countWords } from "../../../../../../scripts/wordCount.ts"; 
+import { getStoryTitle } from "../../../../../../scripts/headingGatherer.ts";
+import { getAddendumHeading } from "../../../../../../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../../../../../../scripts/headingGatherer.ts";
+
+const language = "en";
+const filePath = new URL("../../../../../../content/stories/lucisQuest/addendum/fellows/mia-en.json", import.meta.url);
+const computedWordCount = countWords(Data.Data, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+const keywords = MetaData.Keywords.en;
+export const character = MetaData.Character.en;
+const navHeading = getOtherHeading("LucisStory", language);
+const storyTitle = getStoryTitle(Data.novel, language);
+const identifier = getAddendumHeading(Data.novel, Data.type, Data.identifier, language);
+
+---
+
+<ChapterReader 
+  contentID="luci_mia"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn + " > " + navHeading + " > " + storyTitle + " > " + getOtherHeading("Addendum", language) + " > " + getOtherHeading("LucisFellows", language) + " > " + identifier}
+  language={language}
+  paragraphs={Data.Data}
+  kind="addendumFellows"
+  schemaProps={{
+    position: "addendum",
+    keywords: keywords,
+    character: [ character ],
+    description: siteDescription,
+    wordCount: computedWordCount
+  }}
+>
+
+<p class="pageBottomLink backLink"><a href="/en/stories/lucisQuest/addendum/fellows/" lang={language}>Try a different entry.</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={0}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

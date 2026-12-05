@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 19: A Familiar Longing",
+        "de": "Lucis Suche - Akt 4 - Kapitel 19: Vertrautes Sehnen"
+    },
+    "Keywords": {
+        "en": ["Familiar Longing", "Lucienne Tynion", "Luci", "Kathy Villars", "Bitterroot Academy", "Residence Hall", "Beginning College", "College Life", "New Beginnings", "Future", "Scholarship", "Campus Life", "Student ID", "Friendship", "Trust", "Support", "Memories", "Lara", "Ashley", "Grief", "Loss", "Identity", "Mental Health", "Self-Discovery", "Past", "Hope", "Doubt", "Home", "Growing Up", "Dorm Room", "Art Studies", "Drawing", "Ink", "Creativity", "Mountains", "Nature", "Cascadia Bay", "New Cascadia", "Student Life", "Elections", "Richard Thornton", "CCF", "Aaron", "Brayden", "Conflict with Authorities", "Legal Dispute", "Family Responsibility", "Therapy", "Memory Gaps", "Reality and Perception", "Douglas C. Engelbart Park", "New Haven Apizza", "A New Beginning"],
+        "de": ["Vertrautes Sehnen", "Lucienne Tynion", "Luci", "Kathy Villars", "Bitterroot Academy", "Wohnheim", "Studienbeginn", "Collegeleben", "Neuanfang", "Zukunft", "Stipendium", "Campusleben", "Studentenausweis", "Freundschaft", "Vertrauen", "Unterstützung", "Erinnerungen", "Lara", "Ashley", "Trauer", "Verlust", "Identität", "Psychische Gesundheit", "Selbstfindung", "Vergangenheit", "Hoffnung", "Zweifel", "Heimat", "Erwachsenwerden", "Wohnheimzimmer", "Kunststudium", "Zeichnen", "Tusche", "Kreativität", "Berge", "Natur", "Cascadia Bay", "New Cascadia", "Studentenleben", "Wahlen", "Richard Thornton", "CCF", "Aaron", "Brayden", "Behördenkonflikt", "Rechtsstreit", "Familienverantwortung", "Therapie", "Erinnerungslücken", "Realität und Wahrnehmung", "Douglas C. Engelbart Park", "New Haven Apizza", "Aufbruch"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she takes her first steps into a new life, only to learn from Kathy that there had been another one all along.",
+        "de": "Begleite Luci ein kleines Stück bei ihren ersten Schritten in ein neues Leben, bevor sie von Kathy erfährt, dass es da noch ein anderes gegeben hat."
+    },
+    "Characters": ["ashley", "dakota", "frank", "jasmin", "kathy", "kristine", "lara2", "liv", "luci", "mary", "misterThornton", "sky"],
+    "Places": ["bitterroot", "dormAtBitterroot", "cascadiaBay", "chinook", "enchantedDreams", "harbor"]
+}

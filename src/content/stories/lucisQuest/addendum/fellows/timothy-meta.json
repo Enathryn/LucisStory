@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Timothy",
+        "de": "Lucis Suche - Addendum - Timothy"
+    },
+    "Keywords": {
+        "en": ["Timothy", "Tim", "Nerd Culture", "Comic Book Store", "Geek Culture", "Cosplay", "Comics", "Second Home", "Friendship", "Community", "Pursuing Dreams", "Courage", "Self-Discovery", "Coming of Age", "Cascadia", "Oregon", "Tasha", "Support", "Twists of Fate", "Outsiders", "Welcoming Community", "Fantasy", "Science Fiction", "Geek Culture", "Belonging", "Sense of Home"],
+        "de": ["Timothy", "Tim", "Nerd Culture", "Comicladen", "Nerd-Kultur", "Cosplay", "Comics", "zweites Zuhause", "Freundschaft", "Gemeinschaft", "Träume verwirklichen", "Mut", "Selbstfindung", "Erwachsenwerden", "Cascadia", "Oregon", "Tasha", "Unterstützung", "Zufälle des Lebens", "Außenseiter", "Willkommenskultur", "Fantasy", "Science-Fiction", "Geek-Kultur", "Zugehörigkeit", "Heimatgefühl"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Timothy and his little refuge, which was not only the realization of a lifelong dream to him, but also a second home for Luci and many others.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Timothy und seinem kleinen Refugium, das nicht nur für ihn ein gelebter Traum war, sondern auch Luci und anderen ein zweites Zuhause gewesen ist."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Timothy Horvath",
+            "description": "Few people accompanied Luci for as long as Timothy did. Although she knew him only in his role as the owner of Nerd Culture, never having the chance to learn who he was beyond that, she always appreciated him for giving her, and so many others, a place of community, acceptance, and imagination."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Timothy Horvath",
+            "description": "Kaum jemand begleitete Luci damals so lange wie Timothy und obwohl sie ihn nur in seiner Rolle als Inhaber des Nerd Culture kannte, sie nie erfahren durfte, was er darüber hinaus war, schätzte sie ihn doch immer sehr dafür, dass er ihr, aber auch so vielen anderen, ein Ort der Gemeinschaft, der Akzeptanz und Fantasie schenkte."
+        }
+    }
+}

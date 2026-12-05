@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 4: A Roller Coaster of Emotions",
+        "de": "Lucis Suche - Akt 4 - Kapitel 4: Wechselbad der Gefühle"
+    },
+    "Keywords": {
+        "en": ["Emotional Whirlwind", "Luci", "Kathy", "Fiona", "Ashley", "Mother", "Family Secret", "Sister", "Grief", "Loss", "Self-Discovery", "Psychotherapy", "Mental Health", "Bitterroot Academy", "Enchanted Dreams", "Art", "Drawing", "Exhibition", "Coming of Age", "Memories", "Family", "Depression", "Hope", "Friendship", "Cascadia Bay", "Fiona", "Identity", "Past", "New Beginnings"],
+        "de": ["Wechselbad der Gefühle", "Luci", "Kathy", "Fiona", "Ashley", "Mutter", "Familiengeheimnis", "Schwester", "Trauer", "Verlust", "Selbstfindung", "Psychotherapie", "Mental Health", "Bitterroot Academy", "Enchanted Dreams", "Kunst", "Zeichnen", "Ausstellung", "Coming of Age", "Erinnerungen", "Familie", "Depression", "Hoffnung", "Freundschaft", "Cascadia Bay", "Fiona", "Identität", "Vergangenheit", "Neuanfang"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while on her courageous search for answers that, in the end, can offer her no comfort, leaving her to lose herself once more in a darkness she knows all too well.",
+        "de": "Begleite Luci ein kleines Stück auf ihrer mutigen Suche nach Antworten, die ihr am Ende aber kein Trost sein können, sodass sie sich einmal mehr in einer bekannten Finsternis verliert."
+    },
+    "Characters": ["ashley", "dakota", "fiona", "kathy", "kristine", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "missWilkerson", "misterThornton", "sky"],
+    "Places": ["ashleysPlace", "bitterroot", "cascadiaBay", "enchantedDreams", "lucisParentsHouse"]
+}

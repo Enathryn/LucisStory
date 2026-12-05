@@ -1,0 +1,39 @@
+---
+
+import ChapterReader from "../../components/contentReader.astro";
+import PageInfo from "../../components/pageInfo.astro";
+import Data from "../../content/contact-en.json";
+import MetaData from "../../content/contact-meta.json";
+import { navPathRootEn } from "../../scripts/navigationRoot";
+import { countWords } from "../../scripts/wordCount.ts"; 
+import { getOtherHeading } from "../../scripts/headingGatherer.ts";
+
+const language = "en";
+const filePath = new URL("../../content/contact-en.json", import.meta.url);
+const computedWordCount = countWords(Data.Data, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+
+---
+
+<ChapterReader 
+  contentID="contactMain"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn + " > " + getOtherHeading("Contact", language)}
+  language={language}
+  paragraphs={Data.Data}
+  kind="contact"
+>
+
+<p class="pageBottomLink"><a href="mailto:lucisstory@outlook.com">
+  Write an Email!
+</a></p>
+
+<p class="pageBottomLink backLink"><a href="/en/root/" lang={language}>
+  Back to Luci's Stories.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={0}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

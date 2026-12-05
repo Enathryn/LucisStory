@@ -1,0 +1,118 @@
+#nav-menu ul {
+    list-style: none;
+    margin: 0;
+    cursor: pointer;
+    border-radius: var(--borderRadius);
+    color: var(--darkBlue);
+}
+
+.dark #nav-menu ul {
+    color: var(--lightBlue);
+}
+
+#nav-menu li > span:hover{
+    border-radius: var(--borderRadius);
+    background-color: var(--darkBlue);
+    color: white;
+}
+
+.dark #nav-menu li > span:hover {
+    background-color: var(--lightBlue);
+    color: black;
+}
+
+/* #nav-menu a:hover, #nav-menu a:visited:hover {
+    color: white;
+}
+
+.dark #nav-menu a:visited:hover {
+    color: black;
+} */
+
+#nav-menu span:hover a, 
+#nav-menu span:hover a:visited {
+    color: white;
+}
+
+.dark #nav-menu span:hover a,
+.dark #nav-menu span:hover a:visited {
+    color: black;
+}
+
+#nav-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#nav-menu li > span {
+    display: block;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+/* Level 1 */
+#nav-menu > ul > li > span {
+    padding-left: 10px;
+}
+
+/* Level 2 */
+#nav-menu > ul > li > ul > li > span{
+    padding-left: 30px;
+}
+
+/* Level 3 */
+#nav-menu > ul > li > ul > li > ul > li > span {
+    padding-left: 50px;
+}
+
+/* Level 4 */
+#nav-menu > ul > li > ul > li > ul > li > ul > li > span {
+    padding-left: 70px;
+}
+
+/* Level 5 */
+#nav-menu > ul > li > ul > li > ul > li > ul > li > ul > li > span {
+    padding-left: 90px;
+}
+
+
+/* Collapsible labels */
+#nav-menu li > span {
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Keyboard accessibility */
+#nav-menu li > span:focus-visible {
+    outline: 2px solid var(--darkBlue);
+    outline-offset: 2px;
+}
+
+.dark #nav-menu li > span:focus-visible {
+    outline: 2px solid var(--lightBlue);
+    outline-offset: 0px;
+}
+
+.activeNavMenuElement {
+    font-weight: bold;
+}
+
+
+
+
+#nav-menu li.has-children > span {
+    display: flex;
+    align-items: center;
+}
+
+#nav-menu li.has-children > span::before {
+    content: "+";
+    font-size: 1rem;
+    margin-left: 0px;
+    width: 1rem;
+}
+
+#nav-menu li.has-children.expanded > span::before {
+    content: "–";
+}

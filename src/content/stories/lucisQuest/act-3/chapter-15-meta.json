@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 15: Light and Shadow",
+        "de": "Lucis Suche - Akt 3 - Kapitel 15: Licht und Schatten"
+    },
+    "Keywords": {
+        "en": ["Light and Shadow", "Luci", "Lucienne Tynion", "Lara", "Esther", "Tessie", "Ashley Finley", "Tris", "Kathy", "Stanley Hall", "Cascadia Bay", "Psychiatry", "Psychiatric Hospital", "Trauma", "Friendship", "Trust", "Hope", "Despair", "Self-Determination", "Psychosis", "Mental Health", "Isolation", "Involuntary Treatment", "Recovery", "Therapy", "Inner Strength", "Mental Well-Being", "Coming of Age", "Rain", "Loneliness", "Fear of Loss", "Identity", "Perception", "Self-Discovery", "Fate", "Art", "Drawing", "Loyalty", "Memories", "Light", "Shadow"],
+        "de": ["Licht und Schatten", "Luci", "Lucienne Tynion", "Lara", "Esther", "Tessie", "Ashley Finley", "Tris", "Kathy", "Stanley Hall", "Cascadia Bay", "Psychiatrie", "Psychiatrische Klinik", "Trauma", "Freundschaft", "Vertrauen", "Hoffnung", "Verzweiflung", "Selbstbestimmung", "Psychose", "Psychische Gesundheit", "Isolation", "Zwangsbehandlung", "Genesung", "Therapie", "Innere Stärke", "Mentale Gesundheit", "Coming of Age", "Regen", "Einsamkeit", "Verlustangst", "Identität", "Wahrnehmung", "Selbstfindung", "Schicksal", "Kunst", "Zeichnen", "Loyalität", "Erinnerungen", "Licht", "Schatten"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she tries to forget, to be strong, and she briefly loses her way, before a familiar promise finally guides her back in the right direction.",
+        "de": "Begleite Luci ein kleines Stück, während sie versucht, zu vergessen, stark zu sein, und kurz vom Weg abkommt, bevor ihr ein vertrautes Versprechen doch noch die richtige Richtung weist."
+    },
+    "Characters": ["ashley", "esther", "kathy", "lara2", "luci", "tris", "victoria"],
+    "Places": ["stanleyHall"]
+}

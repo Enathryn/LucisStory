@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 16: Hubris",
+        "de": "Lucis Suche - Akt 4 - Kapitel 16: Übermut"
+    },
+    "Keywords": {
+        "en": ["Overconfidence", "Kathy Villars", "Lucienne Tynion", "Luci", "Friendship", "Trust", "Depression", "Mental Health", "Nightmare", "Church", "Faith", "Religious Extremism", "Humanity", "Self-Harm", "Hope", "Bitterroot Academy", "College", "Beginning College", "Scholarship", "Residence Hall", "Courage", "Togetherness", "Family", "Aaron", "Brayden", "CCF", "Mr. Benson", "Abuse of Authority", "Social Injustice", "Kristine Thornton", "Comic Exhibition", "Enchanted Dreams", "Music", "Guitar", "Violin", "Creativity", "Cookies", "Baking", "Coming of Age", "Self-Doubt", "Support", "Cascadia Bay", "Dakota", "Sky", "Ronin"],
+        "de": ["Übermut", "Kathy Villars", "Lucienne Tynion", "Luci", "Freundschaft", "Vertrauen", "Depression", "psychische Gesundheit", "Albtraum", "Kirche", "Glaube", "Religiöser Extremismus", "Menschlichkeit", "Selbstverletzung", "Hoffnung", "Bitterroot Academy", "College", "Studienbeginn", "Stipendium", "Wohnheim", "Mut", "Zusammenhalt", "Familie", "Aaron", "Brayden", "CCF", "Mr. Benson", "Behördenwillkür", "Soziale Ungerechtigkeit", "Kristine Thornton", "Comic-Ausstellung", "Enchanted Dreams", "Musik", "Gitarre", "Geige", "Kreativität", "Cookies", "Backen", "Coming of Age", "Selbstzweifel", "Unterstützung", "Cascadia Bay", "Dakota", "Sky", "Ronin"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness how courageous, determined, and quick-witted she can be when others are being treated unjustly.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie mutig, bestimmt und schlagfertig sie sein kann, wenn anderen Unrecht getan wird."
+    },
+    "Characters": ["dakota", "kathy", "kristine", "luci", "mimi", "missWilliams", "missesGarcia", "misterBenson", "misterThornton", "sky"],
+    "Places": ["bitterroot", "dormAtBitterroot", "chinook", "enchantedDreams", "kathysHome"]
+}

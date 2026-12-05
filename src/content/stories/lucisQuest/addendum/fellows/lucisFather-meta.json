@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Luci's Father",
+        "de": "Lucis Suche - Addendum - Lucis Vater"
+    },
+    "Keywords": {
+        "en": ["Luci's Father", "Family", "Difficult Father-Daughter Relationship", "Emotional Distance", "Wealth", "Entrepreneurial Family", "Chemical Company", "Tillamook", "Cascadia Bay", "San Francisco", "Nob Hill", "Tradition", "Family Pressure", "Success", "Career", "Networks", "Power", "Influence", "Law Firm", "Better Solutions", "Environmental Law", "Labor Law", "Conservatism", "Patriotism", "Religion", "Morality", "Ruthlessness", "Meritocracy", "Disappointment", "Childhood", "Neglect", "Generational Conflict", "Social Inequality", "Self-Image", "Authority", "Prestige", "Family Legacy", "Success Ideology", "Character Study"],
+        "de": ["Lucis Vater", "Familie", "schwierige Vater-Tochter-Beziehung", "emotionale Distanz", "Wohlstand", "Unternehmerfamilie", "Chemieunternehmen", "Tillamook", "Cascadia Bay", "San Francisco", "Nob Hill", "Tradition", "Familiendruck", "Erfolg", "Karriere", "Netzwerke", "Macht", "Einfluss", "Anwaltskanzlei", "Better Solutions", "Umweltrecht", "Arbeitsrecht", "Konservatismus", "Patriotismus", "Religion", "Moral", "Rücksichtslosigkeit", "Leistungsdenken", "Enttäuschung", "Kindheit", "Vernachlässigung", "Generationskonflikt", "gesellschaftliche Ungleichheit", "Selbstbild", "Autorität", "Prestige", "familiäres Erbe", "Erfolgsideologie", "Charakterstudie"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on her father, and discover not only what kind of man he was, both in general and toward her, but also the impact his actions had on shaping the person she became.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu ihrem Vater und erfahre so aber nicht nur, wie er generell und zu ihre gewesen ist, sondern auch, was sein Verhalten mit ihr gemacht hat."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Pasquale Tynion",
+            "description": "On the one hand, Luci’s father was a self-employed and highly successful attorney, a man for whom no effort was too great and no method too questionable when it came to securing an advantage for his clients. He regarded laws and regulatory authorities as little more than obstacles, and in his private life, too, he consistently placed his own interests above all else. On the other hand, he was for many years seemingly happily married and firmly embedded within respected social circles. He was undoubtedly many things, but a father to his only daughter, Luci, who had never wanted anything else from him, he could never be."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Pasquale Tynion",
+            "description": "Auf der einen Seite war Lucis Vater ein selbstständiger und sehr erfolgreicher Rechtsanwalt, dem nichts zu schade und kein Weg zu weit war, um seinen Klienten einen Vorteil zu verschaffen. Gesetze und Regulierungsbehörden sah er dabei eher als lästig und auch private folgte er stets dem eigenen Vorteil. Auf der anderen war er lange und offenbar sehr glücklich verheiratet und gesellschaftlich in angesehene Kreise integriert. Er war sicher vieles, nur ein Vater konnte er seiner einzigen Tochter, Luci, die sich nie etwas anderes von ihm gewünscht hatte, nicht sein."
+        }
+    }
+}

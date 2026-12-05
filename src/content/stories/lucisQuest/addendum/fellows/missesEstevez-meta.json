@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mrs. Estevez",
+        "de": "Lucis Suche - Addendum - Mrs. Estevez"
+    },
+    "Keywords": {
+        "en": ["Mrs. Estevez", "Favorite Teacher", "Geography Class", "William Eliot Junior High School", "Childhood", "Memories", "Forgetting", "The Past", "School Years", "Nostalgia", "Fading Memories", "Luci", "Looking Back", "Youth", "People from the Past", "Personal History", "Narrator", "Worlds", "Memory Loss", "Appreciation"],
+        "de": ["Mrs. Estevez", "Lieblingslehrerin", "Geografieunterricht", "William Eliot Junior High School", "Kindheit", "Erinnerungen", "Vergessen", "Vergangenheit", "Schulzeit", "Nostalgie", "verschwommene Erinnerungen", "Luci", "Rückblick", "Jugend", "Menschen der Vergangenheit", "persönliche Geschichte", "Erzählerin", "Welten", "Erinnerungsverlust", "Wertschätzung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on her former geography teacher, Mrs. Estevez, and discover why she wishes she could remember her more clearly.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu ihrer alten Geografielehrerin Mrs. Estevez und erfahre, warum sie sich gern besser an sie erinnern würde."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Kimberly Estevez",
+            "description": "Mrs. Estevez was a geography teacher at William Eliot Junior High. She was probably many other things as well. For Luci, however, and likely for many of her former students, that was never really the case, even though she was always kind to her."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Kimberly Estevez",
+            "description": "Mrs. Estevez war Geografielehrerin an der William Eliot Junior High. Wahrscheinlich war sie noch sehr viel mehr. Für Luci, sicher aber auch viele andere ihrer Schüler, ist das jedoch nicht der Fall, obwohl sie stets gut zu ihr gewesen ist."
+        }
+    }
+}

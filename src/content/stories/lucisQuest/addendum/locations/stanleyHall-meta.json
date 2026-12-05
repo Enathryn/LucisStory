@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - The Stanley Hall Asylum",
+        "de": "Lucis Suche - Addendum - Das Stanley Hall Asylum"
+    },
+    "Keywords": {
+        "en": ["Stanley Hall Asylum", "Psychiatry", "Psychotherapy", "Mental Illness", "Inpatient Treatment", "Psychiatric Hospital", "Historic Mental Institution", "Luci", "Patient Experience", "Involuntary Commitment", "Mental Health", "Critique of the Healthcare System", "Group Therapy", "Human Dignity", "Patients' Rights", "Lobotomy", "Cardiazol Shock Therapy", "History of Medicine", "Medical Malpractice", "Trauma", "Cascadia", "Cascadia Bay", "Sparkling Creek", "Nephalem Highway", "Remote Clinic", "Neo-Gothic Architecture", "Asylum", "Locked Ward", "Open Ward", "Hospital Architecture", "Forest", "Isolation", "Prison-Like Atmosphere", "Nursing Staff", "Critique of Physicians", "Compassion", "Help and Care", "Social Responsibility", "Healthcare", "Institutional Violence", "Critique of Psychiatry", "Abuse of Power", "Patient Protection", "Therapy", "Humanity"],
+        "de": ["Stanley Hall Asylum", "Psychiatrie", "Psychotherapie", "Psychische Erkrankungen", "Stationäre Behandlung", "Psychiatrische Klinik", "Historische Heilanstalt", "Luci", "Patientenerfahrung", "Zwangseinweisung", "Psychische Gesundheit", "Kritik am Gesundheitssystem", "Gruppentherapie", "Menschenwürde", "Patientenrechte", "Lobotomie", "Cardiazolschocktherapie", "Medizingeschichte", "Fehlbehandlung", "Trauma", "Cascadia", "Cascadia Bay", "Sparkling Creek", "Nephalem Highway", "Abgelegene Klinik", "Neogotik", "Asyl", "Geschlossene Station", "Offene Station", "Krankenhausarchitektur", "Wald", "Isolation", "Gefängnisgefühl", "Pflegepersonal", "Ärztekritik", "Mitgefühl", "Hilfe und Fürsorge", "Soziale Verantwortung", "Gesundheitsversorgung", "Institutionelle Gewalt", "Psychiatriekritik", "Machtmissbrauch", "Patientenschutz", "Therapie", "Menschlichkeit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Stanley Hall Asylum and learn more about this unsettling institution, as well as Luci’s views on the often complicated and problematic role of psychiatry and psychotherapy.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zum Stanley Hall Asylum und erfahre mehr über diese unheimliche Klinik, aber auch Lucis Haltung zum oft problematischen Einsatz von Psychiatrie und Psychotherapie."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "The Stanley Hall Asylum",
+            "description": "Stanley Hall Asylum, located north of Cascadia Bay, is a psychiatric and forensic hospital with a long history and an equally infamous reputation. Above all, it illustrates what can happen when the care of vulnerable people becomes institutionalized and those responsible retreat behind laws, regulations, and procedures. When help ceases to be an offer and becomes a mandate, and the actual work of understanding and supporting people is treated as little more than an inconvenient byproduct. When something essential is missing. Something that even the most dedicated members of the staff can rarely make up for, no matter how hard they try."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Das Stanley Hall Asylum",
+            "description": "Das Stanley Hall Asylum nördlich von Cascadia Bay ist eine Klinik für Psychiatrie und Forensik mit einer langen Tradition und einem ebenso berüchtigten Ruf. Es zeigt vor allem, was passiert, wenn die Behandlung von Menschen institutionalisiert wird und man sich hinter Gesetzen und Verordnungen versteckt. Wenn Hilfe kein Angebot mehr ist, sondern ein Zwang und die eigentliche Arbeit mit den Menschen eher als störendes Beiprodukt gesehen wird. Wenn etwas Wichtiges fehlt. Etwas, das auch die Engagierten unter den Mitarbeitenden oft nur schwerlich auszugleichen vermögen."
+        }
+    }
+}

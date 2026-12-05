@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mimi",
+        "de": "Lucis Suche - Addendum - Mimi"
+    },
+    "Keywords": {
+        "en": ["Mimi", "Enchanted Dreams", "Community", "Regular Patrons", "Friendship", "Trust", "Past", "Courage", "Connection", "Cascadia", "Bitterroot Academy", "Journalist", "Encounters", "Memories", "Open-Mindedness", "Kindness", "Self-Discovery", "Interpersonal Relationships", "Reunion", "Life Paths"],
+        "de": ["Mimi", "Enchanted Dreams", "Gemeinschaft", "Stammgäste", "Freundschaft", "Vertrauen", "Vergangenheit", "Mut", "Verbundenheit", "Cascadia", "Bitterroot Academy", "Journalistin", "Begegnungen", "Erinnerungen", "Offenheit", "Freundlichkeit", "Selbstfindung", "Zwischenmenschliche Beziehungen", "Wiedersehen", "Lebenswege"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mimi, and discover how she first found in her an intriguing idea, then a friend, and ultimately even an ally.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mimi und erfahre mehr darüber, wie sie in ihr erst eine interessante Idee, dann eine Freundin und letztlich sogar eine Verbündete gefunden hat."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Miriam Yedlin",
+            "description": "Mimi is perhaps proof that even the people who accompany us only briefly or intermittently can leave a profound mark on our lives. Her openness and courage shaped Luci every bit as much as the passion with which she pursued her work as a journalist. Even though they rarely had much time together, Luci always looked forward to seeing Mimi."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Miriam Yedlin",
+            "description": "Mimi zeigt wohl recht gut, dass auch Menschen, die uns nur unregelmäßig oder flüchtig begleiten, einen großen Einfluss auf uns und unser Leben haben können. Ihre Offenheit und ihr Mut haben Luci zumindest ganz genauso geprägt wie die Leidenschaft, mit der sie ihrer journalistischen Arbeit nachging. Auch wenn sie nur selten viel Zeit miteinander verbracht haben, hat Luci sich doch immer darauf gefreut, Mimi zu sehen."
+        }
+    }
+}

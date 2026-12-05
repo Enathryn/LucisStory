@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1:Monotony",
+        "de": "Lucis Suche - Akt 1: Monotonie"
+    },
+    "Keywords": {
+        "en": ["Luci", "Lucienne Tynion", "Monotony", "Search for Reality", "Coming of Age", "Psychological Novel", "Character Study", "Melancholy", "Depression", "Loneliness", "Self-Discovery", "Friendship", "Loss", "Trauma", "Hope", "Healing", "Identity", "Outsiderhood", "Bullying", "Self-Harm", "Mental Health", "Inner Demons", "Emotional Growth", "Young Adult Novel", "Gothic Aesthetic", "Cascadia Bay", "Social Commentary", "Longing", "Trust", "Interpersonal Relationships", "A Novel About Loneliness and Hope", "Psychological Coming-of-Age Story", "Emotional Young Adult Novel", "A Story About Mental Health", "A Novel About Friendship and Loss", "Female Protagonist with Depression", "Dark Contemporary Novel", "Literary Character Development", "Goth Protagonist", "A Thought-Provoking Novel About Self-Discovery"],
+        "de": ["Luci", "Lucienne Tynion", "Monotonie", "Suche nach der Wirklichkeit", "Coming-of-Age", "Psychologischer Roman", "Charakterstudie", "Melancholie", "Depression", "Einsamkeit", "Selbstfindung", "Freundschaft", "Verlust", "Trauma", "Hoffnung", "Heilung", "Identität", "Außenseitertum", "Mobbing", "Selbstverletzung", "Mentale Gesundheit", "Innere Dämonen", "Emotionale Entwicklung", "Jugendroman", "Gothic Ästhetik", "Cascadia Bay", "Gesellschaftskritik", "Sehnsucht", "Vertrauen", "Zwischenmenschliche Beziehungen", "Roman über Einsamkeit und Hoffnung", "Psychologische Coming-of-Age-Geschichte", "Emotionaler Jugendroman", "Geschichte über mentale Gesundheit", "Roman über Freundschaft und Verlust", "Weibliche Hauptfigur mit Depressionen", "Düsterer Gegenwartsroman", "Literarische Charakterentwicklung", "Goth-Protagonistin", "Tiefgründiger Roman über Selbstfindung"]
+    },
+    "SiteDescription": {
+        "en": "Get to know Luci and discover what has always defined her. Accompany her on a journey through loneliness and darkness, but expect the occasional kind light along the way.",
+        "de": "Lerne Luci kennen und erfahre, was sie schon immer ausgemacht hat. Begleite sie auf einer Reise durch Einsamkeit und Dunkelheit, erwarte aber auch das ein oder andere freundliche Licht."
+    },
+    "Characters": ["principalBoyd", "frank", "jack", "kathy", "lara", "liv", "luci", "lucisMother", "lucisFather", "mary", "mia", "missWilliams", "missesAvena", "missesCole", "missesCollins", "missesEstevez", "misterMortensen", "misterPotts", "sophie", "tris"],
+    "Places": ["cascadiaBay", "chinook", "enchantedDreams", "harbor", "kathysHome", "larasOldHome", "lighthouse", "lucisParentsHouse", "lucisHome"]
+}

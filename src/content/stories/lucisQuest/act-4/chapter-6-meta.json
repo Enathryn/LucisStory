@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 6: Tentative Visions",
+        "de": "Lucis Suche - Akt 4 - Kapitel 6: Zögerliche Visionen"
+    },
+    "Keywords": {
+        "en": ["Shifting Perspectives", "Luci", "Lucienne Tynion", "Liv", "Mimi", "Sky", "Dakota", "Ronin", "Kristine Thornton", "Mr. Thornton", "Enchanted Dreams", "Cascadia Bay", "Community College", "GED", "Art", "Comic Exhibition", "Graphic Novel", "Batman", "Wonder Woman", "X-Men", "Maus", "Persepolis", "Creativity", "Self-Discovery", "Coming of Age", "Friendship", "Trust", "Mentorship", "Cultural Work", "Exhibition Concept", "Artists", "Social Justice", "Education", "Hope", "Future", "Exams", "Personal Growth"],
+        "de": ["Zögerliche Visionen", "Luci", "Liv", "Mimi", "Sky", "Dakota", "Ronin", "Kristine Thornton", "Mr. Thornton", "Enchanted Dreams", "Cascadia Bay", "Community College", "GED", "Kunst", "Comic-Ausstellung", "Graphic Novel", "Batman", "Wonder Woman", "X-Men", "Maus", "Persepolis", "Kreativität", "Selbstfindung", "Coming of Age", "Freundschaft", "Vertrauen", "Mentoring", "Kulturarbeit", "Ausstellungskonzept", "Künstler", "Soziale Gerechtigkeit", "Bildung", "Hoffnung", "Zukunft", "Prüfungen", "Persönliche Entwicklung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while on the path she walks with both hesitation and remarkable courage, as she begins to shape it herself, only to realize that she has already arrived.",
+        "de": "Begleite Luci ein kleines Stück auf ihrem Weg, den sie zögerlich und doch so mutig geht, während sie anfängt, ihn selbst zu gestalten, und doch schon längst angekommen ist."
+    },
+    "Characters": ["dakota", "liv", "luci", "lucisFather", "mimi", "misterThornton", "sky"],
+    "Places": ["cascadiaBay", "enchantedDreams"]
+}

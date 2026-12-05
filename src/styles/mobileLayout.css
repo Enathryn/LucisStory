@@ -1,0 +1,77 @@
+@media (max-width: 768px) {
+    #language-selector::before,
+    #theme-selector::before,
+    #fontSize-Selector::before {
+        display: none;
+    }
+}
+
+
+@media (max-width: 768px), (max-width: 1024px) and (orientation: portrait) {
+    body, html {
+        background-image: url("/assets/images/BG-mobil\(bright\).jpg");
+    }
+
+    body.dark {
+        background-image: url("/assets/images/BG-mobil\(dark\).jpg");
+    }
+
+    #nav-menu-area {
+        grid-row: 1;
+    }
+
+    #outerStoryContainer {
+        grid-row: 2;
+    }
+
+    #diary-area {
+        grid-row: 3;
+    }
+
+    #outerContainer {
+        grid-template-columns: 95%;
+        grid-template-rows: 0 100% 0;
+    }
+
+    #outerContainer:has(#nav-menu-area.navMenuTriggered) {
+        grid-template-columns: 95%;
+        grid-template-rows: 40% 60% 0;
+    }
+
+    #outerContainer:has(#nav-menu-area.diaryTriggered) {
+        grid-template-columns: 95%;
+        grid-template-rows: 0 60% 40%;
+    }
+
+    #outerContainer:has(#nav-menu-area.navMenuTriggered):has(#nav-menu-area.diaryTriggered) {
+        grid-template-columns: 95%;
+        grid-template-rows: 20% 50% 30%;
+    }
+
+    #nav-menu-area, #outerStoryContainer, #diary-area, #story-area {
+        grid-column: 1 !important;
+        min-width: 0;
+        max-width: 100%;
+        width: 100%;
+        margin: 5px 0;
+        height: calc(100% - 5px);
+        max-height: 100%;
+    }
+
+    #menu-btn, #diary-btn {
+        bottom: 5px;
+    }
+
+    #menu-btn {
+        left: 5px;
+    }
+
+    #diary-btn {
+        right: 5px;
+    }
+
+    .menu-btn img, .diary-btn img {
+        width: 40px;
+        height: 40px;
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - The Nerd Culture",
+        "de": "Lucis Suche - Addendum - Das Nerd Culture"
+    },
+    "Keywords": {
+        "en": ["Comic Book Store", "Nerd Culture", "Safe Haven", "Fantasy", "Comics", "Pokémon", "Magic: The Gathering", "Trading Cards", "Role-Playing Games", "Tabletop Gaming", "Dragon Figurines", "Sword Replicas", "Art Prints", "Passion", "Regular Customers", "Community", "Friendship", "Childhood Memories", "Timothy", "Tasha", "Moon Gardens", "Cascadia", "Other Worlds", "Imagination", "Self-Discovery", "Belonging", "Outsiderhood", "Sense of Home", "Comfort", "Personal Growth", "Living Your Dreams", "Inspiration", "Creativity", "Collecting", "Escapism", "Nostalgia"],
+        "de": ["Comicladen", "Nerd-Kultur", "Rückzugsort", "Fantasy", "Comics", "Pokémon", "Magic The Gathering", "Sammelkarten", "Rollenspiele", "Tabletop", "Drachenfiguren", "Schwertrepliken", "Kunstdrucke", "Leidenschaft", "Stammkunden", "Gemeinschaft", "Freundschaft", "Kindheitserinnerungen", "Timothy", "Tasha", "Moon Gardens", "Cascadia", "Andere Welten", "Fantasie", "Selbstfindung", "Zugehörigkeit", "Außenseitertum", "Heimatgefühl", "Geborgenheit", "Persönliche Entwicklung", "Träume leben", "Inspiration", "Kreativität", "Sammelleidenschaft", "Escapismus", "Nostalgie"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Nerd Culture, a place that may seem like little more than a store full of toys for adults to some, but for others, Luci included, serves as a gateway to another world.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zum Nerd Culture, das für die einen nur ein Laden mit Spielzeug für Erwachsene sein mag, während es für andere, wie auch Luci, das Tor in eine andere Welt ist."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "The Nerd Culture",
+            "description": "Located at 13 Francis Fletcher Drive on the southern edge of Cascadia’s historic district, Nerd Culture is many things beyond what first meets the eye. It is a gathering place, a source of community, and a space for meaningful exchange. More than anything, however, it offers an alternative: a world that may not always be real, yet all too often ought to be. Together with its owner, Timothy, it also stands as a reminder that money is not everything. That people can be rewarded in other ways, and that there are times when living a small fictional dream is far more fulfilling than spending a lifetime chasing a greater real one that always remains just out of reach."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Das Nerd Culture",
+            "description": "Das Nerd Culture im Francis Fletcher Drive 13 am südlichen Rand von Cascadias altem Stadtgebiet ist noch vieles neben den ganz offensichtlichen Aspekten. Es ist Treffpunkt, es bietet Gemeinschaft und Austausch, besonders aber auch eine Alternative. Eine Welt, die nicht immer real ist, es aber viel zu oft sein sollte. Vor allem ist es zusammen mit seinem Besitzer, Timothy, jedoch ebenso der Beweis dafür, dass Geld nicht alles ist. Dass man auch anders entlohnt werden kann und es manchmal erfüllender ist, einen kleinen, fiktiven Traum zu leben, als den großen, realen vergeblich hinterherzujagen."
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Ms. Lao",
+        "de": "Lucis Suche - Addendum - Ms. Lao"
+    },
+    "Keywords": {
+        "en": ["Ms. Lao", "Bitterroot Academy", "Student Affairs", "Academic Administrator", "College", "Students", "Rights and Responsibilities", "Orientation Program", "Guidance", "Study Abroad", "Administration", "Academic Life", "University Life", "Supporting Character", "Luci", "Memories", "Personal Perspective", "Respect", "Observation", "Coming of Age"],
+        "de": ["Ms. Lao", "Bitterroot Academy", "Studienangelegenheiten", "Dezernentin", "Hochschule", "Studierende", "Rechte und Pflichten", "Einführungsveranstaltung", "Orientierung", "Auslandsaufenthalte", "Verwaltung", "Akademisches Leben", "Universitätsalltag", "Nebenfigur", "Luci", "Erinnerungen", "persönliche Wahrnehmung", "Respekt", "Beobachtung", "Erwachsenwerden"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Dive deeper into Luci’s thoughts about Ms. Lao, the Director of Academic Affairs at Bitterroot Academy, who, to her, remained little more than a promise until the very end.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Ms. Lao, der Dezernentin für Studienangelegenheiten an der Bitterroot Academy, die für sie bis zuletzt aber eher ein Versprechen blieb."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Sela Lao",
+            "description": "As Director of Academic Affairs at Bitterroot Academy, Ms. Lao oversaw both students’ rights and their responsibilities. Yet many of the opportunities she offered, tempting as they often seemed, including those presented to Luci, were burdened by hidden barriers and conditions that ultimately served more to preserve appearances than to provide meaningful support."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Sela Lao",
+            "description": "Als Dezernentin für Studienangelegenheiten an der Bitterroot Academy kümmerte sich Ms. Lao um die studentischen Rechte, aber auch Pflichten, obwohl nicht wenige der oft sehr verlockenden Angebote, die sie auch Luci machte, aufgrund verborgener Hürden stets eher den schönen Schein wahren sollten."
+        }
+    }
+}

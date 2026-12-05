@@ -1,0 +1,65 @@
+---
+
+import ChapterReader from "../../../components/contentReader.astro";
+import PageInfo from "../../../components/pageInfo.astro";
+import Data from "../../../content/stories/lucisQuest-en.json";
+import MetaData from "../../../content/stories/lucisQuest-meta.json";
+import { navPathRootEn } from "../../../scripts/navigationRoot";
+import { countWords } from "../../../scripts/wordCount.ts"; 
+import { countWordsOverMultiChapters } from "../../../scripts/wordCount.ts";
+import { getFellows } from "../../../scripts/addendumGatherer.ts"; 
+import { getPlaces } from "../../../scripts/addendumGatherer.ts"; 
+import { getStoryTitle } from "../../../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../../../scripts/headingGatherer.ts";
+
+const language = "en";
+const filePath = new URL("../../../content/stories/lucisQuest-en.json", import.meta.url);
+const chapterFiles = import.meta.glob('../../../content/stories/lucisQuest/**/*.json', { eager: true });
+const computedWordCount = countWords(Data.Data, language);
+const computedWordCountChildren = countWordsOverMultiChapters(chapterFiles, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+const navHeading = getOtherHeading("LucisStory", language);
+const storyTitle = getStoryTitle(Data.novel, language);
+
+const characters = getFellows([  ], language);
+const places = getPlaces([  ], language);
+
+---
+
+<ChapterReader 
+  contentID="luci_Main"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn + " > " + navHeading + " > " + storyTitle}
+  language={language}
+  paragraphs={Data.Data}
+  kind="lucisQuest"
+> 
+
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/foreword/" lang={language}>
+  Experience the story from the very beginning.
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/" lang={language}>
+  Turn to the first act.
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/" lang={language}>
+  Turn to the second act.
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-3/" lang={language}>
+  Turn to the third act.
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-4/" lang={language}>
+  Turn to the fourth act.
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/addendum/" lang={language}>
+  Take a closer Look at the addendum.
+</a></p>
+
+<p class="pageBottomLink backLink"><a href="/en/root/" lang={language}>
+  Back to Luci's Stories.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={computedWordCountChildren}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

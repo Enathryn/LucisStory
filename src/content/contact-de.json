@@ -1,0 +1,25 @@
+{
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Contact",
+            "de": "Kontakt"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "If you'd like to share your thoughts on Luci's story or the project itself, feel free to write to me at lucisstory@outlook.com. You're also welcome to use the link below.",
+            "de": "Falls du deine Gedanken zu Lucis Geschichte oder dem Projekt an sich mit mir teilen möchtest, kannst du mir gern eine Mail an lucisstory@outlook.com schreiben. Nutze aber auch gern den Link, den du unten findest."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "I'd be delighted to hear your feedback, impressions, and constructive suggestions—and I'll gladly answer any questions, so far as I feel able.",
+            "de": "Ich würde mich sehr über Rückmeldungen, Eindrücke und konstruktive Verbesserungsvorschläge freuen, werde aber auch gern alle Fragen beantworten – solange ich mich dazu in der Lage sehe."
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "act": 3,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Akt 3: Verzweiflung"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Welches Kapitel aus dem dritten Akt möchtest du lesen?"
+        }
+    ]
+}

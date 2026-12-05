@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Dakota",
+        "de": "Lucis Suche - Addendum - Dakota"
+    },
+    "Keywords": {
+        "en": ["Dakota", "Friendship", "Companion", "Punk", "Activism", "Political Resistance", "Justice", "Nonviolence", "Gun Control", "Civil Disobedience", "Life on the Streets", "Freedom", "Rebellion", "Outsider", "Independence", "Discussions", "Forums", "Advocacy", "Idealism", "Critique of Authority", "Undercut", "Tattoos", "Leather Jacket", "Hairdresser", "Nerd", "Empathy", "Reserved", "Impulsive", "Character Portrait", "Missed Connection"],
+        "de": ["Dakota", "Freundschaft", "Weggefährtin", "Punk", "Aktivismus", "Politischer Widerstand", "Gerechtigkeit", "Gewaltfreiheit", "Waffenverbot", "Ziviler Ungehorsam", "Straßenleben", "Freiheit", "Rebellion", "Außenseiterin", "Unabhängigkeit", "Diskussionen", "Foren", "Engagement", "Idealismus", "Autoritätskritik", "Undercut", "Tätowierungen", "Lederjacke", "Friseurin", "Nerd", "Empathie", "Unnahbar", "Sprunghaft", "Charakterporträt", "Verpasste Bekanntschaft"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Dakota, and learn more about her restless spirit, a certain recklessness and rebellious streak, but also the loyal heart that lies beneath them.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Dakota und erfahre mehr über ihre Rastlosigkeit, eine gewisse Unbedachtheit und rebellische Ader, aber auch ihr treues Herz."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Dakota Maleev",
+            "description": "While many who choose a life on the road are running from something, Dakota was always searching. A search that carried her from South Dakota all the way to the West Coast. Luci was immediately fascinated not only by Dakota’s open and  outspoken attitude, as well as her deep skepticism toward authority, but also by her rebellious appearance. Those same traits, however, often landed Dakota in trouble. Even so, she never abandoned her convictions or strayed from the principles she believed in."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Dakota Maleev",
+            "description": "Während viele, die ein Leben auf der Straße wählen, vor etwas davonlaufen, war Dakota eher auf der Suche. Einer Suche, die sie von South Dakota bis an die Westküste geführt hat. Ihre offene, diskussionsfreudige und autoritätskritische Art hat Luci ebenso wie ihr rebellisches Äußeres gleich fasziniert, Dakota aber auch nicht selten in Schwierigkeiten gebracht. Dennoch ist sie nie von ihren Überzeugungen und Prinzipien abgerückt."
+        }
+    }
+}

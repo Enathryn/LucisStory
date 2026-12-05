@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - The Black Attic",
+        "de": "Lucis Suche - Addendum - Das Black Attic"
+    },
+    "Keywords": {
+        "en": ["Youth Center", "Self-Managed", "Autonomous", "Community", "Youth Culture", "Concerts", "Bands", "Rehearsal Rooms", "Festival", "Garden", "Creative Workshop", "Screen Printing", "Woodworking", "Film Workshop", "Library", "Social Work", "Grassroots Democracy", "Participation", "Left-Alternative", "Anti-Capitalism", "Subculture", "Meeting Place", "Personal Growth", "Safe Haven", "Music Scene", "Sustainability", "Recycled Art", "Youth Development", "Coming of Age", "Shyness", "Luci"],
+        "de": ["Jugendhaus", "selbstverwaltet", "autonom", "Gemeinschaft", "Jugendkultur", "Konzerte", "Bands", "Proberäume", "Festival", "Garten", "Kreativwerkstatt", "Siebdruck", "Holzbearbeitung", "Filmwerkstatt", "Bibliothek", "Sozialarbeit", "Basisdemokratie", "Mitbestimmung", "linksalternativ", "Antikapitalismus", "Subkultur", "Begegnungsort", "Persönlichkeitsentwicklung", "Rückzugsort", "Musikszene", "Nachhaltigkeit", "Recyclingkunst", "Jugendförderung", "Erwachsenwerden", "Schüchternheit", "Luci"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on the Black Attic, a youth club that entrusts young people with responsibility and offers not only a place to spend time, but often a sense of purpose and community as well.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zum Black Attic, einem Jugendclub, der jungen Menschen Verantwortung anvertraut und nicht nur einen Ort des Verweilens bietet, sondern oft auch Sinn und Gemeinschaft."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "The Black Attic",
+            "description": "The Black Attic, a colorful house surrounded by a lush green garden in the somewhat dreary northern part of Cascadia Bay, is the city’s last independent youth club. Run by the young people themselves, it teaches responsibility and self-determination while also providing a sense of purpose, belonging, and community."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Das Black Attic",
+            "description": "Das Black Attic, ein buntes, von einem grünen Garten umgebenes Haus gelegen im ein wenig tristen Norden von Cascadia Bay, ist der letzte freie Jugendclub der Stadt. Er wird von den jungen Menschen selbst verwaltet und zeigt ihnen dadurch Verantwortung und Selbstwirksamkeit, während er ihnen ebenso Sinn und Gemeinschaft bietet."
+        }
+    }
+}

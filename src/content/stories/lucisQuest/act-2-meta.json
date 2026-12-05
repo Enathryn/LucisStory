@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2: Hope",
+        "de": "Lucis Suche - Akt 2: Hoffnung"
+    },
+    "Keywords": {
+        "en": ["Luci", "Lucienne Delilah", "Lara", "Kathy", "Cascadia Bay", "Coming of Age", "Friendship", "Self-Discovery", "Outsider", "Identity", "Hope", "Loss", "Loneliness", "Longing", "Memories", "Healing", "Belonging", "Compassion", "Humanity", "Trust", "Mental Health", "Social Exclusion", "Homelessness", "Social Commentary", "Friendship and Love", "Personal Growth", "Interpersonal Relationships", "Search for Reality", "Growing Up", "Life Crises", "Novel", "Drama", "Contemporary Literature", "Character Development", "Emotional Story", "Melancholic", "Philosophical", "Socially Critical", "Hopeful", "Literary Fiction", "A Novel About Hope and Healing", "An Emotional Coming-of-Age Novel", "A Story of Friendship and Loss", "A Socially Critical Coming-of-Age Story", "A Literary Novel About Self-Discovery", "A Character Drama with Depth", "An Emotional Journey Through Loneliness and Hope", "A Philosophical Bildungsroman"],
+        "de": ["Luci", "Lucienne Delilah", "Lara", "Kathy", "Cascadia Bay", "Coming of Age", "Freundschaft", "Selbstfindung", "Außenseiterin", "Identität", "Hoffnung", "Verlust", "Einsamkeit", "Sehnsucht", "Erinnerungen", "Heilung", "Zugehörigkeit", "Mitgefühl", "Menschlichkeit", "Vertrauen", "psychische Gesundheit", "soziale Ausgrenzung", "Obdachlosigkeit", "gesellschaftliche Kritik", "Freundschaft und Liebe", "persönliche Entwicklung", "zwischenmenschliche Beziehungen", "Suche nach der Wirklichkeit", "Erwachsenwerden", "Lebenskrisen", "Roman", "Drama", "Gegenwartsliteratur", "Charakterentwicklung", "emotionale Geschichte", "melancholisch", "philosophisch", "sozialkritisch", "hoffnungsvoll", "literarische Fiktion", "Roman über Hoffnung und Heilung", "emotionaler Coming-of-Age-Roman", "Geschichte über Freundschaft und Verlust", "sozialkritische Jugendgeschichte", "literarischer Roman über Selbstfindung", "Charakterdrama mit Tiefgang", "emotionale Reise durch Einsamkeit und Hoffnung", "philosophischer Entwicklungsroman"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci as she makes her somewhat overwhelmed attempt to navigate life, finding her way back to Lara, only for everything to fall apart in the end.",
+        "de": "Begleite Luci bei ihrem etwas überforderten Versuch, ihr Leben zu meistern, während sie wieder zurück zu Lara findest und am Ende doch alles zerbricht."
+    },
+    "Characters": ["ashley", "frank", "joshua", "kathy", "kristine", "lara2", "liv", "luci", "lucisMother", "lucisFather", "mary", "mia", "misterBenson", "misterThornton", "sophie", "timothy", "tris"],
+    "Places": ["ashleysPlace", "blackAttic", "cascadiaBay", "cco", "enchantedDreams", "kathysHome", "lighthouse", "lucisParentsHouse", "lucisHome", "nerdCulture", "rvPark"]
+}

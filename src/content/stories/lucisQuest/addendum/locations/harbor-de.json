@@ -1,0 +1,56 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "type": "Location",
+    "identifier": "harbor",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "de": "Der Hafen"
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Die Geschichte des Hafens in Cascadia ist eine wirklich lange, die genaugenommen sogar bis über die Gründung der Stadt hinausreicht. Trotzdem – und das ist eigentlich wirklich traurig – lässt sie sich in recht wenigen Worten zusammenfassen."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Der Hafen bestand nämlich schon vor der Stadt in einer etwas anderen Weise, denn bereits die amerikanischen Ureinwohner aus den Salish-Stämmen, die dort lebten, waren mit Booten hinaus auf den Ozean gefahren, um Fische zu fangen oder Jagd auf Meeressäuger zu machen. Und sie sind wirklich weit hinausgefahren, denn: Verglichen mit den Booten, mit denen die Menschen – vor allem – aus Europa gekommen und an der Ostküste angelandet waren, wirkten ihre Kanus zwar sicher eher wie Spielzeug, doch eigentlich waren sie einfach nur in sehr beeindruckender Weise spezialisiert und ganz genau ausgetüftelt. Sie waren oft aus Zedernstämmen gefertigt, leicht und somit schnell und wendig, aber trotzdem in der Lage, längere Strecken auf dem offenen Meer zurückzulegen. Ich finde das wirklich faszinierend. So oder so gab es bereits so etwas wie einen Hafen, den die Neuankömmlinge – anfangs zusammen mit den ursprünglichen Nutzern – recht schnell ausgebaut haben, sodass er bald zum Herzstück einer neu entstehenden Siedlung wurde. Deshalb auch der Verweis auf den Hafen im ursprünglichen Namen der Stadt – Portus Vernalis."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "In den folgenden Jahrzehnten wurde der Hafen immer größer, geschäftiger und wichtiger. Er wurde – zusammen mit den Anfängen des Industriegebiets neben ihm – sein eigener kleiner Kiez, immer mehr Schiffe kamen dazu und das Meeresgetier, das man zuerst nur zur Selbstversorgung fing, wurde bald ein wichtiges Handelsgut, das der Stadt und den Menschen Wohlstand brachte, sie wohl aber auch stolz machte, denn noch heute finden sich überall Verweise auf diese Zeit und die tapferen Männer – und hoffentlich auch Frauen – die diese sicherlich nicht einfache Arbeit gemacht haben. Verweise, die leider mehr und mehr verblassen und oft schon lange in Vergessenheit geraten sind. Ich zumindest bin immer noch fast etwas ehrfürchtig, wenn ich mir vorstelle, wie sie an Deck ihrer schaukelnden Boote gestanden, sich festgehalten und dem für Oregon typischen Wind und Regen und den manchmal schon von Land aus betrachtet wirklich beängstigend wilden Wellen getrotzt haben."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Nachdem der Hafen und die kleine Flotte an ganz unterschiedlichen, aber meist sehr einfachen, kleinen Fischerbooten, die dort ständig ein- und wieder ausgelaufen waren, fast im Alleingang dafür gesorgt hatten, dass die Menschen in Cascadia keinen Hunger leiden mussten und später immer wohlhabender wurden, beachtete man beide am Ende des letzten Jahrhunderts leider immer weniger, obwohl lange darauf hingewiesen worden war, dass es den Fischern und ihren Familien immer schlechter geht, da sie immer weniger Fisch heimbringen und diesen aufgrund billigerer Alternativen von fernher auch schlechter absetzen konnten. Auf der einen Seite hat man das bedauert. Auf der anderen eben diesen billigen Fisch gekauft. Tatsächlich hielt sich schnell die öffentliche Meinung, dass sie aufgrund von Überfischung und der Verschmutzung der Küstenregionen selbst schuld an ihrem eigenen Untergang seien und kein Mitleid verdient hätten. Gänzlich von der Hand zu weisen ist das sicher nicht, doch ist es wohl sehr bezeichnend, dass sich gerade die Kreise immer wieder entsprechend geäußert und damit die öffentliche Wahrnehmung stark geprägt haben, die später erst den Hafen selbst und am Ende auch das angrenzende Industriegebiet erworben haben. Und das anscheinend deutlich lukrativer, als es das hätte sein sollen. Als es das noch eine kleine Weile zuvor gewesen wäre. Dass dabei die Thorntons einmal mehr im Mittelpunkt standen, mag nur verwundern, wenn man noch nie etwas von ihnen gehört hat."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Dass sie der Fischerei daraufhin den Stecker komplett zogen, ist wirklich traurig, auch wenn es zu diesem Zeitpunkt kaum noch Fischer gab, die ihrem Beruf nachgehen konnten. In den Jahren darauf, wurde der Hafen völlig umgebaut, um einer anspruchsvollen und gut betuchten Klientel zu entsprechen, die daraufhin auch wirklich mit ihren meist kleineren Yachten kam, um sich die Innenstadtbereiche rund um den Hafen und die Main Street hinauf anzuschauen. Eine Bereicherung für Cascadia waren sie jedoch nicht, da sie ihr Geld – wenn überhaupt – nur in den völlig überteuerten Geschäften und Cafés im und um den Hafen ausgaben. Trotzdem wandelte sich das gesamte Gebiet in diesen Tagen immer mehr. Die alten Geschäfte, Gasthäuser und Kneipen verschwanden und wurden durch teure Alternativen, die immer gleichen Souvenirläden, aber auch Edelboutiquen oder immer wieder auch Ferienwohnungen ersetzt. Mehr und mehr machten große Bereiche der Stadt deutlich, dass sie nicht länger für die Menschen da waren, die in ihr lebten. Was später in ganz Cascadia ein Ärgernis werden sollte, hatte am Hafen seinen Anfang."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Obwohl es eine kleine und recht laute Bewegung gab, die dagegen aufbegehrte, scheint sich mittlerweile kaum mehr jemand an die Zeit zu erinnern, da die Bucht voll von den oft etwas rustikal dahinratternden Booten war und es am Markt gegenüber dem Hafen all die frischen Leckereien gab."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Ich selbst freue mich immer darüber, eines der letzten beiden Fischerbote zu sehen, die jedoch nur noch sehr unregelmäßig ihren Weg auf offene Gewässer und glücklicherweise auch wieder zurückfinden. Ob die oft etwas ruppigen, aber immer sehr aufrechten und ein wenig geheimnisvollen Fischer noch immer etwas von ihrer Fahrt mitbringen, weiß ich aber nicht, denn ich habe mich nie getraut, sie zu fragen."
+        }
+    ]
+}

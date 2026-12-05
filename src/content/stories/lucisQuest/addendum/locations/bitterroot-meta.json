@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - The Bitterroot Academy",
+        "de": "Lucis Suche - Addendum - Die Bitterroot Academy"
+    },
+    "Keywords": {
+        "en": ["Bitterroot Academy", "Cascadia Bay", "School of the Arts", "College", "Salish", "Tillamook", "History", "Tradition", "Campus", "Main Building", "Brick Architecture", "Clock Tower", "Park Grounds", "Fountain", "Library", "Student Residence Hall", "Oregon Coast Range", "Arts Education", "Music", "Theater", "Literature", "Visual Arts", "Scholarships", "Equal Opportunity", "Student Life", "Swimming Team", "Black Bears", "Events", "Art Exhibitions", "Community", "Social Inequality", "Influence of the Thornton Family", "Dreams", "Self-Discovery", "Luci", "Longing", "Belonging", "Coming of Age", "Creativity", "Inspiration"],
+        "de": ["Bitterroot Academy", "Cascadia Bay", "Kunsthochschule", "College", "Salish", "Tillamook", "Geschichte", "Tradition", "Campus", "Hauptgebäude", "Backsteinarchitektur", "Uhrturm", "Parkanlage", "Brunnen", "Bibliothek", "Studentenwohnheim", "Oregon Coast Range", "Künstlerische Ausbildung", "Musik", "Theater", "Literatur", "Bildende Kunst", "Stipendien", "Chancengleichheit", "Studierendenleben", "Schwimmteam", "Black Bears", "Veranstaltungen", "Kunstausstellungen", "Gemeinschaft", "Soziale Ungleichheit", "Einfluss der Thornton-Familie", "Träume", "Selbstfindung", "Luci", "Sehnsucht", "Zugehörigkeit", "Erwachsenwerden", "Kreativität", "Inspiration"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Bitterroot Academy and the significance this venerable college of the arts holds not only for her, but for Cascadia as a whole.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zur Bitterroot Academy und die Bedeutung, die dieses altehrwürdige Kunst-College nicht nur für sie, sondern auch Cascadia im Allgemeinen hat."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "The Bitterroot Academy",
+            "description": "Bitterroot Academy is a college of the arts nestled in the mountains above Cascadia Bay. Over the course of its hundred-year history, it has earned a prestigious reputation that reaches far beyond the borders of Oregon, even though its former glory has been showing signs of fading for quite some time."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Die Bitterroot Academy",
+            "description": "Die Bitterroot Academy ist ein Kunst-College in den Bergen über Cascadia Bay, das sich in seiner einhundertjährigen Geschichte einen erstklassigen Ruf weit über Oregons Grenzen hinaus erarbeitet hat, obwohl der alte Glanz schon eine kleine Weile bröckelt."
+        }
+    }
+}

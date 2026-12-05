@@ -1,0 +1,20 @@
+---
+
+interface Props {
+  language: string;
+}
+
+const { language } = Astro.props;
+
+const t = {
+  en: "© 2026, Sebastian Bartsch. All rights reserved.",
+  de: "© 2026, Sebastian Bartsch. Alle Rechte vorbehalten."
+};
+
+const text = t[language as keyof typeof t] ?? t["en"];
+
+---
+
+<div id="footer">
+    <p id="footer-text">{text}</p>
+</div>

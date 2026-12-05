@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 4: Stormy Times",
+        "de": "Lucis Suche - Akt 2 - Kapitel 4: Stürmische Zeiten"
+    },
+    "Keywords": {
+        "en": ["Stormy Times", "Luci", "Kathy", "Aaron", "Brayden", "Lara", "Cascadia Bay", "Friendship", "Family", "Fear of the Future", "Growing Up", "Coming of Age", "Art", "Literature", "The Tempest", "William Shakespeare", "School Project", "Hope", "Loss", "Grief", "Career Choice", "Self-Doubt", "Gallery", "Enchanted Dreams", "Comic Book Store", "Nerd Culture", "Marshall Plan", "Sisterly Love", "Siblings", "Rain", "Storm", "Cascadia", "Young Adult"],
+        "de": ["Stürmische Zeiten", "Luci", "Kathy", "Aaron", "Brayden", "Lara", "Cascadia Bay", "Freundschaft", "Familie", "Zukunftsängste", "Erwachsenwerden", "Coming of Age", "Kunst", "Literatur", "The Tempest", "William Shakespeare", "Schulprojekt", "Hoffnung", "Verlust", "Trauer", "Berufswahl", "Selbstzweifel", "Galerie", "Enchanted Dreams", "Comicladen", "Nerd Culture", "Marshallplan", "Schwesternliebe", "Geschwister", "Regen", "Sturm", "Cascadia", "Young Adult"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while on a visit to Kathy and her brothers, where she gets to experience a bit of the familial warmth that has so often been denied to her.",
+        "de": "Begleite Luci ein kleines Stück während eines Abstechers zu Kathy und ihren Brüdern, wo sie ein wenig familiäre Wärme erlebt, die ihr selbst viel zu oft verwehrt geblieben ist."
+    },
+    "Characters": ["frank", "kathy", "lara2", "liv", "luci", "misterBenson", "timothy"],
+    "Places": ["cascadiaBay", "enchantedDreams", "kathysHome", "nerdCulture"]
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Tris",
+        "de": "Lucis Suche - Addendum - Tris"
+    },
+    "Keywords": {
+        "en": ["Tris", "Beatrice Conrad", "Chinook High", "Wealthy Family", "Seattle", "Only Child", "Art", "Theater", "Photography", "Popularity", "Public Image", "Arrogance", "Self-Presentation", "Manipulation", "Bullying", "Condescension", "Social Hierarchy", "Drama", "School Life", "Recognition", "Status Consciousness", "Fashion", "Beauty", "Vanity", "Joshua", "Mia", "Sophie", "Loneliness", "Emotional Wounds", "Self-Doubt", "Observation", "Prejudice", "Friendship", "Popularity", "Facade"],
+        "de": ["Tris", "Beatrice Conrad", "Chinook High", "reiche Familie", "Seattle", "Einzelkind", "Kunst", "Theater", "Fotografie", "Popularität", "Außendarstellung", "Arroganz", "Selbstinszenierung", "Manipulation", "Mobbing", "Herablassung", "soziale Hierarchie", "Drama", "Schulalltag", "Anerkennung", "Statusdenken", "Mode", "Schönheit", "Eitelkeit", "Joshua", "Mia", "Sophie", "Einsamkeit", "Verletzungen", "Selbstzweifel", "Beobachtung", "Vorurteile", "Freundschaft", "Beliebtheit", "Fassade"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Tris, and discover why the disdain with which Tris treated her never truly let go of her, but also how remarkably different people can be shaped by experiences and motivations that are, at their core, so very similar.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Tris und erfahre, warum es Luci nie losgelassen hat, wie abfällig Tris zu ihr war, aber auch, wie unterschiedlich ganz ähnliche Erfahrungen und Motivationen Menschen prägen können."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Beatrice Conrad",
+            "description": "In her search for a place of her own in the world, for recognition and a sense of purpose, Tris chose a path that demanded much from the people around her, who often suffered because of it. During their time together at Chinook High School, that path left its marks on Luci especially. Yet in her quest to find herself, Tris was often the one standing most firmly in her own way."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Beatrice Conrad",
+            "description": "Auf der Suche nach ihrem eigenen Platz in der Welt, nach Anerkennung und Bedeutung wählte Tris einen Weg, der nicht nur ihren Mitmenschen einiges abverlangte, unter dem sie nicht selten sehr zu leiden hatten. Der während ihrer gemeinsamen Zeit an der Chinook High School vor allem auch bei Luci Narben hinterließ. Auf der Suche nach sich selbst stand Tris sich nicht selten am meisten selbst im Weg."
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 15: Worldquake",
+        "de": "Lucis Suche - Akt 2 - Kapitel 15: Weltenbeben"
+    },
+    "Keywords": {
+        "en": ["Worldquake", "Luci", "Lara", "Ashley Finley", "Enathryn", "Rilmíriel", "Psychotherapy", "Identity Crisis", "Trauma", "Social Anxiety", "Dysthymia", "Depression", "Anthropophobia", "Mental Health", "Self-Image", "Anxiety Disorder", "Imaginary Friend", "Coping Mechanism", "Psychological Assessment", "Loss", "Reality and Perception", "Fantasy", "Dragonrock", "Between Realities", "Hope", "Despair", "Inner Conflict", "Coming of Age", "Queer Story", "Emotional Growth"],
+        "de": ["Weltenbeben", "Luci", "Lara", "Ashley Finley", "Enathryn", "Rilmíriel", "Psychotherapie", "Identitätskrise", "Trauma", "Sozialangst", "Dysthymie", "Depression", "Anthropophobie", "Mentale Gesundheit", "Selbstbild", "Angststörung", "Imaginärer Freund", "Bewältigungsmechanismus", "Psychologische Diagnostik", "Verlust", "Realität und Wahrnehmung", "Fantasy", "Drachenfels", "Zwischen den Realitäten", "Hoffnung", "Verzweiflung", "Innere Konflikte", "Coming of Age", "Queere Geschichte", "Emotionale Entwicklung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as the very people who only want to help her become the ones who shake her entire world to its foundations, leaving it to shatter into countless tiny pieces with a deafening crash.",
+        "de": "Begleite Luci ein kleines Stück, während gerade die Menschen, die ihr doch nur helfen wollen, dafür sorgen, dass ihre gesamte Welt erschüttert wird und klirrend in unzählige kleine Teile zerspringt."
+    },
+    "Characters": ["ashley", "frank", "kristine", "lara2", "luci"],
+    "Places": ["ashleysPlace", "cascadiaBay"]
+}

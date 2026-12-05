@@ -1,0 +1,55 @@
+---
+
+import ChapterReader from "../../../../../components/contentReader.astro";
+import PageInfo from "../../../../../components/pageInfo.astro";
+import Data from "../../../../../content/stories/lucisQuest/act-1/chapter-4-en.json";
+import MetaData from "../../../../../content/stories/lucisQuest/act-1/chapter-4-meta.json";
+import { navPathRootEn } from "../../../../../scripts/navigationRoot";
+import { countWords } from "../../../../../scripts/wordCount.ts"; 
+import { getFellows } from "../../../../../scripts/addendumGatherer.ts"; 
+import { getPlaces } from "../../../../../scripts/addendumGatherer.ts"; 
+import { getStoryHeading } from "../../../../../scripts/headingGatherer.ts";
+import { getStoryTitle } from "../../../../../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../../../../../scripts/headingGatherer.ts";
+
+const language = "en";
+const filePath = new URL("../../../../../content/stories/lucisQuest/act-1/chapter-4-en.json", import.meta.url);
+const computedWordCount = countWords(Data.Data, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+const keywords = MetaData.Keywords.en;
+const characters = getFellows(MetaData.Characters, language);
+const places = getPlaces(MetaData.Places, language);
+const navHeading = getOtherHeading("LucisStory", language);
+const storyTitle = getStoryTitle(Data.novel, language);
+const actHeading = getStoryHeading(Data.novel, Data.act, -1, language);
+const chapterHeading = getStoryHeading(Data.novel, Data.act, Data.chapter, language);
+
+---
+
+<ChapterReader 
+  contentID="luci_A1_C4"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn + " > " + navHeading + " > " + storyTitle + " > " + actHeading + " > " + chapterHeading}
+  language={language}
+  paragraphs={Data.Data}
+  kind="story"
+  schemaProps={{
+    position: "1_4",
+    keywords: keywords,
+    character: characters,
+    contentLocation: places,
+    description: siteDescription,
+    wordCount: computedWordCount
+  }}
+> 
+
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-5/" lang={language}>Continue to the fifth chapter.</a></p>
+
+<p class="pageBottomLink backLink"><a href="/en/stories/lucisQuest/act-1/chapter-3/" lang={language}>Back to the third chapter.</a></p>
+<p class="pageBottomLink backLink"><a href="/en/stories/lucisQuest/" lang={language}>Back to the overview.</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={0}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

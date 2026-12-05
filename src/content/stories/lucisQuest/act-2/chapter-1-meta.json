@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 1: Brave Old World",
+        "de": "Lucis Suche - Akt 2 - Kapitel 1: Schöne alte Welt"
+    },
+    "Keywords": {
+        "en": ["Beautiful Old World", "Luci", "Lara", "Kathy", "Cascadia Bay", "Cemetery", "Friendship", "Reunion", "Hope", "Memories", "Coming of Age", "Grief", "Loss", "Identity", "Goth", "Library", "Comics", "Nerd Culture", "Lighthouse", "Self-Discovery", "Rain", "Human Relationships", "Oregon", "New Beginnings", "Melancholy", "Trust", "Everyday Life"],
+        "de": ["Schöne alte Welt", "Luci", "Lara", "Kathy", "Cascadia Bay", "Friedhof", "Freundschaft", "Wiedersehen", "Hoffnung", "Erinnerungen", "Coming of Age", "Trauer", "Verlust", "Identität", "Goth", "Bibliothek", "Comics", "Nerd Culture", "Leuchtturm", "Selbstfindung", "Regen", "Zwischenmenschliche Beziehungen", "Oregon", "Neuanfang", "Melancholie", "Vertrauen", "Alltagsleben"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Lara for a little while on their journey through their rain-soaked hometown, and experience alongside them something almost resembling everyday normality and peace.",
+        "de": "Begleite Luci und Lara ein kleines Stück auf ihrem gemeinsamen Weg durch ihre verregnete Heimatstadt und erlebe mit ihnen fast so etwas wie Alltäglichkeit und Ruhe."
+    },
+    "Characters": ["dakota", "kathy", "lara2", "luci", "lucisGrandparents", "sky", "timothy"],
+    "Places": ["blackAttic", "cascadiaBay", "harbor", "lighthouse", "nerdCulture"]
+}

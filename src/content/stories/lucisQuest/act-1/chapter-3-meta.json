@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1 - Chapter 3: Better Times",
+        "de": "Lucis Suche - Akt 1 - Kapitel 3: Schönere Zeiten"
+    },
+    "Keywords": {
+        "en": ["Luci", "Lara", "Friendship", "Childhood", "Memories", "William Eliot Junior High School", "Cascadia Bay", "Fire Watchtower", "Coming of Age", "Youth", "Nature", "Trust", "School", "Oregon", "Adventure", "Mysterious Place", "Togetherness", "Loss", "Nostalgia", "Better Times"],
+        "de": ["Luci", "Lara", "Freundschaft", "Kindheit", "Erinnerungen", "William Eliot Junior High School", "Cascadia Bay", "Feuerwachturm", "Coming of Age", "Jugend", "Natur", "Vertrauen", "Schule", "Oregon", "Abenteuer", "Geheimnisvoller Ort", "Zusammenhalt", "Verlust", "Nostalgie", "Schönere Zeiten"]
+    },
+    "SiteDescription": {
+        "en": "Join Luci and relive, by her side, a day long gone yet filled with immense happiness, spent with her best friend during one of their many small, and yet so very special, adventures.",
+        "de": "Begleite Luci und erlebe an ihrer Seite einen lang vergangenen, aber unheimlich glücklichen Tag mit ihrer besten Freundin während eines ihrer vielen kleinen und doch so besonderen Abenteuern."
+    },
+    "Characters": ["frank", "lara", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "mary", "missesEstevez"],
+    "Places": ["cascadiaBay", "lighthouse", "larasOldHome"]
+}

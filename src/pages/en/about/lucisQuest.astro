@@ -1,0 +1,53 @@
+---
+
+import ChapterReader from "../../../components/contentReader.astro";
+import PageInfo from "../../../components/pageInfo.astro";
+import Data from "../../../content/about/lucisQuest-en.json";
+import MetaData from "../../../content/about/lucisQuest-meta.json";
+import { navPathRootEn } from "../../../scripts/navigationRoot";
+import { countWords } from "../../../scripts/wordCount.ts";
+import { countWordsOverMultiChapters } from "../../../scripts/wordCount.ts"; 
+
+const language = "en";
+const filePath = new URL("../../../content/about/lucisQuest-en.json", import.meta.url);
+const chapterFiles = import.meta.glob('../../../content/about/lucisQuest/**/*.json', { eager: true });
+const computedWordCount = countWords(Data.Data, language);
+const computedWordCountChildren = countWordsOverMultiChapters(chapterFiles, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+
+---
+
+<ChapterReader 
+  contentID="about_aboutMe"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn + " > Project Background > Luci’s Quest for Reality"}
+  language={language}
+  paragraphs={Data.Data}
+  kind="about"
+>
+
+<p class="pageBottomLink"><a href="/en/about/lucisQuest/lucisOrigin/" lang={language}>
+  How Luci's Story came to be.
+</a></p>
+<p class="pageBottomLink"><a href="/en/about/lucisQuest/whatHerStoryIs/" lang={language}>
+  What Luci's Story wants to be… and what it doesn't.
+</a></p>
+<p class="pageBottomLink"><a href="/en/about/lucisQuest/myIntention/" lang={language}>
+  My Intention.
+</a></p>
+<p class="pageBottomLink"><a href="/en/about/lucisQuest/themesAndMotifs/" lang={language}>
+  Themes and Motifs.
+</a></p>
+<p class="pageBottomLink"><a href="/en/about/lucisQuest/willThereBeASequel/" lang={language}>
+  Will Luci's Story continue.
+</a></p>
+
+<p class="pageBottomLink backLink"><a href="/en/about/" lang={language}>
+  Back to the overview.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={computedWordCountChildren}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

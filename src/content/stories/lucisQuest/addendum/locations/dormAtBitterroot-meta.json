@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Bitterroot Residence Hall",
+        "de": "Lucis Suche - Addendum - Das Wohnheim der Bitterroot"
+    },
+    "Keywords": {
+        "en": ["Bitterroot Academy", "Residence Hall", "Campus Life", "Students", "Common Areas", "Dorm Rooms", "Residential Wings", "Women's Dormitory", "Men's Dormitory", "Lounges", "Kitchen", "Dining Area", "Restrooms", "Shower Rooms", "Fitness Center", "Brick Building", "Architecture", "Scenic View", "Mountains", "Ocean", "Campus", "Green Spaces", "Nature", "Lamp Posts", "Student Life", "Scholarship", "Botanical Garden", "Dormitory Culture", "Community", "College Experience"],
+        "de": ["Bitterroot Academy", "Wohnheim", "Campusleben", "Studierende", "Gemeinschaftsräume", "Zimmer", "Wohnflügel", "Mädchenwohntrakt", "Jungenwohntrakt", "Aufenthaltsräume", "Küche", "Essbereich", "Waschräume", "Duschräume", "Fitnessbereich", "Backsteingebäude", "Architektur", "Aussicht", "Berge", "Ozean", "Campus", "Grünanlage", "Natur", "Laternen", "Studentenleben", "Stipendium", "Botanischer Garten", "Wohnheimkultur", "Gemeinschaft", "College-Erfahrung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Bitterroot Academy’s residence halls and discover why only a fortunate few students ever get the chance to spend these formative years in such a dreamy and unforgettable place.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zum Wohnheim der Bitterroot Academy und erfahre, warum immer nur wenige Studierende in den Genuss kommen, diese wichtigen Lebensjahre an diesem verträumten Ort zu verbringen."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "Bitterroot Residence Hall",
+            "description": "Built only a few years after Bitterroot Academy was transformed into a college, the residence hall stands beside the imposing main building, surrounded by its own picturesque campus of carefully maintained greenery. As the years passed and more students began arriving in Cascadia from far away, a second residence hall was eventually constructed at the foot of the mountains, offering not only greater capacity but also easier access. Since then, securing a place in the original residence hall has become not only a rare and costly privilege, but something of a status symbol as well."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Das Wohnheim der Bitterroot",
+            "description": "Errichtet nur wenige Jahre nachdem die Bitterroot in ein College umgewandelt wurde, liegt das Wohnheim direkt neben dem imposanten Hauptgebäude umgeben von einem eigenen kleinen Campus in gepflegtem Grün. Da mit den Jahren immer mehr Studierende von weither nach Cascadia gekommen waren, wurde schließlich ein weiteres Wohnheim unten am Fuße der Berge errichtet, das nicht nur mehr Plätze, sondern auch einfachen Zugang bietet. Seither ist es nicht nur ein großes, kostspieliges Glück, einen Platz im Wohnheim zu ergattern, sondern auch eine Art Statussymbol."
+        }
+    }
+}

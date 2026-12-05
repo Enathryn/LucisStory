@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Liv",
+        "de": "Lucis Suche - Addendum - Liv"
+    },
+    "Keywords": {
+        "en": ["Liv", "Luci", "Friendship", "Mentor", "Art", "Culture", "Community", "Cascadia", "Enchanted Dreams",  "Gallery", "Café", "Bar", "Live Music", "Readings", "Solidarity", "Belonging", "Self-Discovery", "Individuality", "Creativity", "Authenticity", "Eccentric Style", "Tattoos", "Artistic Scene", "Open-Mindedness", "Curiosity", "Acceptance", "Outsiders", "Trust", "Thoughtfulness", "Memories"],
+        "de": ["Liv", "Luci", "Freundschaft", "Mentorin", "Kunst", "Kultur", "Gemeinschaft", "Cascadia", "Enchanted Dreams", "Galerie", "Café", "Bar", "Live-Musik", "Lesungen", "Zusammenhalt", "Zugehörigkeit", "Selbstfindung", "Individualität", "Kreativität", "Authentizität", "Exzentrischer Stil", "Tätowierungen", "Künstlerische Szene", "Offenheit", "Neugier", "Akzeptanz", "Außenseiter", "Vertrauen", "Nachdenklichkeit", "Erinnerungen"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Liv, who gave her not only a second home, but above all the opportunity to grow, find herself, and pursue her own path within a safe and nurturing environment.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Liv, die Luci nicht nur ein zweites Zuhause, sondern vor allem die Möglichkeit geschenkt hat, in geschütztem Rahmen zu wachsen und sich selbst zu verwirklichen."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Liv Glapion",
+            "description": "Although Liv never followed the conventional path, dropped out of college, and always chose to pursue her own ideals, even when it meant going without for long stretches of her life, she ultimately succeeded in turning her dream into reality. She shares that dream with everyone through the Enchanted Dreams, a small art café on the shores of Lake Adeline, where she offers people not only a sense of community, but also fresh inspiration and new perspectives."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Liv Glapion",
+            "description": "Obwohl Liv nicht den klassischen Weg gegangen ist, ihr Studium abgebrochen hat und stets eigenen Idealen gefolgt war, obwohl sie deshalb über weite Strecken auf viel verzichten musste, hat sie es am Ende geschafft, ihren Traum zu verwirklichen. Einen Traum, den sie in Form des Enchanted Dreams, einem kleinen Kunst-Café am Lake Adeline, wo sie den Menschen nicht nur Gemeinschaft, sondern auch neue Anregungen schenkt, mit allen teilt."
+        }
+    }
+}

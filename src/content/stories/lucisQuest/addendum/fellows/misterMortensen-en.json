@@ -1,0 +1,32 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "type": "Fellow",
+    "identifier": "misterMortensen",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "en": "Mr. Mortensen"
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "I never exchanged a word with Mr. Mortensen. In fact, I only ever met him once, in his role as legal counsel for Tris’s family. He’d come all the way from Seattle. I never understood what that was about, because—if I remember right—he didn’t even say anything. They probably wanted to make sure I wouldn’t get off so easily. Apparently, he did his job very well, then. Apparently, he was a fairly successful lawyer. I wonder if he had anything else in common with my father. But I don’t want to make any assumptions about him."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "Otherwise, Mr. Mortensen was an older man who seemed to like wrapping himself in expensive suits. He was tall and seemed to still get plenty of exercise despite his age. He had a mustache, brown hair with a part just left of center, and no trace of emotion anywhere—not even in his gray-blue eyes. Maybe it hadn’t always been that way, and it was more because of the situation, but still."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "I’ve never liked people like him. The kind who only represent the interests of people who don’t really lack for anything, who have never truly been left wanting. People who can afford it. I didn’t like them because they could have done so much good, but in the end they always chose money or prestige. On the other hand… If that’s what matters to them, what gives their lives meaning, who am I to hold it against them?"
+        }
+    ]
+}

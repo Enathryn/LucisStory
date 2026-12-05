@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 15: Humanity",
+        "de": "Lucis Suche - Akt 4 - Kapitel 15: Menschlichkeit"
+    },
+    "Keywords": {
+        "en": ["Humanity", "Lucienne Tynion", "Luci", "Kathy", "Mr. Thornton", "Family Conflict", "Father-Daughter Relationship", "Art", "Comic", "Graphic Novel", "Exhibition", "Bitterroot Academy", "Beginning College", "Art Studies", "Friendship", "Loss", "Grief", "Robin Williams", "Humanity in Art", "Self-Doubt", "Identity", "Fantasy", "Hero's Journey", "Creativity", "Comics", "The Sandman", "Neil Gaiman", "Nerd Culture", "Magic: The Gathering", "TCG", "Superheroes", "Superman", "Hope", "Melancholy", "Personal Growth", "Growing Up", "Future", "Academic Planning", "Emotional Burden", "Isolation", "Search for Meaning"],
+        "de": ["Menschlichkeit", "Lucienne Tynion", "Luci", "Kathy", "Mr. Thornton", "Familienkonflikt", "Vater-Tochter-Beziehung", "Kunst", "Comic", "Graphic Novel", "Ausstellung", "Bitterroot Academy", "Studienbeginn", "Kunststudium", "Freundschaft", "Verlust", "Trauer", "Robin Williams", "Menschlichkeit in der Kunst", "Selbstzweifel", "Identität", "Fantasy", "Heldenreise", "Kreativität", "Comics", "The Sandman", "Neil Gaiman", "Nerd Culture", "Magic The Gathering", "TCG", "Superhelden", "Superman", "Hoffnung", "Melancholie", "Persönliche Entwicklung", "Erwachsenwerden", "Zukunft", "Studienplanung", "Emotionale Belastung", "Isolation", "Sinnsuche"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she finds herself caught between family conflicts and a painful loss, before making plans for her future and showing Kathy the meaning that can be found within fictional worlds.",
+        "de": "Begleite Luci ein kleines Stück zwischen familiären Konflikten und einem schmerzenden Verlust, bevor sie ihr Zukunft plant und Kathy Bedeutung in fiktiven Welten zeigt."
+    },
+    "Characters": ["kathy", "kristine", "luci", "lucisFather", "missWilliams", "missesCole", "missesGarcia", "misterThornton", "timothy"],
+    "Places": ["bitterroot", "enchantedDreams", "lucisHome", "nerdCulture"]
+}

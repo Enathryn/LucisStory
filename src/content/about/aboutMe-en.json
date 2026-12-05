@@ -1,0 +1,55 @@
+{
+    "lang": "en",
+    "type": "About",
+    "identifier": "aboutMe",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "About Me"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Born in the late eighties and raised in Berlin, I have been fascinated by stories for as long as I can remember. I never really delved into them in written form, but through films and radio plays, video games and comics, they have always accompanied me. They gave me something. They were the best way—at least among the legal ones—to escape the world. A world that, as I grew older, seemed to offer ever more reasons to do just that."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "As a teenager, I experimented with writing—small stories of my own—but soon let the whole thing slip from view."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Much later—just over ten years ago, in fact—I tried again, and I’ve stayed with it ever since. If you’d like to know more about how I eventually found my way to Luci’s story, you can read about it <a href=\"/de/about/lucisQuest/lucisOrigin/\" lang=\"de\">here</a>."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Writing—or rather, storytelling and the creation of characters and worlds—is not simply a hobby for me, but above all a way of coping. For about ten years now, it has played a defining role in my life."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "That’s enough about me."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "To be honest, I had no idea what to write here but thought it was obligatory. Although Luci’s story holds a great deal of me, I still find it somehow uncomfortable to write about myself. Even so, I hope it has offered you something."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "If not, simply forget what you’ve just read."
+        }    
+    ]
+}

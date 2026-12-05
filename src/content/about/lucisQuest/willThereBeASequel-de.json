@@ -1,0 +1,43 @@
+{
+    "lang": "de",
+    "type": "About",
+    "identifier": "willThereBeASequel",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Wird Lucis Geschichte fortgeführt"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Aktuell befinde ich mich in den Vorarbeiten zu einer neuen Geschichte, die Luci einmal mehr und in ganz ähnlicher Weise begleiten wird. Eine Fortsetzung im eigentlichen Sinne wird es jedoch nicht, denn die Geschichte unserer Luci ist abgeschlossen. Ich habe genau das erzählt, was ich erzählen wollte."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Die neue Geschichte (Project Liberty) wird also eine andere – aber sehr vertraute – Luci in einer anderen Wirklichkeit begleiten. Sie wird der ersten sicher ähnlich sein, aber ein ganz anderes Setting besitzen. Eines, das Luci die Möglichkeit geben wird, Menschen und andere Wesen, wie sie sie bisher nur in ihren Comics hatte begleiten können, selbst zu treffen. Darüber hinaus wird sie eine nur wenig ältere Luci begleiten, ist jedoch – ausgehend von Lucis erster Reise – einige Jahre in der Zukunft verortet."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Zusätzlich habe ich mir in den letzten Jahren – in sehr bescheidener Weise – das Programmieren beigebracht und schreibe gerade eine interaktive Erzählung (Project Dream) mit einem rundenbasierten RPG-Kampfsystem und so etwas wie einer Lebenssimulation in Unity. Hier wird eine Geschichte erzählt werden, die nahtlos an Lucis erste Reise anknüpft, jedoch ebenfalls nicht zwingend dieselbe Luci begleitet. In jedem Fall wird sie nicht dieselbe Wirklichkeit erkunden. Wenn du also mehr von Luci erfahren möchtest und dich für eine etwas andere Form begeistern kannst, willst du es dir ja vielleicht merken."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Ich plane, auch diese beiden Projekte am Ende frei zur Verfügung zu stellen. Obwohl der Prolog von Project Dream bereits spielbar ist, wird es wahrscheinlich aber noch viele Jahre dauern, bis ich sowohl das eine als auch das andere Projekt so weit abgeschlossen oder in Teilen fertiggestellt habe, dass ich mich wohl dabei fühlen werde, es zu teilen."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Ich möchte jedoch auch anmerken, dass ich nicht versprechen kann, dass beide Projekte je dieses Stadium erreichen werden."
+        }
+    ]
+}

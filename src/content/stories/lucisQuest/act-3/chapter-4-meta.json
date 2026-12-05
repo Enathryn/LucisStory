@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 4: Nothing moves, nothing stands still",
+        "de": "Lucis Suche - Akt 3 - Kapitel 4: Nichts bewegt sich, nichts bleibt stehen"
+    },
+    "Keywords": {
+        "en": ["Nothing Moves, Nothing Stands Still", "Luci", "Lara", "Ashley Finley", "Kathy Villars", "Sky", "Dakota", "Ronin", "Psychotherapy", "Depression", "Dysthymia", "Self-Harm", "Mental Health", "Fear of Loss", "Grief", "Healing", "Identity", "Reality and Perception", "Imaginary Companions", "Friendship", "Love", "Growing Up", "Past", "Change", "Seattle", "Enchanted Dreams", "Family Conflict", "Hope", "Despair", "Cascadia Bay"],
+        "de": ["Nichts bewegt sich, nichts bleibt stehen", "Luci", "Lara", "Ashley Finley", "Kathy Villars", "Sky", "Dakota", "Ronin", "Psychotherapie", "Depression", "Dysthymie", "Selbstverletzung", "Mentale Gesundheit", "Verlustangst", "Trauer", "Heilung", "Identität", "Realität und Wahrnehmung", "Imaginäre Begleiter", "Freundschaft", "Liebe", "Erwachsenwerden", "Vergangenheit", "Veränderung", "Seattle", "Enchanted Dreams", "Familienkonflikte", "Hoffnung", "Verzweiflung", "Cascadia Bay"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while on the difficult path toward acceptance, and once more bear witness to just how desperately she clings to all the things she never wanted to lose.",
+        "de": "Begleite Luci ein kleines Stück auf dem schweren Weg zu Akzeptanz und werde einmal mehr Zeuge, wie verzweifelt sie sich an all das klammert, das sie doch nie verlieren wollte."
+    },
+    "Characters": ["ashley", "frank", "kathy", "lara2", "luci", "lucisMother", "lucisFather", "mary", "nessie"],
+    "Places": ["ashleysPlace", "blackAttic", "cascadiaBay", "harbor", "larasOldHome", "lucisHome", "rvPark"]
+}

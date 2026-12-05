@@ -1,0 +1,2096 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "act": 2,
+    "chapter": 8,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Chapter 8: Busy Little Bees"
+        },
+        {
+            "styles": [
+                "establisher"
+            ],
+            "en": "Thursday, April 10, 2014, 4:12 p.m.<br>Cascadia Bay, 16 Montgomery Drive, Luci’s Home<br>Luci’s Memories"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I’d let her use my really comfortable swivel chair, the one that reminded me of the bucket seats you see in tuned-up cars. I rarely sat at my computer in it anymore, though it was really nice. So I’d settled into one of the much simpler chairs that usually sat around my dining table, and I’d been beside her for a while now, watching intently as she went over the thirty pages of her paper one last time. I really hoped all those hours of work would pay off. Just as she’d said she would, she’d come over right after school. The two periods after lunch had been canceled for a faculty meeting, so I hadn’t had to wait long for her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "We got right to work, and Kathy practiced her presentation for me. Once again, I was impressed by how freely and passionately she spoke, while always treating the subject with respect and the gravitas it deserved. Then we worked on PowerPoint, and I showed her how to make appealing slides without relying on the generic templates it offered. We came up with a fitting design and even put the individual slides together, since Kathy—always so prepared—had already planned them all out on index cards. She still had to add pictures, graphics, and little things like that, but the hardest part was done. I also gave her a crash course in Photoshop so she wouldn’t waste too much time figuring it out on her own."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After that, we tackled what was probably the much bigger part of Kathy’s project: the paper she had to turn in the next day. There wasn’t much left to do, really. We just had to tweak the formatting and finalize the layout. We went through it one more time, added page numbers and missing footnotes, and adjusted how the footnotes were integrated. Finally, I showed her how to make a mostly automatic table of contents without having to use the very basic one in Word that you can barely customize to suit your own taste."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After Kathy had looked over the final version one more time, she turned to me, her beautiful dark green eyes shimmering with excitement—maybe even a childlike kind of joy. “It’s exactly how I pictured it!”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m glad.” And I truly meant it, even though it was hard for me to show anything close to as much excitement."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m even happier!” She was bursting with gratitude, too. “I never could’ve done it without you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I couldn’t take the credit, of course, but I figured Kathy knew that, so I kept it to myself."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And it’s all so easy when you know how.” She let out a wonderfully playful sigh. “Though I guess that’s always true, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Probably, yeah.” Somehow, my thoughts were already somewhere else again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“When you think about how hard I made it for myself to add all those footnotes…” She smiled a little sheepishly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She really had typed them all in by hand at the bottom of each page, but not in the footer, so they kept shifting around whenever she made a change. And that threw everything off on all the pages below, too. I understood her, though. I wasn’t always much better at this stuff. I only knew the most basic features of Word and PowerPoint and a few other programs I’d taken the time to learn a little more about."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I probably should’ve spent more time learning about computers a long time ago. They’re everywhere, after all, but… somehow they make me uneasy.” She seemed a little down."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Would you rather still be writing on a typewriter?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. I mean, they’re really cool, of course, and that playful clacking is sooo nice, but… you can’t make a single mistake. And you can’t go back later and add or change anything. My stories often take shape as I write them, though, so computers have some unbeatable advantages.” She hesitated, then grinned at me. “And I can still use my old laptop like a typewriter. But I never realized how much you could do with bookmarks and cross-references. I think I’ll be able to use those a lot in my stories.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave a small nod. “There really is a lot you can do with programs like that. But the way I see it, you can tell how well designed something is when you can already do a lot with just the basics. I’m sure you can do some incredibly wild things in Photoshop, for example, but most of the time I just use my drawing tablet. It’s not all that different from working with paper and different pens or paints.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s the thing where you draw with one of those weird pens on a device, and it transfers the drawing over, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Exactly.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And you have one?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded again. “Want to try it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She was excited all over again, so I gathered everything up, hooked it up, and gave her a quick introduction before letting her try it out. It took her a little while because it was a fairly simple drawing tablet without a screen, so she couldn’t see the hand she was drawing with and had to look at the monitor instead. That probably takes some getting used to at first, but with a little practice it works really well. I would’ve loved one with its own display, too, but there was no way I could afford one anytime soon. The inexpensive models were usually worse than tablets without displays, since things like the distance between the actual pixels and the top of the screen matter a lot. Otherwise there’s always a gap between where the pen touches the tablet and where the mark appears… Maybe I should stop there."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a little while, I just watched her, enjoying how eagerly and curiously she explored this little technical marvel—which was probably how it seemed to her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You can change the brush there.” I showed her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She tried it right away, and slowly, with a lot of imagination, a little mouse appeared, happily leaping through a thick forest. “Do you draw like this often?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. Hardly ever, really, even though it gives you so many options and would make some things easier. And there are things that are hard to do the usual way.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Like what?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it, but I couldn’t really come up with anything. “When I first got it, I wanted to draw a little comic of my own. If you do it digitally, you can reuse backgrounds more easily. You can also show characters in different outfits or with different expressions without as much work.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm…” She gave the little mouse the cutest ears. “That makes sense. But you stopped working on it at some point?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah. I didn’t have a story to tell.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She paused and gave me a knowing look."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. Mostly, though, I just can’t give up pencil and paper.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I get that.” She brought the forest to life a little more, adding colorful flowers, butterflies, and even light filtering through the tree canopy. It came out a lot better than I had managed a ling time."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Plus, professional programs are always a little overloaded, and it takes me way more time than I’d like to find my way around them, even though I only end up using a tiny fraction of what they can do. I’m sure that’s partly because I only work with them every few months, and by then I’ve usually forgotten everything again.” I gave a slightly wistful smile. “And I still haven’t figured out how to make a digital drawing look authentically like a pencil sketch.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She added a few more strokes and filled in the missing colors until she nodded, satisfied, and leaned back."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s really cute.” And even though you could tell it was her first time using a drawing tablet, I really liked it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And it was really fun.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Do you want to keep the picture?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked at it again and nodded."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then maybe I’ll just send you everything together?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Since she nodded again, this time with even more enthusiasm, we switched places. I saved the picture and gathered up all the files we’d been working on."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It was so incredibly sweet of you to help me with all of this, even though you didn’t have to anymore. I couldn’t have done it without you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t believe that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She sighed. “But surely not this quickly, and the result wouldn’t have been so polished and… sophisticated.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her, a little unsure. “Sophisticated?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She shrugged. “Maybe? Besides, most people wouldn’t have wanted anything to do with it anymore.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I started drafting an email. “But I had a lot of fun working with you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Same here. Would you like a copy of our paper, too? I mean, I don’t know if I’ll be able to print more than one, but if I can, I could bring you a copy.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I already have the digital version, but I wouldn’t say no to a printed one.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Great. Let’s do that, then.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And I think we’re done. I sent you everything in a zipped file.” I could tell I’d lost her, so I added, “Just double-click it, choose a location, and everything will go into a folder there. Then you can delete the zipped file.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I think… I can manage that.” She grinned."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m sure you can. And if anything else comes up, you know how to reach me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I won’t need to.” She looked around with interest at the corner of my apartment where my desk and computer were—a corner that may have looked a little sad to most people. “So this is where you sit when you visit those other worlds?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Most of the time.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Did you play that game we talked about the other day here, too?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "At first I didn’t follow, then I remembered. “You mean Beyond: Two Souls?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I think so. You said there’s an Ariel in it, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “But I actually haven’t played it. Unfortunately, it only came out on PlayStation 3.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Aww. That’s too bad. Why?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s not all that unusual. Microsoft, Sony, and Nintendo often release their games only on their own platforms because they think it’ll make more people buy their consoles.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But that doesn’t work?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t know. I’ve never really looked into it, but I think it works more for Nintendo. Probably less so for the others.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Nintendo has some pretty strong franchises of its own, and their games tend to stand out from everyone else’s. They rely on some kind of gimmick, more or less successfully. They like doing things differently. Unfortunately, sometimes that means they take something that already worked well somewhere else and make it worse. Their games have also been around for decades, so there’s a lot of nostalgia attached to them. When it comes down to it, Microsoft and Sony offer pretty similar things, and they’re also competing with PC gaming.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She studied my face. “But you still don’t like it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Of course I don’t! So many people work on these games, and I’m sure they all want as many players as possible to be able to play them. And it’s not just games made by the platform holders that they keep exclusive. Microsoft and Sony also pay third-party developers for exclusives all the time. I’ve read that it often doesn’t even have the effect they want, so all it does is keep people from having great experiences. It’s just wrong.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I get that. So there’s no other way for you to play it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. Luckily, these days you can find a Let’s Play of almost any game on YouTube. It’s not the same, but if…” I thought about it. “For games that are mostly about experiencing a story, it’s a really good alternative. That’s why I only watch ones without commentary.” I shrank a little. “Also because I often have a hard time dealing with people even when they’re not really there.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm…” She gave me an encouraging smile, but it was clear it hurt her that she couldn’t help me. “Maybe it could also be a way for people who don’t have much money to experience games that are pretty expensive every now and then.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I pulled myself together quickly. “I think that actually explains a big part of their success. Along with that whole thing about the new idols and stuff.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah. I never really understood that, either. Anyway, what else do you play? I was wondering if maybe you could show me something, because…” Her thoughts drifted away."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Everything okay?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked at me wide-eyed, then nodded eagerly again. “It’s just that I’ve never really looked into it before, but now that my brothers are getting older… You hear all the time that some games can be dangerous.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave a knowing smile. “That’s nonsense. As long as you pay attention to the age rating, you’re already on the safe side. But like I hinted the other day, even aside from that, games aren’t responsible for people becoming school shooters or anything like that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. I was thinking about it, and it hit me that people used to say something similar about books, too. But it always seems to be about finding someone to blame for whatever’s going wrong.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Exactly. I think it’s important to keep an eye on what your brothers are playing, and to know them well—your brothers, I mean. But I guess that’s important in general. Parents should pay attention to what their kids are doing online, too. You can find much more dangerous things there than in video games.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’ve heard that, too. I just hope Aaron and Brayden will be able to handle it. I always try to teach them not to believe everything they hear and, above all, that there are values we should never forget.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And I’m sure they’ll grow up to be wonderful people.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked a little embarrassed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Also, you don’t have to worry if all they have is a 3DS. The games on there are mostly fine—though there’s plenty of junk, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s a relief. They’ve always wanted a… Wii, I think. We just never had enough money, because the games cost so much, too. Luckily, you can sometimes find them used, but… still.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled. “You don’t have to worry about that, either. I started out with Nintendo consoles as a kid, too. I might not be the best person to make the case for video games, since I’ve been playing them in a very… unhealthy way for a long time. But if you want, you can borrow my SNES or N64 for your brothers sometime. I don’t have many games, but I’m sure there are some they’d like. They haven’t all aged especially well, but kids have different standards for that stuff. I loved them, anyway. And they can play together or against each other, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Aww, that would be so sweet. I’m sure they’d be thrilled.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked thoughtfully at the dark monitor again. “Otherwise, I’m not sure what else I could show you. I played a lot of World of Warcraft over the past few years. I spent a whole lot of time in Azeroth. But you need an active subscription to play.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you have to pay for it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “But I could show you some pictures.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She got adorably excited again, so I picked out a few iconic ones and told her little stories about them."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "We spent a little while like that."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s a really beautiful world.” She looked at me with interest. “Is that why you used to hide there so often?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I hesitated. “I think it was more that I felt like I knew my way around better there, even though it… wasn’t real.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a moment, she just looked at me, lost in thought. “You know, I once watched a documentary where a physicist explained that the real world might just be an illusion or a hologram. Maybe that’s the same thing, though. I didn’t really understand it. But if that’s true, maybe it doesn’t make much difference whether the world that feels like home to you—even if it’s only temporary—is real or not. I mean, I read for the same reason: to discover other worlds and get a little lost in them. Though maybe it’s not quite the same, since I don’t read much fantasy or science fiction.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I think it’s pretty similar. Is there a reason you don’t read those kinds of books?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it. “I like things I can put myself into. Things I can relate to. The stories I read tend to be smaller ones, often about just a few characters. Fantasy and science fiction can have so much of everything, and everything gets so big. On the other hand, I did like The Lord of the Rings, so…” She gave a small, helpless but playful shrug."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled softly. I knew exactly what she meant. Then I had an idea. “There is something I could show you. You’ve probably never heard of Fallout, have you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She shook her head. “What kind of game is it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s an RPG. A role-playing game that came out four years ago, but I still really love it, even though it also stands for a lot of what’s wrong with video games.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What do you mean?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Games are more and more often released in—at least technically—a questionable state. Especially from certain developers. New Vegas wasn’t even made by Bethesda, but by Obsidian—but anyway. It’s just sad that the people who work so hard to create a world you can lose yourself in don’t make sure it actually works, so you can really enjoy it. I know they aren’t the ones who decide when a game is ready to release, but if they all stood up to that, I’m sure they could change something.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She didn’t seem to quite follow. “And… what does <u>that</u> mean?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“There are often little or big bugs that can seriously get in the way of enjoying the game. Sometimes parts are missing, too, and get added later or sold separately. But I think it’s part of a much bigger problem. For a while now, people have just wanted to make games bigger, even though the quality drops when you have to do more with the same budget or the same number of people. But apparently, that sells better. I’d much rather see players taken to smaller worlds that feel coherent and run smoothly. More and more, though, the focus is on things that have nothing to do with the actual game.” I already had a feeling there was no stopping that trend, so I added resignedly, “But we’ve talked about that already.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But isn’t it like that everywhere? More about quantity and… some kind of target audience than about making something beautiful, interesting, or maybe even delicious, I mean.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Probably. Maybe I shouldn’t take it so seriously. If you wait a while, you can usually have a lot of fun with the games after all. The latest Fallout, for example, runs pretty well now, and it really is a beautiful game. Otherwise, I wouldn’t still like to visit the Mojave Wasteland every now and then.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That doesn’t sound very inviting,” she replied dryly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled without meaning to. “Well, that might be because there was a nuclear war in that world, and you’ve just crawled out of your Vault to figure out how to survive in the post-apocalyptic wasteland—though that particular game starts a little differently.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Ooh, I’d like to see that. Do you have to fight monsters and stuff?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I started Steam, then launched the game. “Exactly. Mutants, ghouls, giant cockroaches. But mostly, it’s about exploring this huge world that doesn’t have all that much variety, but always has some little things to discover. You meet all kinds of people along the way—some kind, some really devious. Most are pretty generic, though, and only a few stick with you for long.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So there’s no task or assignment or anything?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“There is. It all starts with someone shooting you. Somehow, you’re supposed to track down the shooter and hold them accountable, but I usually lose track of the main story pretty quickly. There are just too many little ones. And like you said, those are often the best—even if you can’t generalize that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She grinned at me, happy."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Once I’d loaded a save, I showed her around this digital world for a little while. I explained everything and answered all her questions. In the end, I let her try it herself, too. She tried really hard and did pretty well, but coordinating the mouse and keyboard was still pretty difficult for her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Eventually, we switched places again, and I shut down my computer. Then I went to stand by the window with Kathy. She was looking outside."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That was really fun.” She turned toward me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “That’s why I’m already looking forward to the fourth game in the series, though it probably won’t come out until next year—unless it gets delayed again. I’ll probably wait until all the DLC is out, though, so I can experience the whole thing, and the base game will be a little more playable by then. Plus it usually costs less, which is absurd because you pay a lower price for a better experience.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She just looked at me, puzzled."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled sheepishly. “Never mind. What does matter is…” I waited until she could hardly stand it. “Can I tempt you with some cocoa?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No,” she replied lightly, almost a little disappointed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "That confused me a little."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because I’d never say no to that!” She grinned with the kind of ease and carefree joy I wished I had in me, too. As well as her acting skills."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Do you like it cold or hot?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I like it the way you wanna drink yours.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Now I smiled. “Then go ahead and sit down. I’ll be right back.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She sat down on the couch, and I disappeared into the kitchen for a few moments. When I came back with two full mugs, I handed one to Kathy and sat beside her. I watched as she stirred the lightly foamed drink with her teaspoon again, then took a sip."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Mmm… It’s not that sweet, but it’s so chocolatey. And almost creamy. I think this is the best cocoa I’ve ever had.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked down a little. “I just use instant mix.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t believe that.” She took another sip and briefly closed her eyes."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s because it’s cold, you know?” When she didn’t follow, I explained, “The colder something is, the less sweet it tastes. That’s why ice cream has so much sugar. But the chocolate flavor stays the same. That’s another reason I love drinking my cocoa cold.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked surprised at first, then grinned contentedly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I started spooning up my cocoa, too. For a few moments, she just watched me, fascinated. I wasn’t very comfortable with it, but it was much less unpleasant than it usually was when anyone else did that."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Do you always eat it like that?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because it lasts longer that way?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I repeated the small gesture. “That, but also because it keeps me… full a little longer. Or busy.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She didn’t seem to like that very much, but she let it go. She took another sip, set her mug on the table, and turned toward me. “How did it go with your parents?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed softly. “I think it went about how I expected. I don’t think they realize how much it hurts when they treat me like that every time.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why do you think that?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because they only think about themselves. It’s always about how I don’t live up to <u>their</u> expectations or how I disappoint <u>them</u>. How I cause problems for <u>them</u>. Maybe that’s even true, but shouldn’t they look at themselves first before pointing out other people’s flaws?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "A hidden shadow crossed her eyes. “What have you done that they could blame you for? What would justify that kind of punishment?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I… don’t know.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“See?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed. “See what?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That there’s nothing! And even if there were something, we all make mistakes because none of us is perfect. But it makes a big difference whether we do them on purpose or by accident. If we’re deliberately cruel, that might be different. Otherwise, we should always remember that Jesus already atoned for all our sins on the cross.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked into my cocoa, where little air bubbles were moving in a fascinating way. “Do you really think so?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That he existed, or that God sacrificed his son to free us from the burden of our sins?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I struggled to ask, afraid I might upset—or, worse, hurt—her. “Both?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm…” She seemed almost glad to talk and think about all that. “I don’t know if he existed the way the Bible describes him. Maybe. Maybe not. Probably not. A lot of the little stories in there are just metaphors. They have to be, because they’re trying to describe something much bigger than us little human beings. But I do believe God has forgiven our mistakes, so in the end, we can all come to him—or her—no matter what we’ve done in our lives. And whether we believed in him or not. That’s why I don’t think there’s a hell, even though most religions see it differently or have something like it.” She gathered her thoughts again. “But what matters much more is the message behind all of it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That we should forgive each other.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Exactly!” She seemed almost excited. “It’s not always easy, but if God can forgive his children for all the terrible things they’ve done, are doing, and will do, then we should try, too. Of course, that doesn’t mean…” She paused. “If someone does something truly evil, we should probably put them in prison. But we should do it because they’re a danger to other people, or maybe even to themselves. We shouldn’t do it to punish them, and we should still forgive them. Above all, we should keep treating them with respect and never kill anyone just because they did something we don’t approve of—or something truly awful.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah. I never understood that, either. That… double standard. Killing someone because they killed people.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gave a slight nod. “But people have always treated wrongs done to them differently from the wrongs they do to others.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“They don’t see their own mistakes.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. Often not. God is so kind. He’s given us so much—love and forgiveness, but… we only ever want those things for ourselves.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed inwardly. [t]You’d like her, too, Lara. The old Lara would’ve gotten along great with Kathy. I just wish you were here. But is she why you didn’t come? Is that the same reason you don’t want me to meet Sky and Dakota? And what could you be afraid of?[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Luci?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I jumped a little, even though Kathy had called to me so gently. Then I looked at her questioningly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Did they still do what you wanted to ask them?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Um…” It took me a moment to follow the path her words had set out for me. Finally, I nodded. “It all worked out. And I think I really stood up for myself.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“See? I told you you were stronger than you thought.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I still had a hard time accepting that, but in that moment, I didn’t care. “And I really did feel better.” [t]Just a tiny bit. For a few moments.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m glad. So what happens now?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Well… I was at the CCO with Lara.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh. The aid organization by Wishram Park you told me about?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Exactly. And even though I don’t know yet if they can really help me, I have a pretty good feeling about it. At least I think Kristine will really try.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“She’s a social worker there?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Apparently. But I think she might be more than that, too. There was this… unfriendly guy who greeted us, and when she suddenly showed up, he didn’t dare treat us that way anymore.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s probably a good sign.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I hope so.” I took another little spoonful of cocoa. “I dropped off the documents she needed on Tuesday, and I’ve been waiting to hear back ever since. I’m pretty nervous because I’m somehow afraid they never made it to her.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why would that happen?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“If I knew that? And I know how… pointless it is, but I just can't help it. I've been turning it over in my head the whole time—should I maybe ask them about it?” Looking a bit furtive, but full of anticipation, I glanced at her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Kathy thought about it, then shrugged lightly. “Why don’t you give her until Monday, and if you haven’t heard from her by then, you could follow up nicely?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm…” It only helped a little, but I couldn’t think of anything better. “I think I’ll do that. Then I can ask what I should do about the letter, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She tried not to look too curious, but still asked, “What letter?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded hesitantly toward it. “From my landlord. He’s… really angry and said he wants his money, no matter what some… anti-American organization says. He wants nothing to do with them.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Anti-American?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t know what he meant by that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And your rent is due again next week?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded again. “But I don’t have the money. I have a little left to get by, but… not enough to pay rent, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm.” For a brief moment, she looked worried. “But at least that means someone at CCO is really working on it, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I… guess so. I just don’t know if it’ll be enough.” I held on to my cocoa a little tighter."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Could you maybe stay with your grandparents? I know they live really far away, but wouldn’t that be an option?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I hesitated. “I’m sure they’d take me in, but… I don’t know if I could handle it for long. And I’m not just thinking about myself. I think it would get to be too much for them pretty quickly, too. But it would be different, and I want so badly to have a place that’s just mine. Somewhere I can close a door behind me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I understand. And it would only be for an emergency. Besides, maybe you’re worrying about all of this for nothing.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But what if I’m not? It’s just so awful to have to depend on other people. To feel like there’s nothing I can do.” I looked at her pleadingly. “Especially when there really is something I can do, isn’t there? Something I should do. But I just… can’t bring myself to.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you still haven’t gone to… what was it called again?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Enchanted Dreams. No. I…” I looked down into my cocoa again. “I haven’t been able to make myself go.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What are you afraid of?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]If only I knew…[/t] I sipped the chocolatey milk. It calmed me a little, but that good feeling unraveled much too quickly into the emptiness waiting inside me. “I’ve asked myself that so many times, too. I don’t even know if it’s the right word. I can’t think of a better one to describe it. I think that’s part of the problem.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What do you mean?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s… kind of like a panic attack, but… not really, either.” I sighed. “It’s so hard to explain what happens inside me, so a lot of people just think I’m… making a big deal out of nothing. Or making the whole thing up. Even my parents think that.” Little tears filled my eyes. “But I want to so badly. I just can’t. It always feels like I’m standing at the edge of this terrifying abyss and someone expects me to keep walking anyway.” I sobbed a little, set my cocoa on the coffee table, and wiped the tears from my eyes. “But I can’t just keep walking, can I? I’d only fall. I’d just fall, and I’m so scared of that because…”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Kathy moved a little closer and took my hand."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I closed my eyes for a moment and calmed down a little. “You know, I understand that there usually isn’t an abyss there, that nothing can happen to me, but… the feeling is still there.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She simply gave me some time and stayed there for me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Still holding on to her, I eventually looked at her gratefully. “There’s just so much going on right now. I know everyone else would probably laugh at me for it, but… it just makes everything harder for me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Anyone with even a little compassion would understand that you need to know you’ll still have a home before you can face the next challenge.” She waited a few moments for me to respond, but I didn’t. “And I’m sure you’ll get through that challenge, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I hope so.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You will.” She handed me my cocoa, then picked up her mug. “Especially because you don’t have to face it alone.” Then she copied me, took her little spoon, and tried this other way of enjoying a cocoa. “Ooh… This is actually really good.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled, still a little shaky, then tried to enjoy it a little more myself."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Kathy looked at me again. “So Lara couldn’t make it? I was really looking forward to meeting her.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed, my little teeth worrying at my lower lip. “I… don’t know.” But I was honest after all, because I wanted so badly to have someone I could talk to about it. “She texted me just before you got here. She said that… something came up.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She hesitated. “But… you don’t believe her?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I… don’t know.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gave me a little time, then asked very gently, “You’re worried?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded a little."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After thinking it over again, I took another small sip of my cocoa and tried to put my very tangled thoughts about Lara into words. “She really seems to have a lot going on. But whenever I ask what she’s doing, she dodges the question.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Maybe she doesn’t want you to worry. Though that doesn’t seem to be working very well.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I really believe that’s why. I just don’t understand why she thinks she has to. And there are these two girls, Sky and Dakota. I told you about them. They came back to Cascadia with her, and even though I’m glad she’s not alone… I think she doesn’t want me to meet them.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t think so.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then why does it never work out?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She hesitated. “Has she found a place to stay yet?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Not really.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And you don’t think that might have something to do with it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I couldn’t think of anything to say, so I just lowered my eyes and shrugged."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You know what I think?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her expectantly again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I think a lot of our sadness and misunderstandings happen because we don’t talk to each other. I think you should just ask her directly. Tell her you want to be part of her life, whether things are going well or are really hard. Because you do want that, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded without hesitation."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then you should tell her. Tell her you want to be part of it, and that you want to be there for her, just like she’s there for you. I mean, maybe the people at the CCO could help her, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her wide-eyed and felt awful that it hadn’t even occurred to me that she, Sky, and Dakota—and little Ronin and so many others—might need that support much more than I did. Of course, I knew that normally you shouldn’t compare people’s needs like that. Unfortunately, I felt so worthless—and not just in that moment—that the comparison still made sense in my head."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Kathy seemed to realize, or at least guess, what was going through my mind. “They’ll find something for her, too.” She smiled encouragingly. “And you’ll be part of it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]A part of… her?[/t] I smiled, lost in thought."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Together, you’ll be something much bigger.” Kathy finished her cocoa and set the mug aside. “But until then, you’ll have to settle for me. And so you won’t be too disappointed, I brought you something else.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gave me an even more wonderful smile and stood up, so all I could do was watch her go, puzzled, as she disappeared into the hallway for a moment."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "When she came back, she proudly showed me the not-so-small surprise. “I brought my violin.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I wasn’t sure what she had in mind, but it was so sweet of her to try to cheer me up again. “Oh. So that’s why you had that slightly weird backpack?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She sat back down beside me on the couch and gave me a knowing look."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah. I probably should’ve figured that out.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But then it wouldn’t have been a surprise.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I… don’t like surprises.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You don’t?” She didn’t seem to understand. “Why not?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because…” I shrank a little again. “Everyone always expects the other person to be happy, but… I’ve always had a hard time with that. Not because I don’t appreciate the gesture, but… even when I was a kid, I rarely felt real happiness.” I looked at her pleadingly, struggled with myself, then just told her what was going on inside me. “And I don’t want to disappoint you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Luci… Why would I be disappointed?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed. “Because you’ll realize I can’t play at all, and you won’t have any fun?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But we all have to start somewhere. We hit wrong notes, our little fingers hurt like crazy, and everything sounds awful, but it’s still fun, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I hesitated, then gave a tiny shake of my head."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She sighed gently. “Maybe not always. I’ve never really played with someone else, either. Not like this. I have at school, but there are so many people that in the end, no one’s really playing together. Everyone just does their own thing and tries to keep up with their notes. I think it’s completely different when it’s just the two of us.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm.” I still had my doubts, but she’d made me a little curious, too."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’ll probably be a little rough at first, but we can give it a try, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I shrugged uncertainly. “Maybe?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m sure we can. But I don’t want to force you. I’d understand if you don’t feel like it today. Or ever.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Trying to sound confident, I shook my head again. “I… would like to try. But don’t be…” Her look made me fall silent."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Never.” She looked at me for a moment. “Would you like to listen to me first?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "All my doubts vanished at once, and I nodded eagerly. Of course, I knew they’d be back soon, but I’d deal with that when it happened."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I pulled my legs up onto the couch and tucked them close to me, then turned toward Kathy expectantly. It took her a moment to settle into a comfortable position and get the violin into that—always slightly strange-looking—place under her chin. Then she set the bow against the strings and drew it across them, gentle and full of feeling, while her fingers made the strings vibrate along the fingerboard, where there weren’t actually any frets. The melody she played was a little melancholy, but also wonderfully dreamy, with a touch of mischief. What fascinated me most was how the violin’s delicate yet penetrating sound seemed to carry a whole chorus of voices inside it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I started to grow restless again as those warm, lively sounds faded away like a whisper, but I still picked up my guitar. After we tuned it together, things were pretty clumsy for a while, until we found a shared tempo and melody. Then it was really beautiful. Kathy quickly took the lead, and before long I could just let myself go. Once again, she’d been right. It was completely different from trying to play alone. It was more than that. It showed me how much safer I felt when I was part of something and someone took my hand—literally and figuratively. Kathy was clearly much more talented, but I never felt like I disappeared into her shadow."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a while, we let ourselves be carried by the melodies of our instruments, which weren’t so different from each other and yet sounded completely distinct. After that day, we started meeting regularly to unwind and play music together. Kathy would often stop by after school for half an hour, and before long we started writing our own songs. Those visits quickly became much more to me than a chance to express myself artistically with her in this other way."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After I set my guitar back beside the couch and Kathy put her violin away again, she sat down next to me. She looked at me for a few moments, tried to hide it, but there was a little uncertainty in her eyes. She glanced briefly at her phone, and that tiny gesture could have meant so many things, but I felt lonely all over again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Once she put the little device away, she gave me another loving smile, though. “Do you have dinner plans?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Um…” I hadn’t expected that. “What kind of plans would I have?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Well…” She thought about it. “That’s just something people say, right? Anyway, I just get the feeling…” She seemed almost helpless now."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t want to make it any harder for her, so I nervously cut in. “I know I’ve been… eating too little again lately.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because there’s so much going on inside you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded hesitantly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I understand. But I really think we deserve something delicious today. And don’t you think it could be nice if we cooked something together?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I was surprised, but I really liked the idea. It was probably more because I’d get to spend time with Kathy than because of the chance of eating something delicious. Still, I didn’t think it would change my lack of appetite. I just shrugged, but gave a small smile. “We could try.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Great. Should we go grab a few things?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But the thought of going outside made me nervous again. “We could also…” I thought about it, then remembered. “I did a little grocery shopping the other day because I’d planned to start cooking a little more again. I just haven’t managed to yet. Maybe we could see if we can make something out of what I bought.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That sounds wonderful!” She smiled encouragingly at me. “Do you think Lara might want to have dinner with us?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I hesitated and shrugged again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why don’t you just ask her?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I was afraid of being rejected again, but I really wanted her with me. I smiled hopefully, grabbed my phone, and typed out a message."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 5:32 p.m.[/nho][no]Hey. Kathy’s here, and we’d both be happy if you could come keep us company for a while after all. We want to cook something and have dinner together. If you want, you could bring Sky and Dakota, too. You can think about it. I’d really like to have you here. Either way, I hope you’re okay. Maybe we’ll see each other soon.[/no]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After I sent the message, we waited a little while, then decided to see what we could make with what I had. Since I didn’t have very much, we quickly settled on brown rice with sautéed vegetables and shrimp. I couldn’t stop thinking about how Lara still hadn’t answered, but I really enjoyed cooking with Kathy. She had a lot more experience, showed me all kinds of little tricks, and I learned a lot."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "We ended up having an early dinner. Kathy’s brothers had to stay late at school that day, but she still couldn’t stay much longer. Maybe that was part of why I hardly ate anything, even though I really tried, and what we’d made was delicious. Still, I enjoyed every moment I got to spend with her, even though so much was going on inside me. I couldn’t stop thinking about Lara, and I couldn’t shake the feeling that everything was so uncertain."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After Kathy finished not only her own small serving but the rest of mine, too, she had to head out. We went into the hallway, and after she put on her shoes, she stood in front of me again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a few fleeting moments, she just looked at me, a little lost in thought. “There’s something else I wanted to tell you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“O-okay?!” I immediately started expecting the worst again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“If it really doesn’t work out, if you really can’t stay in your little apartment, and if you can’t or don’t want to stay with your grandparents, then what I said still stands. I talked to my brothers, and you’re always welcome at our place.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh, Kathy…” I looked at her, touched but a little unsure."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know we’d have to get pretty cozy, but I still think it could be really nice. Besides, I don’t want you to be afraid you might end up without a home someday.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I was speechless."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You’ll always have a home.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It meant more to me then than I can even put into words now. And even though I knew I’d never let myself burden her with it, it still comforted me so much."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "That was enough for her, so she slipped on her jacket and shouldered the two rather small backpacks, one with her school stuff and the other with the modest little instrument. “I’ll let you know as soon as I hear how our project turned out.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’d like that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Great. Well, have a nice evening.” She wrapped her arms around me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You, too.” I held on to her for a moment."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Then she opened the door, but paused and turned back to me as she stepped out. “There was one more thing.” When she saw my expression, she quickly added, reassuringly, “But you don’t have to worry.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]We’ll see.[/t] I tried to act brave."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You mentioned once that you got your driver’s license a few years ago, and I was wondering if you’d drive somewhere for me, since I don’t have one. I know you don’t have a car, but I thought we could rent one to pick something up for my brothers. I don’t know yet if it’ll work out, but…” She looked at me expectantly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed hard. “I… just haven’t driven since then.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You haven’t? But you don’t just forget how to drive, do you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I wasn’t so sure about that."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Otherwise, they’d have to take the license away from everyone who hadn’t driven in a while.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I hesitated again. “What… are you picking up?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Two bikes. The kind they can ride in the mountains, too. I got in touch with someone in Cloverdale through the church. He’ll probably give them away for free. It’d be really great if it works out, because they’re full-size bikes they can still ride when they’re older.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Cloverdale?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled encouragingly. “It’s not that far, but we can figure that out when the time comes. I don’t want you to feel uncomfortable, but I think it could be really fun.” She actually seemed a little excited. “I mean, a real road trip. A very short one, but still.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I really liked the idea. Still, I was having a little trouble with it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled encouragingly. “You don’t have to decide right now. I’m sure I can find someone at church to help me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For some reason, I still didn’t like that idea, but I shook my head very firmly. “We can at least try. I mean, I have no idea how to rent a car, but… I’m sure we can figure it out together.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I should hope so.” She looked so happy that she was just adorable. “But I’d better leave you alone now. I’ve probably nibbled one of your little ears right off by now.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked down, a little embarrassed. “But it was really nice. And luckily, I have two.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I wished I’d just kept my mouth shut again, while she giggled playfully and stepped into the hallway. “See you really soon.” Then she waved and left."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I waved back and gently closed the door after she’d disappeared again, at least for now. Then I went back into my living room, which seemed strangely empty and almost too quiet. I carried our little plates and mugs to the kitchen, then washed them along with the cooking utensils we’d used, after finishing my cocoa. After that, I sat down at my computer again. Somehow I felt like wandering around the Mojave Wasteland for a while. But soon I started getting restless again, and then sad. Once more, I couldn’t really lose myself in it. It was another reminder of how hard it was for me to feel joy, even in the things I loved most."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It still wasn’t very late, and outside my windows the blue sky was bravely holding off the darkness creeping in behind the green mountains. Even so, I just went to the bathroom and got ready for bed. At last, I also found some time to take care of that girl who always seemed so lost and weak, the one who felt so close to me and yet always out of reach. The one I could never give more than a few kind words."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After putting on my pajamas, I crawled under the covers, pulled them all the way up to my nose, and enjoyed the warmth as it slowly wrapped around me. I closed my eyes, tired, but couldn’t find any peace inside. I could only think about her, and I struggled with myself for a long time. Part of me wanted to text her, but another part was afraid she’d feel pressured by me. That maybe she wanted much more time to herself than I’d been willing to believe."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Eventually, I rolled onto my side, felt around for my phone, and at least wanted to let her know I was thinking about her."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:05 p.m.[/nho][no]I miss you. I hope you had a nice day and that you’re doing okay. That you’re not too alone. I’m about to close my eyes. I’m so tired. I hope you have somewhere safe to dream, too. I’d like to dream about you. About you and us seeing each other again soon.[/no]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t expect her to answer, so I set my phone beside me again and closed my eyes. Just as I started slipping into those dream worlds, my phone gave a tiny buzz. I was wide awake again and grabbed the little computer."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:09 p.m.[/nhr][nr]You’re mad at me, aren’t you?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:09 p.m.[/nho][no]Why would I be mad at you?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:09 p.m.[/nhr][nr]Because I stood you and Kathy up again today?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:09 p.m.[/nho][no]Maybe I was a little disappointed. Just a little.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:10 p.m.[/nhr][nr]You should be mad. I’m sorry I canceled at the last minute and didn’t answer earlier[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:10 p.m.[/nho][no]I’m sure you didn’t do it on purpose.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:10 p.m.[/nhr][nr]Still[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:10 p.m.[/nhr][nr]How was it with Kathy?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:10 p.m.[/nho][no]Really nice. We worked really hard, played some music together, and our little dinner was delicious.[/no]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I felt a little bad that I didn’t tell her I’d barely eaten anything."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:10 p.m.[/nhr][nr]I’m glad for you[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:10 p.m.[/nho][no]It would’ve been even nicer if you’d been there.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:11 p.m.[/nhr][nr]I know. I’ll make it up to you[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:11 p.m.[/nho][no]It’s okay.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:11 p.m.[/nhr][nr]No[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:11 p.m.[/nho][no]I just want you to be okay.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:11 p.m.[/nhr][nr]I will[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:11 p.m.[/nho][no]Really?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:12 p.m.[/nhr][nr]Really. I know there’s still something between us right now, but we’ll work it out when we’re both ready. Then things will go back to how they were always meant to be. Like they used to be. Maybe even better. We just have to hang in there a little longer[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I wasn’t sure exactly what she meant, but there was nothing I wanted more, so I didn’t think about it any further. Besides, something else mattered much more in that moment."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:12 p.m.[/nho][no]But we’ll still see each other, right?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:12 p.m.[/nhr][nr]Of course. I was thinking we could go out together next Friday[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:13 p.m.[/nho][no]Go out?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:13 p.m.[/nhr][nr]Absolutely. There’s a really cool band playing at that club you told me about[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:13 p.m.[/nho][no]The Black Attic?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:13 p.m.[/nhr][nr]That’s the one[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:13 p.m.[/nho][no]What band?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:13 p.m.[/nhr][nr]I have no idea[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:13 p.m.[/nho][no]But you said they were cool.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:13 p.m.[/nhr][nr]They’re some young local punk who made really cool posters. That’s good enough for me. I have a knack for finding bands like that[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:14 p.m.[/nho][no]Hmm…[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:14 p.m.[/nhr][nr]I know it’s not your kind of music, but trust me. Is it a date?[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I could feel countless little butterflies fluttering excitedly inside me again, but I still couldn’t quite understand what was really happening."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:14 p.m.[/nho][no]I'd really love for you to take me out. I think it could be really nice.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:14 p.m.[/nhr][nr]Fuck, you have no idea. But don’t say you want me to take you out, or I’ve to assume you’re a dog[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:14 p.m.[/nho][no]Yours always. But we’ll see each other before then, right?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:15 p.m.[/nhr][nr]I don’t know. Are you free this weekend, too?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:15 p.m.[/nho][no]Always for you :)[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:15 p.m.[/nhr][nr]Then try to stop me. But should we take it a little slower?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:15 p.m.[/nho][no]Yes, please.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:15 p.m.[/nhr][nr]Of course. I’ll text you tomorrow[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:15 p.m.[/nho][no]I’d like that.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:15 p.m.[/nhr][nr]You’ll see. But now close those pretty eyes, sleep well, and I’ll be back with you soon[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 04/10/2014 – 8:15 p.m.[/nho][no]I will. You sleep well, too. Love you.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:16 p.m.[/nhr][nr]I even more[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:16 p.m.[/nhr][nr]You!!![/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 04/10/2014 – 8:16 p.m.[/nhr][nr]I love YOU even more[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "And because all I wanted then was to sleep and have her back with me as soon as possible, I closed my eyes for real and held on to her sweet words. I was still a little upset with myself for not daring to ask why she hadn’t come over to join us. But that question faded as I looked forward to being with her again soon, and I quickly drifted into a soft, peaceful sleep."
+        }
+    ]
+}

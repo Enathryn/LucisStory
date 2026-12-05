@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mr. Potts",
+        "de": "Lucis Suche - Addendum - Mr. Potts"
+    },
+    "Keywords": {
+        "en": ["Mr. Potts", "Security Coordinator", "Chinook High School", "School Security", "Security Personnel", "Student Perspective", "Luci", "Outsiderhood", "Loneliness", "Fear", "Bullying", "Suffering", "Violence", "Critique of Gun Culture", "Critique of Policing", "Critique of Militarism", "Pacifism", "Idealism", "Naivety", "Social Criticism", "Humanity", "Understanding", "Dreams", "A Better World", "Memories", "Self-Reflection", "School Life", "Philosophical Reflections", "Compassion", "Hope"],
+        "de": ["Mr. Potts", "Sicherheitskoordinator", "Chinook High School", "Schulsicherheit", "Sicherheitskräfte", "Schülerperspektive", "Luci", "Außenseitertum", "Einsamkeit", "Angst", "Mobbing", "Leid", "Gewalt", "Waffenkritik", "Polizeikritik", "Militärkritik", "Pazifismus", "Idealismus", "Naivität", "Gesellschaftskritik", "Menschlichkeit", "Verständnis", "Träume", "bessere Welt", "Erinnerungen", "Selbstreflexion", "Schulalltag", "Philosophische Gedanken", "Mitgefühl", "Hoffnung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mr. Potts, the security coordinator at Chinook High School, and discover, above all, her bewilderment and a deep sense of pain.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mr. Potts, dem Sicherheitskoordinator an der Chinook High School, und erfahre doch vor allem von ihrem Unverständnis und einem tiefen Schmerz."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Alfre Potts",
+            "description": "Mr. Potts crossed paths with Luci only in his role as the security coordinator at Chinook High School. Beyond that, however, she saw in him, his colleagues, and above all in the function they served, a fundamental flaw within the very fabric of society."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Alfre Potts",
+            "description": "Mr. Potts begegnete Luci nur als Sicherheitskoordinator an der Chinook High School. Darüber hinaus sah sie in ihm, seinen Kollegen und Kolleginnen, vor allem aber ihrer Funktion einen fundamentalen Missstand in der gesellschaftlichen Realität."
+        }
+    }
+}

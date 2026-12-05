@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Shelby",
+        "de": "Lucis Suche - Addendum - Shelby"
+    },
+    "Keywords": {
+        "en": ["Shelby", "Student", "University", "College Years", "Prejudice", "Youth", "Character Description", "Kindness", "Self-Discovery", "Joy of Life", "Academic Goals", "Friendship", "Mapleton", "Utah", "Luci", "Lara", "Memories", "Coming of Age", "Character Portrait", "Open-Mindedness", "Meeting New People", "Responsibility", "Optimism", "Generation Gap", "Reflection"],
+        "de": ["Shelby", "Studentin", "Universität", "Studienzeit", "Vorurteile", "Jugend", "Persönlichkeitsbeschreibung", "Freundlichkeit", "Selbstfindung", "Lebensfreude", "Akademische Ziele", "Freundschaft", "Mapleton", "Utah", "Luci", "Lara", "Erinnerungen", "Erwachsenwerden", "Charakterporträt", "Offenheit", "Menschen kennenlernen", "Verantwortung", "Optimismus", "Generationenkonflikt", "Reflexion"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Shelby, and learn more about their time together at Bitterroot, about clear expectations, but also the conflicts that can arise between generations.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Shelby und erfahre so mehr über ihre gemeinsame Zeit an der Bitterroot, klare Erwartungen, aber auch Konflikten zwischen den Generationen."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Shelby Danvers",
+            "description": "Although Shelby attended Bitterroot Academy alongside Luci, the two not only had very different expectations of their time there, but also approached it in entirely different ways. Despite their differences, and despite the fact that theirs was never an exceptionally close friendship, Shelby enriched Luci’s life greatly. Not least of all, she showed her how insightful different perspectives and even the briefest of encounters can be."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Shelby Danvers",
+            "description": "Obwohl Shelby gemeinsam mit Luci die Bitterroot Academy besuchte, haben sie nicht nur ganz andere Erwartungen an diese Zeit gehabt, sie sind auch ganz anders mit ihr umgegangen. Obwohl beide sehr unterschiedlich waren und da nie eine außergewöhnlich innige Freundschaft gewesen ist, hat sie Lucis Leben doch sehr bereichert und ihr nicht zuletzt gezeigt, wie aufschlussreich andere Perspektiven und selbst flüchtige Begegnungen sein können."
+        }
+    }
+}

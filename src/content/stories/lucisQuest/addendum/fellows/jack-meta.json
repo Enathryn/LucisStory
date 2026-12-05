@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Jack",
+        "de": "Lucis Suche - Addendum - Jack"
+    },
+    "Keywords": {
+        "en": ["Jack", "Willamette University", "One-Time Encounter", "Youthful Memory", "Diary", "Indiana Jones", "History Student", "Black Clothing", "Ponytail", "Dark Blue Eyes", "Goth", "Metal", "Personal Growth", "Role Model", "Kindness", "Compassion", "Help During Difficult Times", "Self-Discovery", "Lasting Influence", "Lost Contact", "Gratitude", "Nostalgia"],
+        "de": ["Jack", "Willamette University", "einmalige Begegnung", "Jugenderinnerung", "Tagebuch", "Indiana Jones", "Geschichtsstudent", "schwarze Kleidung", "Pferdeschwanz", "dunkelblaue Augen", "Goth", "Metal", "Persönlichkeitsentwicklung", "Vorbild", "Freundlichkeit", "Fürsorglichkeit", "Hilfe in schwieriger Zeit", "Selbstfindung", "Prägung", "verlorener Kontakt", "Dankbarkeit", "Nostalgie"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Jack and discover how she found more closeness and understanding in a complete stranger than her own parents had ever been able to offer.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Jack und erfahre, wie sie in einem völlig fremden Menschen mehr Nähe und Verständnis gefunden hat, als ihr von den eigenen Eltern je zugedacht war."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Jack Reed",
+            "description": "Although she was never allowed to see Jack again after meeting him on the campus of Willamette University in Salem, the young history student nevertheless gave Luci not only comfort and a number of new perspectives, but also left a lasting impact on her, one that is still reflected today in the way she is perceived, not only in terms of her appearance."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Jack Reed",
+            "description": "Obwohl sie Jack nie wiedersehen durfte, nachdem sie ihm auf dem Campus der Willamette University in Salem begegnet war, hat der junge Geschichtsstudent Luci doch nicht nur Trost und einige neue Perspektiven geschenkt, sondern auch einen bleibenden Einfluss auf sie gehabt, der sich noch heute in der Art und Weise spiegelt, wie sie nicht nur äußerlich wahrgenommen wird."
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Lara’s old Home",
+        "de": "Lucis Suche - Addendum - Laras altes Zuhause"
+    },
+    "Keywords": {
+        "en": ["Lara's Former Home", "Cedar Street", "Childhood", "Friendship", "Family", "Mary", "Frank", "Modest House", "Warmth", "Sense of Security", "Home", "Memories", "Garden", "Pirate Ship Swing", "Workshop", "Garage", "Fireplace", "Living Room", "Xbox 360", "Lara's Room", "Stories", "Family Unity", "Poverty", "Financial Struggles", "Farewell", "Moving Away", "Seattle", "Loss", "Longing", "Transience"],
+        "de": ["Laras altes Zuhause", "Cedar Street", "Kindheit", "Freundschaft", "Familie", "Mary", "Frank", "Bescheidenes Haus", "Wärme", "Geborgenheit", "Heimat", "Erinnerungen", "Garten", "Piratenschiff-Schaukel", "Werkstatt", "Garage", "Kamin", "Wohnzimmer", "Xbox 360", "Laras Zimmer", "Geschichten", "Zusammenhalt", "Armut", "Geldprobleme", "Abschied", "Wegzug", "Seattle", "Verlust", "Sehnsucht", "Vergänglichkeit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts about Lara’s old home, a place where Luci herself spent much of her childhood, and which has therefore become especially dear to her heart.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Laras altem Zuhause, in dem aber auch Luci weite Teile ihrer Kindheit verbracht hat, weshalb er ihr ganz besonders ans Herz gewachsen ist."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "Lara’s old Home",
+            "description": "The rather small, perpetually somewhat weathered house at 32 Cedar Street, just north of Cascadia’s old town, where the Lilienthal family spent a number of simple and often hardship-filled, yet always happy years, was more than a home for Lara and her parents and a special place for Luci as well. A place where, perhaps for the first time, she was able to learn what it felt like to be loved."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Laras altes Zuhause",
+            "description": "Das eher kleine, immer etwas angestrengt wirkende Haus in der Cedar Street 32 unweit nördlich der Altstadt von Cascadia, in dem die Familie Lilienthal einige einfache und oft entbehrungsreiche, stets aber glückliche Jahre verbracht hatte, war nicht nur Lara und ihre Eltern ein Zuhause, sondern auch für Luci ein besonderer Ort. Ein Ort, an dem sie doch erfahren konnte, wie es sich anfühlt geliebt zu sein."
+        }
+    }
+}

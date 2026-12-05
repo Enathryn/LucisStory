@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Esther",
+        "de": "Lucis Suche - Addendum - Esther"
+    },
+    "Keywords": {
+        "en": ["Esther", "Tess", "Friendship", "Trust", "Psychiatric Hospital", "Admiration", "Compassion", "Fate", "Trauma", "The Past", "Foster Families", "Residential Care", "Neglect", "Inner Demons", "Strength", "Resilience", "Hope", "Lightheartedness", "Self-Discovery", "Oregon", "Boarding School", "Willamette Ridge Preparatory School", "Minnesota", "Scars", "Self-Harm", "Healing", "Solidarity", "Fragility", "Kindness", "Loving Personality", "Life Journey"],
+        "de": ["Esther", "Tess", "Freundschaft", "Vertrauen", "Klinik", "Bewunderung", "Mitgefühl", "Schicksal", "Trauma", "Vergangenheit", "Pflegefamilien", "Heimunterbringung", "Vernachlässigung", "Innere Dämonen", "Stärke", "Resilienz", "Hoffnung", "Leichtigkeit", "Selbstfindung", "Oregon", "Internat", "Willamette Ridge Preparatory School", "Minnesota", "Narben", "Selbsverletzung", "Heilung", "Zusammenhalt", "Zerbrechlichkeit", "Freundlichkeit", "Liebevolle Persönlichkeit", "Lebensweg"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Esther, who has always been a selfless and gentle light in her life, even as she herself was haunted every step of the way by demons of her own.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Esther, die ihr immer ein selbstloses, freundliches Licht gewesen ist, obwohl sie auf Schritt und Tritt von ganz eigenen Dämonen verfolgt wurde."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Esther Marston",
+            "description": "Esther, who grew up in Minnesota but was removed from her family by child protective services at the age of twelve, is perhaps living proof that even the weight of a difficult past does not have to break a person. That such experiences can change us, but that change is not necessarily something negative. That darkness and light can exist side by side, and that an outward appearance of carefree happiness can sometimes be deceiving. To Luci, however, Esther became far more than that after the two of them met at Stanley Hall Asylum."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Esther Marston",
+            "description": "Esther, die in Minnesota aufgewachsen ist, im Alter von 12 Jahren jedoch vom Jugendschutz aus ihrer Familie geholt wurde, zeigt wohl sehr eindrücklich, dass man auch an einer schweren Vergangenheit nicht zerbrechen muss. Dass sie einen verändern kann, das aber nichts Negatives sein muss. Dass Dunkelheit und Licht nebeneinander bestehen können und der äußere, unbeschwerte Schein manchmal trügerisch ist. Zumindest für Luci war sie aber noch viel mehr, nachdem sich die beiden im Stanley Hall Asylum kennengelernt haben."
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Kristine",
+        "de": "Lucis Suche - Addendum - Kristine"
+    },
+    "Keywords": {
+        "en": ["Kristine", "Friendship", "Life-Saver", "Support", "Street Outreach Work", "Cascadia City Outreach", "CCO", "Crisis Support", "Trust", "Solidarity", "Courage", "Charisma", "Willingness to Help", "Justice", "Overcoming the Past", "Personal Growth", "Inspiration", "Social Activism", "Environmental Protection", "Climate Action", "Family Conflict", "Resistance", "Loyalty", "Important Role Model", "Close Friend", "Hope", "Survival Support", "Fateful Encounter", "Empathy", "New Beginning"],
+        "de": ["Kristine", "Freundschaft", "Lebensretterin", "Unterstützung", "Straßensozialarbeit", "Cascadia City Outreach", "CCO", "Hilfe in der Krise", "Vertrauen", "Zusammenhalt", "Mut", "Charisma", "Hilfsbereitschaft", "Gerechtigkeit", "Vergangenheit überwinden", "Persönliche Entwicklung", "Inspiration", "Soziales Engagement", "Umweltschutz", "Klimaschutz", "Familienkonflikt", "Widerstand", "Loyalität", "Wichtige Bezugsperson", "Gute Freundin", "Hoffnung", "Überlebenshilfe", "Schicksalsbegegnung", "Empathie", "Neuanfang"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Kristine, who was first her rescuer, then her mentor, and before long one of her closest friends, showing her not only how much a person can receive by giving to others.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Kristine, die für Luci erst Retterin, dann Mentorin, schnell aber auch eine gute Freundin gewesen ist und ihr nicht nur gezeigt hat, wie viel man bekommen kann, indem man gibt."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Kristine Thornton",
+            "description": "Having grown up in the most influential family in Cascadia Bay, Kristine had long been forced to watch as her father squandered the once-respected reputation of their ancestors for his own personal gain. Being cast out after she could no longer stand by and chose to stand up to him only strengthened her resolve to challenge him and everything he stood for."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Kristine Thornton",
+            "description": "Aufgewachsen in der einflussreichsten Familie von Cascadia Bay hat Kristine lange mitansehen müssen, wie ihr Vater den einst guten Ruf ihrer Vorfahren immer weiter für den eigenen Vorteil verspielte. Dass sie, nachdem sie es nicht mehr mitansehen konnte und gegen ihn aufgestanden war, verstoßen wurde, war für sie nur weiterer Ansporn, ihm etwas entgegenzusetzen."
+        }
+    }
+}

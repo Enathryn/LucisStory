@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 20: Dawn of a New Era",
+        "de": "Lucis Suche - Akt 4 - Kapitel 20: Anbruch einer neuen Zeit"
+    },
+    "Keywords": {
+        "en": ["Dawn of a New Era", "Lucienne Tynion", "Luci", "Kathy Villars", "Kristine Thornton", "Sky", "Dakota", "Ronin", "Jasmin", "Jazzy", "Bitterroot Academy", "Residence Hall", "Beginning College", "New Beginnings", "Moving Out", "Friendship", "Togetherness", "Farewell", "Family", "Past", "Memories", "Lara", "Fiona", "Self-Discovery", "Art Studies", "College Life", "Trust", "Hope", "Longing", "Identity", "New Home", "Democracy", "Social Commentary", "Authoritarianism", "Richard Thornton", "Politics", "Rule of Law", "Apartment", "Cascadia Bay", "Mountains", "Road Trip", "Love Story", "Time Travel", "Alternate Realities", "Fantasy", "Photography", "Creative Writing", "Novel Project", "Coming of Age", "Trauma", "Loss", "Home", "Future", "A New Beginning"],
+        "de": ["Anbruch einer neuen Zeit", "Lucienne Tynion", "Luci", "Kathy Villars", "Kristine Thornton", "Sky", "Dakota", "Ronin", "Jasmin", "Jazzy", "Bitterroot Academy", "Wohnheim", "Studienbeginn", "Neuanfang", "Umzug", "Freundschaft", "Zusammenhalt", "Abschied", "Familie", "Vergangenheit", "Erinnerungen", "Lara", "Fiona", "Selbstfindung", "Kunststudium", "Collegeleben", "Vertrauen", "Hoffnung", "Sehnsucht", "Identität", "Neue Heimat", "Demokratie", "Gesellschaftskritik", "Autoritarismus", "Richard Thornton", "Politik", "Rechtsstaat", "Wohnung", "Cascadia Bay", "Berge", "Roadtrip", "Liebesgeschichte", "Zeitreisen", "Alternative Realitäten", "Fantasy", "Fotografie", "Kreatives Schreiben", "Romanprojekt", "Coming of Age", "Trauma", "Verlust", "Heimat", "Zukunft", "Aufbruch"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she leaves her old life behind with a touch of melancholy, yet even greater anticipation, while Kathy gently guides her into a new one.",
+        "de": "Begleite Luci ein kleines Stück, während sie ihr altes Leben etwas wehmütig, aber doch vorfreudig hinter sich lässt und von Kathy einfühlsam in ein neues geleitet wird."
+    },
+    "Characters": ["dakota", "fiona", "jasmin", "kathy", "kristine", "lara2", "luci", "lucisMother", "lucisFather", "missesGarcia", "sky"],
+    "Places": ["bitterroot", "dormAtBitterroot", "enchantedDreams", "lucisHome"]
+}

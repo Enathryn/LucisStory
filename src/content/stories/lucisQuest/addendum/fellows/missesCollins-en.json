@@ -1,0 +1,32 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "type": "Fellow",
+    "identifier": "missesCollins",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "en": "Mrs. Collins"
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "I still remember her terribly indifferent, yet disdainful brown eyes, and her long, curly hair in a similar but darker shade. I remember that she always wore plain glasses and apparently liked to dress fashionably and elegantly, even when she was working with patients. But most of all, I remember how she treated me. How cruel and cold she was. I remember how she made me feel as if I were wasting her time, making up my fears and worries, and simply being selfish."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "I don’t know anything else about her, and I’m glad of that. I’m endlessly glad I never ran into her again after I found the courage to tell her she was the problem. After I stood up for myself for the first time, and simply walked away."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "Still, I sometimes think of her, and I feel a special kind of compassion for the people who come to the Salem Academy for Psychotherapy looking for help and might have to go through something similar."
+        }
+    ]
+}

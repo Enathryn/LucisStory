@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - The Harbor",
+        "de": "Lucis Suche - Addendum - Der Hafen"
+    },
+    "Keywords": {
+        "en": ["Harbor", "Cascadia", "History", "Salish", "Indigenous Peoples", "Canoes", "Fishing", "Seafaring", "Trade", "Prosperity", "Industrial District", "Harbor District", "Fishermen", "Tradition", "Overfishing", "Environmental Pollution", "Decline", "The Thorntons", "Privatization", "Gentrification", "Marina", "Tourism", "Luxury", "Urban Development", "Displacement", "Culture of Remembrance", "Protest Movement", "Fishing Boats", "Local Identity", "The Past"],
+        "de": ["Hafen", "Cascadia", "Geschichte", "Salish", "Ureinwohner", "Kanus", "Fischerei", "Seefahrt", "Handel",  "Wohlstand", "Industriegebiet", "Hafenviertel", "Fischer", "Tradition", "Überfischung", "Umweltverschmutzung", "Niedergang", "Thorntons", "Privatisierung", "Gentrifizierung", "Yachthafen", "Tourismus", "Luxus", "Stadtentwicklung", "Verdrängung", "Erinnerungskultur", "Protestbewegung", "Fischerboote", "Lokale Identität", "Vergangenheit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on the harbor of her hometown and uncover more of its long and eventful history, in which it once gave so much to the people before, in the end, being taken away from them.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zum Hafen in ihrer Heimatstadt und erfahre so mehr über seine lange und bewegte Geschichte, in der er den Menschen viel gegeben, am Ende aber genommen wurde."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "The Harbor",
+            "description": "Long before Cascadia Bay was founded, the harbor already existed as a settlement of the Indigenous peoples who lived along the coast before settlers arrived from the East. The ever-changing waterfront and the fishing industry it sustained played a vital role in the growth of both the region and the city itself. Today, little remains of that legacy, and the harbor perhaps reflects more clearly than anywhere else the social change, gentrification, and the many challenges that Cascadia Bay and its residents continue to face."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Der Hafen",
+            "description": "Noch vor der Gründung von Cascadia Bay bestand der Hafen als Siedlung der ganz ursprünglichen Amerikaner, die dort an der Küste lebten, bevor die Siedler aus dem Osten kamen. Für die Entwicklung von Stadt und Region war das sich ständig wandelnde Gelände und die von ihm ausgehende Fischerei von herausragender Bedeutung. Von all dem ist heute nur noch wenig übrig und der Hafen spiegelt gesellschaftliche Veränderungen und Gentrifizierung, die Schwierigkeiten mit den Cascadia und seine Einwohner zu kämpfen haben, wahrscheinlich in besonderem Maße."
+        }
+    }
+}

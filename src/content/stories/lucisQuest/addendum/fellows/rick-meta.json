@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Rick",
+        "de": "Lucis Suche - Addendum - Rick"
+    },
+    "Keywords": {
+        "en": ["Rick", "Dr. Ivey", "Doctor", "Hospital", "Luci", "Lara", "Laceration", "Treatment", "Kindness", "Care", "Memory", "Past", "Investigation", "Rochester", "Washington", "Chief Physician", "Patients", "Healthcare System", "Career", "Injustice", "Social Criticism", "Self-Reflection", "Supporting Character", "Fictional Character", "Narrative"],
+        "de": ["Rick", "Dr. Ivey", "Arzt", "Krankenhaus", "Luci", "Lara", "Schnittverletzung", "Behandlung", "Freundlichkeit", "Fürsorge", "Erinnerung", "Vergangenheit", "Nachforschungen", "Rochester", "Washington", "Oberarzt", "Patienten", "Gesundheitssystem", "Karriere", "Ungerechtigkeit", "Gesellschaftskritik", "Selbstreflexion", "Nebenfigur", "Romanfigur", "Erzählung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mr. Ivey and how she perceived him in his role as a physician, but also gain insight into her concern over the way these places of healing all too often operate.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mister Ivey und wie sie ihn in seiner Rolle als Arzt wahrgenommen hat, erfahre aber auch von ihrem besorgten Blick darauf, wie diese Orte der Heilung viel zu oft funktionieren."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Richard Ivey",
+            "description": "Mr. Ivey was Luci’s attending physician at Cascadia Bay Hospital on only a single occasion, yet she immediately felt she was in capable hands. That was no small thing, considering that places like that had always filled her with a deep and lingering sense of unease."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Richard Ivey",
+            "description": "Mister Ivey war nur bei einer Gelegenheit Lucis behandelnder Arzt im Krankenhaus von Cascadia Bay, doch hat sie sich gleich gut bei ihm aufgehoben gefühlt, obwohl sie an diesen Orten sonst doch immer ein schweres Unbehagen begleitet."
+        }
+    }
+}

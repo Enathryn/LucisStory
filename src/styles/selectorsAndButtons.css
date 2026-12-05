@@ -1,0 +1,76 @@
+.menu-btn, .diary-btn {
+    position: fixed;
+    z-index: 9999;
+    background: transparent;
+    bottom: 15px;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+#menu-btn-img {
+    content: url("/assets/images/MenuIcon\(bright\).png");
+}
+
+.dark #menu-btn-img {
+    content: url("/assets/images/MenuIcon\(dark\).png");
+}
+
+#diary-btn-img {
+    content: url("/assets/images/DiaryIcon\(bright\).png");
+}
+
+.dark #diary-btn-img {
+    content: url("/assets/images/DiaryIcon\(dark\).png");
+}
+
+.menu-btn img, .diary-btn img {
+    display: block;
+    width: 48px;
+    height: 48px;
+}
+
+.menu-btn {
+    left: 15px;
+}
+
+.diary-btn {
+    display: none;
+    right: 15px;
+}
+
+.active {
+    display: block;
+}
+
+
+#prevHighlightedParagraph-btn, #nextHighlightedParagraph-btn {
+    display: none;
+    position: absolute;
+    z-index: 9999;
+    background: transparent;
+    right: 15px;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+#prevHighlightedParagraph-btn.active, #nextHighlightedParagraph-btn.active {
+    display: block;
+}
+
+#prevHighlightedParagraph-btn img, #nextHighlightedParagraph-btn img {
+    display: block;
+    width: 29px;
+    height: 31px;
+}
+
+#prevHighlightedParagraph-btn {
+    top: 45px;
+}
+
+#nextHighlightedParagraph-btn {
+    bottom: 5px;
+}
+
+

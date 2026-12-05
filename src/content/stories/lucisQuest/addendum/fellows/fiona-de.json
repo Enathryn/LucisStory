@@ -1,0 +1,32 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "type": "Fellow",
+    "identifier": "fiona",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "de": "Fiona"
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Ich wünschte, ich hätte dich kennenlernen dürfen. Ich wünschte, Gott – wenn es ihn denn wirklich geben sollte – hätte die Welt nicht gemacht, wie sie ist. Da ist so viel Leid und so viele Menschen, die ihr Leben nie richtig leben dürfen. Ich weiß nicht, warum er das zulässt. Kathy würde sicher sagen, dass er mit allen Menschen einen Plan hat und die, die im Leben am meisten gelitten haben, danach an seiner Seite die größte Glückseligkeit finden werden. Vielleicht weiß ich ja nur nicht, wie das ist. Vielleicht kann ich mir diese Glückseligkeit einfach nicht vorstellen. So oder so habe ich das immer für einen schwachen Trost gehalten."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Ich bin jedoch trotzdem froh, dass ich von dir erfahren und dich schließlich sogar gefunden habe. Dass wir ein wenig Zeit miteinander verbringen durften. Aber wer weiß, vielleicht hattest du mich ja schon viel früher gefunden. Daran würde ich gern glauben."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Nein, ich weiß wahrscheinlich nicht viel von Glück oder diesen Dingen, aber ich wünsche sie dir vor allen anderen."
+        }
+    ]
+}

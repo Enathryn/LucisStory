@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1 - Chapter 2: Inner Demons",
+        "de": "Lucis Suche - Akt 1 - Kapitel 2: Innere Dämonen"
+    },
+    "Keywords": {
+        "en": ["Luci", "Kathy", "Lara", "Inner Demons", "Anxiety Disorder", "Isolation", "Loneliness", "School Avoidance", "Depression", "Friendship", "Self-Doubt", "New Cascadia", "Darksiders", "World of Warcraft", "Video Games", "Comics", "Neil Gaiman", "The Sandman", "Cascadia Bay", "Coming of Age"],
+        "de": ["Luci", "Kathy", "Lara", "Innere Dämonen", "Angststörung", "Isolation", "Einsamkeit", "Schulvermeidung", "Depression", "Freundschaft", "Selbstzweifel", "New Cascadia", "Darksiders", "World of Warcraft", "Videospiele", "Comics", "Neil Gaiman", "The Sandman", "Cascadia Bay", "Coming of Age"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and learn more about her, but above all about her own demons and a terrible darkness against which she often has precious little defense.",
+        "de": "Begleite Luci ein kleines Stück und erfahre mehr über sie, vor allem aber auch über ihre eigenen Dämonen und eine fürchterliche Dunkelheit, der sie oft kaum etwas entgegenzusetzen hat."
+    },
+    "Characters": ["kathy", "lara", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "timothy"],
+    "Places": ["cascadiaBay", "lucisHome", "nerdCulture"]
+}

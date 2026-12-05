@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 2: Family Ties",
+        "de": "Lucis Suche - Akt 4 - Kapitel 2: Familienbande"
+    },
+    "Keywords": {
+        "en": ["Family Bonds", "Luci", "Kathy", "Boise", "Idaho", "Grandparents", "Family", "Friendship", "Coming of Age", "Past", "Fiona", "Family Secrets", "Memories", "Loss", "Grief", "Self-Discovery", "Road Trip", "Ride-Sharing", "Cascadia Bay", "Enchanted Dreams", "School", "Scholarship", "College", "Mental Health", "Homelessness", "Invisible Souls", "Sky", "Kristine", "Togetherness", "Generations"],
+        "de": ["Familienbande", "Luci", "Kathy", "Boise", "Idaho", "Großeltern", "Familie", "Freundschaft", "Coming of Age", "Vergangenheit", "Fiona", "Familiengeheimnisse", "Erinnerungen", "Verlust", "Trauer", "Selbstfindung", "Roadtrip", "Mitfahrgelegenheit", "Cascadia Bay", "Enchanted Dreams", "Schule", "Stipendium", "College", "Psychische Gesundheit", "Obdachlosigkeit", "Invisible Souls", "Sky", "Kristine", "Zusammenhalt", "Generationen"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Kathy for a little while on an adventure of their own, and experience familial warmth and a sense of belonging, but also painful secrets and quiet resignation.",
+        "de": "Begleite Luci und Kathy ein kleines Stück auf einem eigenen Abenteuer und erlebe familiäre Wärme und Geborgenheit, aber auch schmerzende Geheimnisse und Resignation."
+    },
+    "Characters": ["fiona", "kathy", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "sky"],
+    "Places": ["enchantedDreams"]
+}

@@ -1,0 +1,19 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "act": 3,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Act 3: Despair"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Which chapter from the third act would you like to read?"
+        }
+    ]
+}

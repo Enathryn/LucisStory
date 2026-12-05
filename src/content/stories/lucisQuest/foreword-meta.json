@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Foreword",
+        "de": "Lucis Suche - Vorwort"
+    },
+    "Keywords": {
+        "en": ["Foreword", "Luci", "Lucienne Delilah Tynion", "Lara", "Cascadia Bay", "Oregon", "Friendship", "Love", "Mental Health", "Self-Discovery", "Memories", "Dark Thoughts"],
+        "de": ["Vorwort", "Luci", "Lucienne Delilah Tynion", "Lara", "Cascadia Bay", "Oregon", "Freundschaft", "Liebe", "psychische Gesundheit", "Selbstfindung", "Erinnerungen", "dunkle Gedanken"]
+    },
+    "SiteDescription": {
+        "en": "Listen to Luci’s cautious words, which she wishes to leave with you as she hopes you might accompany her for a part of her journey.",
+        "de": "Lausche Lucis vorsichtigen Worten, die sie dir mit auf den Weg geben möchte, während sie sich wünscht, du würdest sie ein Stück auf ihrer Reise begleiten."
+    },
+    "Characters": ["luci"],
+    "Places": ["cascadiaBay"]
+}

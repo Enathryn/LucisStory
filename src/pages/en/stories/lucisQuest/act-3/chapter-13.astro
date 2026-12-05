@@ -1,0 +1,138 @@
+---
+
+import ChapterReader from "../../../../../components/contentReader.astro";
+import PageInfo from "../../../../../components/pageInfo.astro";
+import Data from "../../../../../content/stories/lucisQuest/act-3/chapter-13-en.json";
+import MetaData from "../../../../../content/stories/lucisQuest/act-3/chapter-13-meta.json";
+import { navPathRootEn } from "../../../../../scripts/navigationRoot";
+import { countWords } from "../../../../../scripts/wordCount.ts"; 
+import { getStoryHeading } from "../../../../../scripts/headingGatherer.ts";
+import { getStoryTitle } from "../../../../../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../../../../../scripts/headingGatherer.ts";
+
+const language = "en";
+const filePath = new URL("../../../../../content/stories/lucisQuest/act-3/chapter-13-en.json", import.meta.url);
+const computedWordCount = countWords(Data.Data, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+const keywords = MetaData.Keywords.en;
+const navHeading = getOtherHeading("LucisStory", language);
+const storyTitle = getStoryTitle(Data.novel, language);
+const actHeading = getStoryHeading(Data.novel, Data.act, -1, language);
+const chapterHeading = getStoryHeading(Data.novel, Data.act, Data.chapter, language);
+
+---
+
+<ChapterReader 
+  contentID="luci_A3_C13"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn + " > " + navHeading + " > " + storyTitle + " > " + actHeading + " > " + chapterHeading}
+  language={language}
+  paragraphs={Data.Data}
+  kind="story"
+  schemaProps={{
+    position: "3_13",
+    keywords: keywords,
+    character: [
+        {
+        "@type": "Person",
+        "name": "Enathryn",
+        "description": "Eine junge Waldläuferin mit geheimnisvoller Herkunft, die sich auf die Suche nach ihrer Identität begibt und dabei eine Bestimmung entdeckt, die weit über ihr bisheriges Leben hinausgeht."
+        },
+        {
+        "@type": "Person",
+        "name": "Rilmíriel",
+        "description": "Ein uralter schwarzer Drache, der seit langer Zeit nach Antworten, Zugehörigkeit und anderen seiner Art sucht."
+        },
+        {
+        "@type": "Person",
+        "name": "AmlugTirn",
+        "description": "Ein ehrwürdiger Drache des Drachenfelses, dessen Weisheit den Weg der Reisenden maßgeblich beeinflusst."
+        },
+        {
+        "@type": "Person",
+        "name": "Andalai",
+        "description": "Hüterin des Wissens und Mitglied des Weisen Rates der Waldelfen, die den Suchenden mit Rat und Weitsicht begegnet."
+        },
+        {
+        "@type": "Person",
+        "name": "Dynailir",
+        "description": "Meister der Kriegskunst der Tawarwaith, der vor allem die militärischen Herausforderungen seiner Heimat im Blick hat."
+        },
+        {
+        "@type": "Person",
+        "name": "Turath",
+        "description": "Ein Mitglied des Weisen Rates, das Entscheidungen mit Vorsicht und Skepsis betrachtet."
+        },
+        {
+        "@type": "Person",
+        "name": "Luriendel",
+        "description": "Fürstin der Tawarwaith und Bewahrerin der Natur, die ihr Volk in dunklen Zeiten anführt."
+        },
+        {
+        "@type": "Person",
+        "name": "Valamîr",
+        "description": "Ein loyaler Diener der Fürstin, der Enathryn unterstützt und ihr Zugang zum Hof der Waldelfen verschafft."
+        },
+        {
+        "@type": "Person",
+        "name": "Eledilydh Alquán",
+        "description": "Der letzte Traumfürst der geeinten Elfenvölker, dessen Schicksal eng mit dem Untergang seines Reiches verbunden ist."
+        },
+        {
+        "@type": "Person",
+        "name": "Ioniazsa",
+        "description": "Die erste Königin der Faelug und Fürstin der Eldelyth, deren Vermächtnis den Lauf der Ereignisse auch lange nach ihrem Tod prägt."
+        }
+    ],
+    contentLocation: [
+        {
+        "@type": "Place",
+        "name": "Drachenfels",
+        "description": "Ein uralter Ort über den Wolken, an dem Drachen auf Antworten, Visionen und ihr Schicksal treffen."
+        },
+        {
+        "@type": "Place",
+        "name": "Lûtirith",
+        "description": "Die verborgene Heimatstadt der Waldelfen hoch in den gewaltigen Bäumen des Erindiath."
+        },
+        {
+        "@type": "Place",
+        "name": "Erindiath",
+        "description": "Das Reich der Tawarwaith, ein alter Wald, der zunehmend von dunklen Mächten bedroht wird."
+        },
+        {
+        "@type": "Place",
+        "name": "Der Große Graben",
+        "description": "Eine gewaltige Narbe in der Welt und Zeugnis eines uralten Krieges mythischer Mächte."
+        },
+        {
+        "@type": "Place",
+        "name": "Verborgenes Land der Eldelyth",
+        "description": "Ein geheimnisvoller und heiliger Ort, an dem das Vermächtnis der Drachen und Eldelyth bewahrt wird."
+        },
+        {
+        "@type": "Place",
+        "name": "Silbersee",
+        "description": "Ein abgelegener See am Rand des Reiches der Waldelfen, der als Treffpunkt und Rastplatz dient."
+        },
+        {
+        "@type": "Place",
+        "name": "Alte Wälder der Tawarwaith",
+        "description": "Die uralte Heimat der Waldelfen, deren Schönheit zunehmend von Krieg und Dunkelheit überschattet wird."
+        }
+    ],
+    description: siteDescription,
+    wordCount: computedWordCount
+  }}
+> 
+
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-3/chapter-14/" lang={language}>Continue to the fourteenth chapter.</a></p>
+
+<p class="pageBottomLink backLink"><a href="/en/stories/lucisQuest/act-3/chapter-12/" lang={language}>Back to the twelfth chapter.</a></p>
+<p class="pageBottomLink backLink"><a href="/en/stories/lucisQuest/" lang={language}>Back to the overview.</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={0}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

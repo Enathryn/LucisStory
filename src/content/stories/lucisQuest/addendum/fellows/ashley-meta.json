@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Ashley",
+        "de": "Lucis Suche - Addendum - Ashley"
+    },
+    "Keywords": {
+        "en": ["Ashley", "Therapist", "Physician", "Attending Psychiatrist", "Psychotherapy", "Mentor", "Trusted Confidante", "Friendship", "Gratitude", "Empathy", "Compassion", "Willingness to Help", "Humanity", "Mental Health", "Healing", "Odyssey", "Doctors", "Therapists", "Cascadia", "Stanley Hall Asylum", "Private Practice", "Returning Home", "Academic Career", "Doctorate", "Self-Sacrifice", "Invisible People", "Hope", "Support", "Childhood", "Memories"],
+        "de": ["Ashley", "Therapeutin", "Ärztin", "Stationsärztin", "Psychotherapie", "Mentorin", "Vertrauensperson", "Freundschaft", "Dankbarkeit", "Empathie", "Mitgefühl", "Hilfsbereitschaft", "Menschlichkeit", "Psychische Gesundheit", "Heilung", "Odyssee", "Ärzte", "Therapeuten", "Cascadia", "Stanley Hall Asylum", "Praxis", "Rückkehr in die Heimat", "Akademische Laufbahn", "Doktortitel", "Selbstaufopferung", "Unsichtbare Menschen", "Hoffnung", "Unterstützung", "Kindheit", "Erinnerungen"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Ashley, who is far more to her than a dedicated psychotherapist, and discover why it can sometimes be worth setting aside important professional boundaries in favor of greater closeness, compassion, and humanity.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Ashley, die für sie weit mehr als eine engagierte Psychotherapeutin ist, und erfahre so, warum es sich lohnen kann, die wichtigen beruflichen Richtlinien manchmal für mehr Nähe, Mitgefühl und Menschlichkeit aufzugeben."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Ashely Finley",
+            "description": "Although Ashley was predicted an extraordinary future from a young age, following an impressive academic career, she returned to her hometown of Cascadia Bay after completing her widely acclaimed doctoral thesis. Not long afterward, she established herself as an independent psychotherapist, devoting her life to working with people and, guided by her own professional principles and moral convictions, helping them often with remarkable success."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Ashely Finley",
+            "description": "Obwohl Ashley schon als junge Frau nach einem beeindruckenden akademischen Werdegang eine außergewöhnliche Zukunft vorhergesagt wurde, kehrte sie nach ihrer vielbeachteten Doktorarbeit in ihre Heimatstadt Cascadia Bay zurück, um eine kleine Weile später selbstständig psychotherapeutisch mit Menschen zu arbeiten und ihnen nach den eigenen professionellen Leitsätzen und moralischen Überzeugungen oft sehr erfolgreich zu helfen."
+        }
+    }
+}

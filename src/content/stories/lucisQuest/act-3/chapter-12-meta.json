@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 12: A Fragile Glimmer of Hope",
+        "de": "Lucis Suche - Akt 3 - Kapitel 12: Zerbrechlicher Lichtblick"
+    },
+    "Keywords": {
+        "en": ["Fragile Ray of Light", "Luci", "Lucienne Tynion", "Lara", "Kathy", "Esther", "Tessie", "Stanley Hall Asylum", "Psychiatry", "Hospitalization", "Friendship", "Love", "Togetherness", "Hope", "Visiting Hours", "Mental Health", "Self-Discovery", "Despair", "Healing", "Trust", "Isolation", "Trauma", "Coming of Age", "Art", "Photography", "Faith", "Comfort", "Rain", "Cascadia Bay"],
+        "de": ["Zerbrechlicher Lichtblick", "Luci", "Lucienne Tynion", "Lara", "Kathy", "Esther", "Tessie", "Stanley Hall Asylum", "Psychiatrie", "Klinikaufenthalt", "Freundschaft", "Liebe", "Zusammenhalt", "Hoffnung", "Besuchszeit", "Mentale Gesundheit", "Selbstfindung", "Verzweiflung", "Heilung", "Vertrauen", "Isolation", "Trauma", "Coming of Age", "Kunst", "Fotografie", "Glaube", "Trost", "Regen", "Cascadia Bay"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and escape the nightmare that refuses to let go of her, if only for a few wonderful moments, before everything turns out differently than she imagined.",
+        "de": "Begleite Luci ein kleines Stück und entkomme mit ihr wenigstens für ein paar wundervolle Momente dem Alptraum, der sie einfach nicht loslassen will, bevor am Ende alles anders kommt, als sie dachte."
+    },
+    "Characters": ["dakota", "esther", "kathy", "kristine", "lara2", "liv", "luci", "missWilliams", "missesGarcia", "missesTalbot", "sky", "tris", "victoria"],
+    "Places": ["cascadiaBay", "enchantedDreams", "lucisHome", "stanleyHall"]
+}

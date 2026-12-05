@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Frank",
+        "de": "Lucis Suche - Addendum - Frank"
+    },
+    "Keywords": {
+        "en": ["Frank", "Father Figure", "Family", "Lara", "Mary", "Luci", "Friendship", "Chosen Family", "Loving Father", "Husband", "Care", "Family Unity", "Childhood Memories", "Cascadia Bay", "Boat Builder", "Carpenter", "Craftsman", "Electrical Engineer", "Hard Work", "Self-Sacrifice", "Humility", "Empathy", "Patience", "Love of Nature", "Photography", "Barbecue", "Jazz", "Country Music", "Family Man", "Life Story", "Memories", "Farewell", "Seattle", "Relocation", "Loss", "Legacy", "Lasting Influence", "German Heritage", "Kind-Hearted", "Role Model"],
+        "de": ["Frank", "Vaterfigur", "Familie", "Lara", "Mary", "Luci", "Freundschaft", "Ersatzfamilie", "liebevoller Vater", "Ehemann", "Fürsorge", "Zusammenhalt", "Kindheitserinnerungen", "Cascadia Bay", "Bootsbauer", "Tischler", "Handwerker", "Elektroingenieur", "harte Arbeit", "Aufopferung", "Bescheidenheit", "Empathie", "Geduld", "Naturverbundenheit", "Fotografie", "Barbecue", "Jazz", "Country-Musik", "Familienmensch", "Lebensgeschichte", "Erinnerungen", "Abschied", "Seattle", "Umzug", "Verlust", "Vermächtnis", "Prägung", "deutsche Wurzeln", "gutherzig", "Vorbild"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Frank, Lara’s dad, and discover why she, too, so often looked up to him with admiration, despite the fact that he himself was always a simple, humble, and deeply grounded man.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Frank, Laras Dad, und erfahre, warum auch sie oft bewundernd zu ihm aufgesehen hat, obwohl er selbst stets ein sehr einfacher, fast zurückhaltender und bodenständiger Mensch war."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Frank Howard Lilienthal",
+            "description": "What truly defined Frank was not the sacrifices and hardships he endured to provide as carefree a life as possible for his family, for his beloved wife Mary, for his child Lara, and for Luci, whom he treated as if she were a second daughter of his own. What Luci admired most was his kindness and quiet steadiness. Yet in the end, he left her behind, departing from his hometown of Cascadia Bay with his small family in search of a better life, led onward by a promise that was never quite what it seemed."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Frank Howard Lilienthal",
+            "description": "Was Frank vor allem auszeichnete, waren nicht die Mühen und Beschwernisse, die er auf sich genommen hat, um seiner Familie, seiner geliebten Frau Mary, seiner Tochter Lara und Luci, die er wie eine zweite behandelte, ein möglichst sorgenfreies Leben zu ermöglichen. Es waren seine Gutherzigkeit und Ruhe, die Luci immer am meisten gemocht hatte, bis er sie und seine Heimatstadt Cascadia Bay mit seiner kleinen Familie auf der Suche nach einem besseren Leben und einem falschen Versprechen folgend schließlich verließ."
+        }
+    }
+}

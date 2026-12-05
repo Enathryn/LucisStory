@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Principal Boyd",
+        "de": "Lucis Suche - Addendum - Direktorin Boyd"
+    },
+    "Keywords": {
+        "en": ["Principal Boyd", "Chinook High", "School Administration", "Strict", "Unyielding", "Distrustful", "Distant", "Authoritarian", "Prejudice", "Being Different", "Outsider", "Luci", "School Life", "Conflicts", "Self-Righteousness", "Career", "Meritocracy", "Social Background", "Open Prejudice", "Position of Power", "Student Perspective", "Respect", "Injustice", "Personal Perception", "Past"],
+        "de": ["Direktorin Boyd", "Chinook High", "Schulleitung", "streng", "unnachgiebig", "misstrauisch", "distanziert", "autoritär", "Vorurteile", "Anderssein", "Außenseiter", "Luci", "Schulalltag", "Konflikte", "Selbstgefälligkeit", "Karriere", "Leistungsdenken", "soziale Herkunft", "offene Vorurteile", "Machtposition", "Schülerperspektive", "Respekt", "Ungerechtigkeit", "Persönliche Wahrnehmung", "Vergangenheit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Principal Boyd, and discover why she never truly warmed to her during her years at Chinook High School.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Direktorin Boyd und erfahre, warum sie in ihrer Zeit an der Chinook High School nie wirklich warm mit ihr geworden ist."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Kimberly Boyd",
+            "description": "Principal Boyd had already been leading Chinook High School for quite some time when Luci entered the final stage of her education there. Although she was apparently doing many things right, Luci never felt truly seen or understood by her, not even in the end."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Kimberly Boyd",
+            "description": "Direktorin Boyd führte die Chinook High School schon eine ganze Weile, als Luci dort den letzten Abschnitt ihrer Schulausbildung begonnen hat. Obwohl sie dabei offenbar viel richtig machte, fühlte sich Luci von ihr bis zuletzt weder gesehen noch verstanden."
+        }
+    }
+}

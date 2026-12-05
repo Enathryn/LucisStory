@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 2: Defiant Echoes",
+        "de": "Lucis Suche - Akt 3 - Kapitel 2: Trotzige Echos"
+    },
+    "Keywords": {
+        "en": ["Defiant Echoes", "Luci", "Lara", "Ashley Finley", "Kathy Villars", "Cape Esperance", "Lighthouse", "Oceanview Medical Center", "Despair", "Grief", "Self-Harm", "Mental Health", "Depression", "Therapy", "Friendship", "Love", "Trust", "Identity", "Reality and Perception", "Inner Conflicts", "Hope", "Healing", "Coming of Age", "Queer Romance", "Hospital", "Recovery", "Self-Doubt", "Emotional Crisis", "Cascadia Bay"],
+        "de": ["Trotzige Echos", "Luci", "Lara", "Ashley Finley", "Kathy Villars", "Cape Esperance", "Leuchtturm", "Oceanview Medical Center", "Verzweiflung", "Trauer", "Selbstverletzung", "Psychische Gesundheit", "Depression", "Therapie", "Freundschaft", "Liebe", "Vertrauen", "Identität", "Realität und Wahrnehmung", "Innere Konflikte", "Hoffnung", "Heilung", "Coming of Age", "Queere Romanze", "Krankenhaus", "Genesung", "Selbstzweifel", "Emotionale Krise", "Cascadia Bay"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she desperately searches for an explanation for something that cannot yet be explained, before once again finding herself facing a difficult road, though this time she does not have to walk it alone.",
+        "de": "Begleite Luci ein kleines Stück, während sie verzweifelt nach einer Erklärung für etwas sucht, das noch nicht zu erklären ist, bevor sie einmal mehr, aber nicht allein, einen schweren Weg zu gehen hat."
+    },
+    "Characters": ["ashley", "lara2", "luci", "rick"],
+    "Places": ["cascadiaBay", "lighthouse"]
+}

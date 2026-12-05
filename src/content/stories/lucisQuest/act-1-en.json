@@ -1,0 +1,19 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "act": 1,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Act 1: Monotony"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Which chapter from the first act would you like to read?"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 17: Coming of Age",
+        "de": "Lucis Suche - Akt 3 - Kapitel 17: Coming of Age"
+    },
+    "Keywords": {
+        "en": ["Coming of Age", "Luci", "Lucienne Tynion", "Lara", "Kathy", "Kristine", "Liv", "Ms. Williams", "Tris", "Joshua Thornton", "Chinook High School", "Graduation Ceremony", "Graduation", "Friendship", "Growing Up", "New Beginnings", "Self-Doubt", "Healing", "Mental Health", "Belonging", "Outsiderhood", "Memories", "College", "Bitterroot Academy", "Enchanted Dreams", "Art", "Literature", "Music", "Diary", "Loss", "Hope", "Love", "Togetherness", "Identity", "Graduating Class", "Cascadia Bay", "Lake Adeline", "Community", "Future", "Courage", "Life Journey"],
+        "de": ["Coming of Age", "Luci", "Lucienne Tynion", "Lara", "Kathy", "Kristine", "Liv", "Ms. Williams", "Tris", "Joshua Thornton", "Chinook High School", "Abschlussfeier", "Graduation", "Freundschaft", "Erwachsenwerden", "Neuanfang", "Selbstzweifel", "Heilung", "Mentale Gesundheit", "Zugehörigkeit", "Außenseitertum", "Erinnerungen", "College", "Bitterroot Academy", "Enchanted Dreams", "Kunst", "Literatur", "Musik", "Tagebuch", "Verlust", "Hoffnung", "Liebe", "Zusammenhalt", "Identität", "Abschlussjahrgang", "Cascadia Bay", "Lake Adeline", "Gemeinschaft", "Zukunft", "Mut", "Lebensweg"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Kathy for a little while as they reminisce, say their goodbyes, and find themselves rewarded in unexpected ways, before taking the first steps together on an entirely new path in life.",
+        "de": "Begleite Luci und Kathy ein kleines Stück, während sie sich erinnern, Abschied nehmen und auch belohnt werden, bevor sie gemeinsam die ersten Schritte auf einem ganz neuen Lebensweg wagen."
+    },
+    "Characters": ["ashley", "principalBoyd", "joshua", "kathy", "kristine", "lara2", "liv", "luci", "missWilliams", "misterThornton", "tris"],
+    "Places": ["cascadiaBay", "enchantedDreams"]
+}

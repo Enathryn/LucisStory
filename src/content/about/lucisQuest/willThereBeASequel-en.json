@@ -1,0 +1,43 @@
+{
+    "lang": "en",
+    "type": "About",
+    "identifier": "willThereBeASequel",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Will Luci’s Story Continue?"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "At the moment, I’m in the early stages of a new story that will once again follow Luci in a very similar way. It won’t be a sequel in the strict sense, though, because Luci’s story is complete. I’ve told exactly the story I wanted to tell."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "The new story (Project Liberty) will follow a different, yet familiar, Luci in another reality. It will surely resemble the first, but unfold in a very different setting—one that will let Luci meet in person the people and other beings she has so far only accompanied in her comics. The Luci we follow will be only a little older, though the story itself is set several years after her first journey."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "In addition, over the past few years I’ve taught myself programming—very modestly—and am currently writing an interactive story (Project Dream) in Unity, with a turn-based RPG combat system and something like a life simulation. It will tell a story that picks up seamlessly from Luci’s first journey, though it may not follow the very same Luci. In any case, she won’t be exploring the same reality. So if you’d like to discover more of Luci and are drawn to a somewhat different form, perhaps you’d like to keep it in mind."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "I plan to make both projects freely available in the end. Though Project Dream’s prologue is already playable, it will probably be many years before either project is complete enough—whether in full or in part—for me to feel comfortable sharing it."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "I should add, though, that I can’t promise either project will ever reach that stage."
+        }
+    ]
+}

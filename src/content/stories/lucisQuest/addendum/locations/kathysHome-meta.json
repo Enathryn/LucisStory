@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Kathy’s Home",
+        "de": "Lucis Suche - Addendum - Kathys Zuhause"
+    },
+    "Keywords": {
+        "en": ["Kathy's Home", "Central Street", "New Cascadia", "Apartment", "Apartment Building", "Siblings", "Aaron", "Brayden", "Twins", "Family", "Responsibility", "Care", "Loss", "Togetherness", "Love", "Self-Sacrifice", "Everyday Life", "Youth", "Chaos", "Comfort", "Warmth", "Childhood", "Living Room", "Children's Bedroom", "Memories", "Mother", "Modest Circumstances", "School", "Part-Time Job", "Sense of Security"],
+        "de": ["Kathys Zuhause", "Central Street", "New Cascadia", "Wohnung", "Häuserblock", "Geschwister", "Aaron", "Brayden", "Zwillinge", "Familie", "Verantwortung", "Fürsorge", "Verlust", "Zusammenhalt", "Liebe", "Aufopferung", "Alltagsleben", "Jugend", "Chaos", "Gemütlichkeit", "Wärme", "Kindheit", "Wohnzimmer", "Kinderzimmer", "Erinnerungen", "Mutter", "Bescheidene Verhältnisse", "Schule", "Teilzeitjob", "Geborgenheit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts about this unassuming apartment, where Kathy has created a warm and welcoming refuge above all for her brothers, shielding them from a reality that is often far harsher than they deserve.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu diesem unscheinbaren Apartment, in dem Kathy vor allem ihren Brüdern ein heimeliges Refugium geschaffen hat, und sie vor der oft harten Realität verbirgt."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "Kathy’s Home",
+            "description": "Although the small apartment in one of those large, indistinguishable blocks at 21 Central Street in New Cascadia was nothing remarkable, Kathy managed to transform it into a loving, slightly chaotic haven where her younger brothers could not only feel at home, but safe enough to simply be children. They never knew how much she had to sacrifice to make that possible for them, yet she would have done it all over again. For them."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Kathys Zuhause",
+            "description": "Obwohl die kleine Wohnung in einem dieser großen, immer gleichen Häuserblocks in der Central Street 21 in New Cascadia nichts Besonderes war, hat Kathy sie doch sehr erfolgreich in einen liebevollen, etwas chaotischen Ort verwandelt, an dem ihre jüngeren Brüder nicht nur zu Hause, sondern geborgen und einfach Kind sein können. Sie haben nie gehant, was sie alles auf sich nehmen musste, um ihnen das zu ermöglichen, doch hätte sie es wohl immer wieder getan. Für sie."
+        }
+    }
+}

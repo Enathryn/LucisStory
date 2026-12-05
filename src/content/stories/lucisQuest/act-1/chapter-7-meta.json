@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1 - Chapter 7: Invisible",
+        "de": "Lucis Suche - Akt 1 - Kapitel 7: Unsichtbar"
+    },
+    "Keywords": {
+        "en": ["Cascadia Bay", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Escape", "Loneliness", "Friendship", "Memories", "Past", "Self-Doubt", "Melancholy", "Coming of Age", "Trauma", "Drawings", "Diary", "Loss", "Longing", "Bitterroot Academy", "Nerd Culture", "Isolation", "Identity", "Hope", "Alcohol"],
+        "de": ["Cascadia Bay", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Flucht", "Einsamkeit", "Freundschaft", "Erinnerungen", "Vergangenheit", "Selbstzweifel", "Melancholie", "Coming of Age", "Trauma", "Zeichnungen", "Tagebuch", "Verlust", "Sehnsucht", "Bitterroot Academy", "Nerd Culture", "Isolation", "Identität", "Hoffnung", "Alkohol"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and share with her experiences of rejection and helplessness, but also of courage and an unexpected encounter, as she discovers a new, unfamiliar, and yet deeply fascinating world.",
+        "de": "Begleite Luci ein kleines Stück und erfahre mit ihr Ablehnung und Hilflosigkeit, aber auch Mut und eine unverhoffte Begegnung, während sie eine neue, unbekannte und doch sehr faszinierende Welt entdeckt."
+    },
+    "Characters": ["ashley", "frank", "jack", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "mary", "missesCollins"],
+    "Places": ["cascadiaBay", "lucisParentsHouse"]
+}

@@ -1,0 +1,30 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Luci und die Suche nach der Wirklichkeit "
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Seit jeher fühlt Luci sich fremd in einer Welt, die ihr immer nur grau und kalt erscheint. Als ihr ihre einzige Freundin Lara genommen wird, bleibt nur die Leere. Jahre später kämpft Luci noch immer gegen die Dunkelheit in sich, bis ein unerwartetes Licht in ihr Leben tritt. Zwischen alten Wunden, neuen Freundschaften und der Sehnsucht nach einem Platz in der Welt beginnt eine Reise voller Tränen und Schmerz, aber auch Mut, Hoffnung und Liebe. Selbst Lara ist Teil dieser Reise, doch ist sie wirklich gewesen, was Luci immer in ihr gesehen hat?"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Falls du dich interessierst für das, was ihr widerfahren ist, begleite Luci doch einfach ein kleines oder größeres Stück auf ihrer Reise. Ich bin mir sicher, dass sie sich sehr freuen würde."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Wie möchtest du vorgehen?"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mr. Benson",
+        "de": "Lucis Suche - Addendum - Mr. Benson"
+    },
+    "Keywords": {
+        "en": ["Mr. Benson", "Case Worker", "Kathy", "CCF", "Guardianship", "Abuse of Power", "Dependency", "Vulnerable Individuals", "Pressure", "Intimidation", "Lies", "Injustice", "Failure of Oversight", "Institutional Critique", "Responsibility", "Helplessness", "Betrayal of Trust", "Care System", "Courage", "Self-Sacrifice", "Siblings", "Prejudice", "Personal Account", "Social Criticism", "Abuse"],
+        "de": ["Mr. Benson", "Betreuer", "Kathy", "CCF", "Vormundschaft", "Machtmissbrauch", "Abhängigkeit", "Schutzbefohlene", "Druck", "Einschüchterung", "Lügen", "Ungerechtigkeit", "Kontrollversagen", "Institutionelle Kritik", "Verantwortung", "Wehrlosigkeit", "Vertrauensmissbrauch", "Betreuungssystem", "Mut", "Aufopferung", "Geschwister", "Vorurteile", "Erfahrungsbericht", "Gesellschaftskritik", "Misshandlung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mr. Benson, a guardian with the CCF, and discover, above all, the systemic failures that so often end up harming the very people the system was meant to help.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mr. Benson, einem Betreuer der CCF, und erfahre doch vor allem von systemischen Missständen, die vor allem die treffen, denen eigentlich Hilfe zugedacht werden sollte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Rich Benson",
+            "description": "To Luci, Mr. Benson was always little more than the court-appointed guardian tasked with ensuring, quite unnecessarily, that Kathy was taking proper care of her two brothers. To her, he stood as an example of how little oversight there often is over the people to whom society entrusts such tremendous power over the lives of others."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Rich Benson",
+            "description": "Für Luci war Mr. Benson stets nur der gerichtlich bestellte Betreuer, der unnötigerweise sicherstellen sollte, dass Kathy sich gut um ihre beiden Brüder kümmert. Er war ein Beispiel dafür, wie wenig kontrolliert wird, was die Menschen tun, denen wir als Gesellschaft so große Macht über das Leben anderer anvertrauen."
+        }
+    }
+}

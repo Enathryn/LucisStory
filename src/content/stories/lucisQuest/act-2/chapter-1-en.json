@@ -1,0 +1,4118 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "act": 2,
+    "chapter": 1,
+    "Data": [
+        {
+            "styles": [
+                "actHeading"
+            ],
+            "en": "Act 2: Hope"
+        },
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Chapter 1: Brave Old World"
+        },
+        {
+            "styles": [
+                "establisher"
+            ],
+            "en": "Monday, March 24, 2014, 1:35 p.m.<br>Cascadia Bay, 1 Willow Way, City Cemetery<br>Luci’s Memories"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I’ve always found something comforting in this sad, and surely a little eerie, atmosphere. I can’t even remember when I first wandered into the Cascadia cemetery, because I’d never had a reason to visit it. To pause by one of the many graves. We didn’t have any relatives in town, so there had never been a need. There had been the occasional funeral, usually in another state, but I’d always managed to avoid them, because I hadn’t known the people who were to be buried, or the only people I’d have run into would have been ones who weren’t exactly fond of me. Even my cousins had never seemed to like me. They’d noticed early on that I wasn’t like them, too. They’d quickly made me feel how unwelcome I was. And as I came to look more and more different from them, the looks and comments from my aunts, uncles, and other relatives only grew more hurtful."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a little while, my gaze had been wandering absentmindedly among the many trees scattered around the small hill, standing their ground between neatly trimmed hedges and all the very different graves. I didn’t know whether it had once been designed that way, but the cemetery seemed like a mix of park and natural woodland that had gradually been left to itself. Maybe people had simply stopped taking care of it as much over time, though I’d only really started noticing that in the last few years. I actually liked it a lot, because the many little and larger paths seemed to lose themselves, and all the graves—often sadly gray, a little grimy or forlorn—faded into the background. There was simply more quiet and peace."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a moment, the cheerful song of a distant little bird caught my attention before I focused again on the wonderfully playful melody that came from all the tiny drops of a light rain falling on the world, into little puddles, or against the leaves above me. I was sitting on a large root that rose a little out of the ground beneath an impressive tree with a wide-spreading crown, where I hid as usual in its shade—which back then was lost beneath the heavy clouds—and among a few hedges and bushes beside a lonely, very plain grave. Since the natural roof above me was still rather sparse in early spring, a little rain did drip onto me, but I’d always loved the feeling of rain falling on me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "A light breeze moved softly through the trees, bringing life to a place most people always associate with death, but which had always felt more like a promise to me. A promise that someday it would all be over. Back then, though, what I thought about most was how the world, and everything in it, could only be set right again once there was no more left of people than what you could usually find of them in cemeteries."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed. [t]That really is a sad thought, isn’t it?[/t] Still, I let it carry me for a few moments before I brushed it away. [t]I wonder how I even got there?[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Since, unusually, I actually had an answer to that question, I looked down with a rueful little smile at my hands, which were holding my smartphone. The tiny screen, speckled with raindrops, had gone dark by then, so I quickly wiped it a little dry and turned it back on. I’d been reading some of the messages Lara and I had sent each other over the weekend. I slowly went through them again, and had almost reached the very top when I reread them—and still couldn’t quite believe it."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:53 a.m.[/nhr][nr]Hey! And at the risk of annoying you since we just saw each other twelve hours ago, I was just thinking about you and figured you’d appreciate a few words while you have caviar and eggs for breakfast and sip champagne, or whatever it is hip artists these days are into. But stay away from drugs! Besides, I did say we have a lot of catching up to do[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:53 a.m.[/nhr][nr]Did you sleep well?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:54 a.m.[/nhr][nr]Or are you still asleep?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 9:57 a.m.[/nho][no]No. I was just in the shower. And caviar is gross.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:57 a.m.[/nhr][nr]I know. Well, not really, but still. So you were asleep until just now[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 9:57 a.m.[/nho][no]Imagine an eye roll ;)[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:57 a.m.[/nhr][nr]I am. I like it. Still not an answer[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 9:57 a.m.[/nho][no]I’ve actually been awake for a while. I only just got out of bed.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:57 a.m.[/nhr][nr]Of course. Anyway, did my sleepyhead sleep well or not?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 9:58 a.m.[/nho][no]I think so. How about you?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:58 a.m.[/nhr][nr]So-so[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 9:58 a.m.[/nho][no]So you’ve been up for a while?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:58 a.m.[/nhr][nr]Yep. A squirrel woke me up[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 9:59 a.m.[/nho][no]What?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:59 a.m.[/nhr][nr]Don’t worry. It happens. And it was almost creepy how cute it was. Got any plans today?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 9:59 a.m.[/nho][no]No. You?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 9:59 a.m.[/nhr][nr]Unfortunately. I’ve been trying to get an ID for a few months. They kept asking for my birth certificate, but apparently it wasn’t possible to request it from Oregon. Now that I’m back here, I need to figure out who to talk to[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 9:59 a.m.[/nho][no]Do you need help?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 10:00 a.m.[/nhr][nr]That’s really sweet of you, but I don’t want to drag you around crowded government offices with me. I’ve had way more to do with them over the last few years than I wanted. And no matter which flag flies over you, it’s always a mess[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 10:00 a.m.[/nho][no]Maybe you should try City Hall.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 10:00 a.m.[/nhr][nr]Clever Luci! That’s exactly where I’ve been sitting for what feels like three hours[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 10:00 a.m.[/nho][no]I think the people there are just doing their best.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 10:01 a.m.[/nhr][nr]Then they don’t seem especially good at their jobs. On the other hand, I wouldn’t want to do it either, because the weirdos wandering around here thinking they own the place just because they’ve once paid taxes must not make it easy[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 10:01 a.m.[/nho][no]You can do this.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 10:01 a.m.[/nhr][nr]We’ll see. I’m heading out for now, though. Still have some stuff to fill out[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 10:01 a.m.[/nho][no]Don’t let them get you down.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 10:01 a.m.[/nhr][nr]Never! See you sometime in the next few days[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 10:02 a.m.[/nho][no]I’m looking forward to it.[/no]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "And I really was. As soon as she’d left on Friday, I’d wanted her back again. That rather strange feeling I couldn’t quite place—a longing that seemed so different from the one I’d felt in the years before—stayed with me all weekend. Even beneath my lonely tree on the little hill, on some level all I could think about was her while I tried to sort through all my thoughts and feelings."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I’d made myself a breakfast that wasn’t quite so extravagant and, while I ate my sandwich, wondered whether I should surprise Lara at City Hall. I wanted to so badly, but in the end I hadn’t dared. That’s probably the wrong word; it was more that I couldn’t bear being around people, but I suppose it hardly makes a difference. After that, I’d retreated to my PC once more and stayed there all day, after once again being unable to let myself drift away for quite a while. But then I remembered the Diablo 3 expansion coming out soon, and the pre-patch that was already available back then. With all the new loot and changed gameplay mechanics, I ended up having a lot of fun in Sanctuary after all."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I scrolled down a little."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 4:21 p.m.[/nho][no]Are you still waiting, or have they let you go by now?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 4:21 p.m.[/nhr][nr]They sent me away. They said I have to request access to it or a copy from some central office. No idea what that’s all about. I’ve got other things to worry about for now, though. I have to head out again. Sky needs help[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 4:21 p.m.[/nho][no]I hope it’s nothing serious.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 4:21 p.m.[/nhr][nr]Don’t worry. But as you know, we’re homeowners now, and apparently that actually means there’s always something to do[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 4:22 p.m.[/nho][no]Owners or squatters?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 4:22 p.m.[/nhr][nr]What’s the difference?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 4:22 p.m.[/nho][no]A deed?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 4:23 p.m.[/nhr][nr]Not bad, Tynion. But I really have to go[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 4:23 p.m.[/nho][no]Don’t overdo it.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 4:23 p.m.[/nhr][nr]Like I said: Don’t worry[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/22/2014 – 4:24 p.m.[/nhr][nr]Or, in the words of an unrecognized genius: Don’t Panic!!![/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Even though it made me smile warmly—though maybe a little wistfully, too—it somehow hadn’t worked. Even when we’d stood facing each other outside Chinook, I couldn’t shake the feeling that she was somehow overwhelmed or driven, or maybe even a little desperate, or at least frustrated. I couldn’t quite put it into words, but I could feel that something was wrong. That she wasn’t doing well."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But since I didn’t know how to deal with that, I just kept hacking away at evil demons. And because it still wasn’t something I wanted to think about, I quickly skipped to the next message."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 10:55 p.m.[/nho][no]Hi… I don’t know what you’re up to right now. I hope you have it warm and more or less dry in your place. I’m going to bed now. Well, technically I’m already in bed. Anyway.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/22/2014 – 10:55 p.m.[/nho][no]You should get some good sleep soon, too.[/no]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It had taken so much courage to send her those lines, but she hadn’t answered. I’d lain awake in bed for quite a while, waiting in vain, and that fear had immediately come back—that maybe she’d left again. That feeling stayed with me on Sunday, too, which was why I’d gone back to Sanctuary and to my enviably fearless wizard first thing that morning. It wasn’t until she messaged me later that I felt a little calmer again. Unfortunately, what came after made it all too clear once more that people who have to fend for themselves out on the streets—or in strange houses—rarely get any real peace."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:43 a.m.[/nhr][nr]Hey. Sorry I didn’t manage to text you yesterday. But I was really, really happy[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:43 a.m.[/nho][no]So you had a lot to do?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:44 a.m.[/nhr][nr]You could say that. Mostly, the house wasn’t quite as uninhabited as it looked, or as we’d thought[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:44 a.m.[/nho][no]Okay?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:44 a.m.[/nhr][nr]Apparently, some dealers had been peddling their stuff there[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:44 a.m.[/nho][no]But they didn’t hurt you, did they?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:44 a.m.[/nhr][nr]We can take care of ourselves pretty well. Besides, we have Ronin, and a lot of people respect a dog. Even if he’s really sweet and probably a bit of a scaredy-cat. But they don’t know that. This time Dakota scared them all off by herself, though. She already looked like a zombie, you know. You don’t happen to know if the hospital here still has a free clinic? It used to, right?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:45 a.m.[/nho][no]Um… I don’t think so.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:45 a.m.[/nhr][nr]You don’t know, or it doesn’t have one?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:45 a.m.[/nho][no]Both?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:45 a.m.[/nhr][nr]Of course. But probably not. There are fewer and fewer of them all over the country, while more and more people can’t afford even the most basic medical care[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:45 a.m.[/nho][no]Was anyone hurt?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:45 a.m.[/nhr][nr]No, but Dakota seems to have gotten it pretty bad. She’s got a fever and all that. Last night we really wondered if we should call an ambulance[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:45 a.m.[/nho][no]Ah. That explains the zombie comparison.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Your message from 03/23/2014 – 11:45 a.m.[/nhr][nr]Totally. I’m checking a few pharmacies right now while Sky keeps an eye on her[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:46 a.m.[/nho][no]I don’t have anything here that could help, either. But I hope she gets better soon.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:46 a.m.[/nhr][nr]I’ll tell her. I’ll message you tomorrow[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:46 a.m.[/nho][no]Okay.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:46 a.m.[/nhr][nr]And don’t worry, okay?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:46 a.m.[/nho][no]I won’t.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:48 a.m.[/nhr][nr]You will, though, right?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/23/2014 – 11:48 a.m.[/nho][no]Maybe just a little.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/23/2014 – 11:48 a.m.[/nhr][nr]Oh, Luci[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I’d always worried. Not so much about myself, but about all the people I’d seen sitting alone and listlessly on a bench, searching through other people’s trash cans for something to eat, or being taken advantage of by their friends or even their partners, and sometimes treated really cruelly, too. So it probably wouldn’t surprise anyone that I was worried about Lara and Dakota now, even though that was unfamiliar to me, since Lara had always seemed so strong and unshakable back then."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Since I so badly wanted to help her but didn’t know how, I kept distracting myself and hoped I could be with her again soon. In the meantime, I also remembered her problem with her ID and searched online for a solution."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I was very happy to find one beneath my softly dripping tree. Unfortunately, I was still waiting for a message from her, so I turned off my smartphone a little dejectedly and was just about to put it away when it vibrated in my hand. I looked at it with wide eyes for a moment, then felt a tiny bit let down, because the message I’d received wasn’t from her. But I was just as happy to hear from Kathy, so a heartbeat later the brief disappointment was forgotten, and I read her sweet words."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:49 p.m.[/nhr][nr]Hey, Luci! Since I don’t know how you’re doing right now, I thought I’d message you and let you know that it’s raining wonderfully, without it actually being cold.[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled. Anyone else would probably have thought a person who sent them something like that was really weird, at best. I thought it was incredibly sweet."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:49 p.m.[/nho][no]I know. I took the chance to go for a little walk.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:49 p.m.[/nhr][nr]I get that. I’m going to the ocean with my brothers later, too. It’s so lovely watching the raindrops play with the water. If it’s still raining, that is. Where did you go?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:50 p.m.[/nho][no]To the cemetery. But I’m still here.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:50 p.m.[/nhr][nr]Because you’re visiting someone?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:50 p.m.[/nho][no]Something like that.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:50 p.m.[/nhr][nr]I just hope you’re okay.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:50 p.m.[/nho][no]Don’t worry. I just needed some peace and quiet.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:51 p.m.[/nhr][nr]I understand. I usually go to the library, but this works, too, of course. I won’t distract you for no reason, then. I was just wondering if you have plans for tomorrow.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:51 p.m.[/nho][no]If I have plans?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:51 p.m.[/nhr][nr]Or if you have time for me.[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "That’s what I’d been hoping for."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:51 p.m.[/nho][no]Always, for you.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:51 p.m.[/nhr][nr]Great! Want to stop by the library tomorrow? My brothers are going on an outing with our church’s youth group, so we’ll have lots of time.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:52 p.m.[/nho][no]Let’s do that. Where are they going?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:52 p.m.[/nhr][nr]To Cannon Beach to see Haystack Rock.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:52 p.m.[/nho][no]Oh, how cool.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:52 p.m.[/nhr][nr]Have you ever been there?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:52 p.m.[/nho][no]Yeah. But it’s been forever. I still don’t think it looks anything like a haystack, though.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:53 p.m.[/nhr][nr]I know what you mean, but that’s just how it is. Most constellations don’t look like the animals or objects they’re named after, either. Should I pick you up tomorrow, then?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:53 p.m.[/nho][no]I won’t say no.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:53 p.m.[/nhr][nr]Great. See you tomorrow, then. Probably late morning.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 1:53 p.m.[/nho][no]I’m looking forward to it.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Kathy wrote on 03/24/2014 – 1:54 p.m.[/nhr][nr]Me too. Take care. And consider yourself hugged.[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t know what to say to that. I just felt so light. Unfortunately, I could only enjoy that happiness for a moment, because my thoughts wouldn’t leave me alone for long. [t]She’s so sweet to me. But… why? And does she know how happy that makes me? How happy she makes me? Could she maybe feel the same way?[/t] I sighed dejectedly. [t]Why does it all have to be so hard? Why can’t I just…[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But then my phone vibrated again. I stared at it in disbelief. [t]This is getting creepy. Could she… Could she somehow sense that I…[/t] But then I just sighed. I’d always wanted to believe in those things. In something higher that connects people—or at least a few very special ones. In something like karma, because it would only be fair if good things happened to the people who did good. Unfortunately, at some point I’d always had to realize that the world didn’t work the way I so often hoped it would."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Still, and feeling a little overwhelmed, because it had been so many years since I’d last had this much contact with other people—and in my whole life I’d never gotten nearly as many messages as I had over the last few days, even if you counted the few phone calls and emails—I finally looked at the new one. Being forced to interact with other people at school had never helped, unfortunately. Every time, it only made things harder for me."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:01 p.m.[/nhr][nr]What’s up? Already working on another masterpiece?[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Right from the beginning the world had seemed so dark, gray, and sad to me, but there had always been one light that could at least bring me a little comfort. I’d longed for that comfort for so long that it had almost started to feel unfamiliar. Even so, I answered her with a light, happy smile."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:01 p.m.[/nho][no]No, not today.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:01 p.m.[/nhr][nr]Because you’re out as a creature of the night, hunting Cascadia Bay’s supervillains?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:01 p.m.[/nho][no]Cascadia Bay doesn’t have any supervillains.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:01 p.m.[/nhr][nr]Are you sure?[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I actually hesitated, guessing where she was going with that. There really were some people who behaved in much the same way. They didn’t have superhuman powers or magical abilities—at least none that I knew of—but then neither did the Penguin. He’s just a coldhearted businessman who looks out for himself and will walk over bodies to get what he wants. The villains who secretly destroy everything with lies and schemes have probably always been much more dangerous. The ones who make all the ordinary people do truly terrible things. It’s just hard to tell a story about that. Maybe that’s not true, but those probably weren’t the stories that sold well."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a moment, I thought about what that strange and surely very sad artist, and the few people around him, had done just a few decades earlier in that rather small country in the heart of Europe—and across the whole world, too. But I couldn’t bear the thought, or all that suffering, so I quickly pushed it away."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:03 p.m.[/nho][no]I think so.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:03 p.m.[/nhr][nr]But if they existed, you’d hunt them as a creature of the night?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:03 p.m.[/nho][no]Would you be my sidekick?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:03 p.m.[/nhr][nr]Hell yes![/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:03 p.m.[/nho][no]Then I think I might like that.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:03 p.m.[/nhr][nr]Fuck yes! When do we start? I’ve got a pretty long list[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:03 p.m.[/nho][no]I thought you’d only been back in town for four days?![/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:04 p.m.[/nhr][nr]What can I say? I’m like a magnet for dumb idiots. But whatever. So you’re busy?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:04 p.m.[/nho][no]I just got invited to a library.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:04 p.m.[/nhr][nr]Okay…[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:04 p.m.[/nhr][nr]And that’s really something people aspire to in your world?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:04 p.m.[/nho][no]I guess it depends on who’s inviting me.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:05 p.m.[/nhr][nr]But you don’t want to tell me, or do you just want me to beg?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:05 p.m.[/nho][no]You know I never had a real friend besides you until I met Kathy two weeks ago.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:06 p.m.[/nhr][nr]How am I supposed to know how many dates you go on and never see again? I mean, if they’re dragging you to a library, I could actually understand[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:06 p.m.[/nho][no]You’re dumb.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:06 p.m.[/nhr][nr]I know. Do you still have time for me, though?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:06 p.m.[/nho][no]Depends.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:06 p.m.[/nhr][nr]On what?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:06 p.m.[/nho][no]What kind of time you had in mind.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:07 p.m.[/nhr][nr]Tynion![/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:07 p.m.[/nho][no]Here?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:07 p.m.[/nhr][nr]Where are you right now?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:07 p.m.[/nho][no]At the cemetery.[/no]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a little while, nothing happened after that. When I started to feel uneasy about it, I decided to check in carefully."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:09 p.m.[/nho][no]Are you still there?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:09 p.m.[/nhr][nr]Always. And look at you being all fucking goth. But anyway. I’m really close by. Want some company, or do you want to be alone?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:09 p.m.[/nho][no]Are those mutually exclusive?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:09 p.m.[/nhr][nr]Depends[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:09 p.m.[/nho][no]On what?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:09 p.m.[/nhr][nr]ON WHETHER YOU KEEP GETTING ON MY NERVES!!![/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:10 p.m.[/nho][no]I’m being good. And I’d love some company. Yours, at least.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nhr]Lara wrote on 03/24/2014 – 2:10 p.m.[/nhr][nr]There you go. Be right there[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "en": "[nho]Your message from 03/24/2014 – 2:10 p.m.[/nho][no]:)[/no]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After lowering my smartphone, I let my gaze wander again and imagined Lara and me, in our own costumes, roaming through a dark, distorted, unbelievably huge version of Cascadia Bay. There were enormous skyscrapers and imposing-looking towers, and a heavy fog hung over the streets. Our very presence sent the big and little villains running, while all the innocent people greeted us warmly and lived in peace."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Somehow this little fantasy bothered me, because that rather bleak world—which surely wasn’t accidentally reminiscent of Gotham—just didn’t fit with the utopia I apparently wished for its inhabitants. Besides, even with Lara at my side, I’d have been far too afraid to face all those dangers. But before I could wonder what any of it meant, a shadow fell over me. For a moment, I thought my nemesis had finally found me: a spiteful vampire with long fangs, pointed ears, and a gaping wound at the back of his head. But before I even opened my eyes again, I could tell there was no danger."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "So I looked up at Lara with a little smile, though I was a bit surprised, because it felt as if we’d only been texting a few moments ago."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You were a million miles away, weren’t you?” As far as I could tell, she was still wearing more or less the same clothes she’d put on Friday, and she’d brought her backpack again, although now she seemed to be carrying only the essentials, and it looked much lighter and more comfortable to wear."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I just smiled knowingly and scooted over a little so there’d be room for her on my root, too."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She leaned her backpack against the tree trunk and sat down beside me. “How long have you been sitting here?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at my smartphone and hesitated, because I’d apparently spent much longer wandering through my thoughts with her than I’d realized. So I quickly put it away and just shrugged. “Sometime this morning.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because it was too cozy at home?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her intently, and a little hurt."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She glanced up and away. “I was only trying to joke. I didn’t mean it about my… situation. Besides, I know how much you love the rain. It’s nice to see that hasn’t changed.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded eagerly. “I also slept pretty badly, and since I’d spent the whole weekend sitting around, I thought it would be sensible to stretch my legs a little.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Sensible, huh?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave her a knowing look. “You know what I mean.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Sure. That there aren’t as many people out and about in weather like this.” She nodded toward the slightly enchanted-looking field around our hill. “I mean: Not a soul here. Not a living one.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s rarely any different even when the weather’s nice. But yeah. It has its advantages.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. The worse the rain, hail, or storms got, the more money I could make, even though fewer people dared to go out. So there’s still some pity and compassion in them after all. Maybe it’s just guilt. In the end, a little more is still hardly much. Or even enough.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I had a pretty good guess, but I didn’t dare ask how she’d gotten money over the last few years. I’d heard too many sad, and even a little disturbing, stories about that."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She took another pointedly interested look around. “Is there a reason you’re sitting right here?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why would there be?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because I know you, Lucienne Delilah.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I grimaced."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Sorry. But still. Why here?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm. Maybe not everything has a reason.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She eyed me suspiciously. “Have you ever heard of cause and effect? Everything has a reason. We don’t always know what it is, but that’s just how it works. No exceptions. And in this case, it means you wouldn’t be sitting right here if you didn’t feel especially… safe, alone, or needed. And there’s a reason for that. And I’d like to know what it is. So…?” Now she was just looking at me expectantly, curious in the cutest way."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled ruefully, and it felt so wonderful that she still knew me so well. “Maybe it’s a little of everything.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Her features hardened. “We’re feeling pretty cheeky today, aren’t we?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I put on an innocent look. “Must be the company.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Didn’t you just point out that I’ve only been back a few days?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a fleeting moment, I glanced up and away. “Apparently you started… corrupting me back then.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She held my gaze for another moment, then hinted at a smile. “I like it. So… what is it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I like the quiet here. Everything’s easier because there aren’t as many people, and they don’t get so loud and… unpredictable. I like being able to see everything from my hill, too. But mostly… I think I’m here to keep someone company.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Who?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded toward the unremarkable gravestone beside us."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You knew her… him… whoever or whatever?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I shook my head. “The grave is for an unnamed boy. He probably had a name, but apparently they couldn’t find anyone who knew it. Or they didn’t bother to carve it into the stone. He was only thirteen when he died. I happened to be here and saw it. The little coffin and everything. Not how he died. I was sitting on a bench over there.” I pointed in that direction. “He was all alone. Nobody took care of him.” I hesitated. “I mean, maybe someone thought about him but didn’t dare, or didn’t have the strength to come. It’s just… there wasn’t even a priest or anything. No kind words, and probably nobody who remembers him.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Except you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I try to. I looked into it a little back then. Apparently, he ran away from home and then just… starved to death. It seems he came all the way here from Eureka. California! Only to…” I looked at her almost pleadingly. “Out on the streets.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But she only looked up and away, her expression briefly turning irritated. “It happens a lot more often than you think. Not necessarily in the US—we have other problems here—but in a lot of other parts of the world.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Which only makes it sadder.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded a little and really had to work to keep from falling into a hole, though hers was apparently very different from the ones I often fell into. At last she looked at me again with that wonderfully kind understanding. “And it still gets to you so much because…?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm.” I thought about it. “I think it’s because I was about that age when I wanted to run away, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled. “You came to our house and told my parents you were going to live with us now. That’s hardly what running away means.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed. “I know most kids who run away don’t end up with a better home. Or even a real one to begin with. Usually, they don’t have any home at all anymore. But it still felt like a huge step to me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m not arguing with that.” She tilted her head slightly and studied me for a little while, almost dreamily."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What?” My eyes searched awkwardly for something to hold on to."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Would you really have stayed back then if my parents hadn’t sent you back to your own?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Absolutely! I’d even thought about asking if we could just leave. I wasn’t thinking about running away at all. I’d just imagined us traveling around a little and seeing everything. Just getting on a train and seeing where it took us.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why didn’t you? Ask me, I mean.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because I… was afraid.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked a little puzzled. “Of… how I’d react?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I shook my head right away. “Of the world. And I didn’t want to take you away from your parents, either.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled a little. “So you weren’t mad at them?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because they sent me back home?” After she nodded, I added hesitantly, “Maybe a little, at first. I understand them now, though, even if I’ve always wished I could leave someday.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And you still wish that?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed softly. “Yeah. But it’s different now.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I understand.” For a few moments, she seemed lost in her thoughts."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Without meaning to, I watched her and noticed all the playful details on her otherwise rather battered-looking clothes, and the many black and silver—but fairly subtle—pieces of jewelry decorating her left ear. I also noticed little scars I’d never seen before, and so many other changes that, to me, mostly made her look older and much more grown-up—because one doesn’t always come with the other."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I got a little lost in all of it, and only snapped out of it when she looked back at me. I turned away instinctively."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She probably hadn’t missed what I’d done, but she didn’t bring it up. Instead, she nodded toward the slightly hidden grave. “What about that lonely little flower lying in front of the stone?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled wistfully. “You noticed?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Sure. It doesn’t look like it’s been there long.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. I’ve been coming here every now and then for so long, but I’ve never seen a flower by his grave before.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you brought him one?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “I try every time. Unfortunately, I don’t always find one on the way, and flowers from a store are somehow… sad. But of course I can’t do it in winter.” I sighed softly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh, Luci.” I didn’t notice that she was looking at me with something like admiration, because once again I was caught up in so many thoughts and feelings that stirred me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. It’s so sad how many graves nobody takes care of, and I’d love to bring them all a flower, but… I can’t do that, can I?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I slumped a little, sniffled almost imperceptibly, and looked down at my hands, which were nervously fidgeting with each other."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a little while, Lara just looked at me. “What’s wrong?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed and then just shrugged."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You don’t know?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her and repeated the small gesture."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled a little. “I think you do. And…” She hesitated for just a moment, a deep pain briefly seeming to twist her face. But it passed so quickly that I didn’t really notice it back then. “Like my parents always used to say, a sorrow shared is a sorrow halved, so… why don’t you let me help you?” She waited for a response, but none came. “Just like old times.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Just like old times,” I repeated softly, sounding pretty unsure."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. It… will probably take a while before things are like that again, but… why not try anyway?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "And since it was all I wanted, I did exactly that, even though it wasn’t easy—though it hadn’t been any different when we were kids. “I… just wonder if my grandparents… if their grave will one day be forgotten, too.” [t]And it scares me so much that they might not be here much longer, because they’re already so old and they so often get really sick.[/t] I didn’t dare share that thought with her, because I didn’t want to have it myself, so I added something else. “Because they don’t have anyone left in Idaho, either, and their only child”—I meant my mother—“hasn’t looked after them in a long time, even though she could make so many things easier for them. Even without being there and spending time with them.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What do you mean?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Well… that they can barely afford all their medications and treatments, for example, because the places where they worked never offered real health insurance.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“There isn’t any anywhere. Not the way it should be. The way Obama wanted it. There probably wasn’t any back then, either.” She gave me a brief, almost encouraging look. “But you shouldn’t worry about that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I shouldn’t?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She shook her head. “It doesn’t matter whether there are flowers on some graves, because they, like cemeteries in general, are only for the living. I think what matters is that we don’t forget the people who are gone. That we remember them. Where and how we do that isn’t so important.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it for a little while. “Maybe you’re right.” [t]Even if it doesn’t make it any easier.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gave me some time, then tried once again to take my mind off things. “So you hang out in cemeteries a lot so the dead don’t feel so alone?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Well… I wouldn’t call it hanging out, and that’s definitely not the only reason I do it, but yeah. Even if it’s probably a terrible cliché.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Clichés aren’t a bad thing.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Once again, I just looked at her a little confused and managed a disbelieving “Aren’t they?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No.” She briefly glanced up and away. “I mean, you could get that impression from how more and more people are getting worked up over them, because they all think they’re so important and special. When it becomes all about whether people feel discriminated against, instead of whether they’re actually being discriminated against, but…” She gathered her thoughts a little. “Everyone has their boxes, and we happily sort the people around us into them. And it doesn’t matter what we call them. The boxes, I mean. Man or woman. Black or white. Chubby, skinny, or really fat. They’re just empty words. It doesn’t matter. It also doesn’t matter whether the person in the box feels comfortable there. The problem starts when people begin assigning different traits to the people in those boxes. Or, worst of all, assigning them different worth. When they treat them differently because of it.” She looked almost frustrated as she stared into the distance for a few moments. Eventually, she looked back at me. “If someone tells you they don’t think in clichés or boxes: don’t believe them. That’s good advice in general, but it’s definitely true here. It just isn’t how it works.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It isn’t?” I’m still not sure whether she knew how much I loved simply listening to her back then. How much I’d always loved listening to her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Absolutely not, because it just reflects how our brains work. If they didn’t constantly put everything that keeps coming at them into boxes, they just wouldn’t function anymore. In the end, as always, it’s up to the person what they do with that, but nobody can change the way they think. And that’s not a bad thing.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t really understand what she meant back then, but I was already inclined to agree with her, because during our years at Chinook I’d noticed more and more how quickly people felt attacked just because they interpreted certain words differently or felt insulted. Of course, there were also plenty of people who went out of their way to be hurtful, but often they got worked up over nothing and only showed how insecure they were. At least, I always thought that was part of it, because if you’re at peace with yourself, and above all know <u>who</u> you are, you probably don’t care what boxes other people sort you into—to use Lara’s words."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "While I was thinking about that, and a few other things, Lara rolled herself a cigarette. After lighting it, she turned back to me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Where are you usually, when you’re not hanging out here?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave her a meaningful look."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Chilling here?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I grimaced. “That sounds even worse!”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then maybe you should stop trying to play games with me, because you’re just not going to win.” She grinned broadly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sniffled, stung, because there was no point in arguing with her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm…” Luckily, I’d never really wanted to pick a fight with my Lara or even compete with her. “Most of the time, I’m just at home. But I still like going to the lighthouse, because… it always helped. I didn’t feel so alone there. It was like I was… a little closer to you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled a little, took a drag, and blew out little blue clouds. “You know, there was a lighthouse in Seattle, too. Probably more than one, but anyway. At the westernmost point of Discovery Park, there’s a narrow spit of land where the West Point Lighthouse stands. It’s really just a long, rather oddly shaped building with a lantern on top. It doesn’t even have a proper tower, but it was really cool. Unlike the one here, it still works. Or has that changed?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. Unfortunately not.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s what I thought. Anyway, it’s a little elevated, about ten feet above the water, and the small rise around it is edged with big, irregular rocks. I’d often sit on them, look out across the Salish Sea—or its southernmost stretch, Puget Sound—toward Bainbridge Island, and think about you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It touched me so much, but I had absolutely no idea how to respond, so I just sighed and looked at her. I’m sure it was pretty obvious what was going on inside me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled gratefully, but almost a little painfully, too. “Unfortunately, it often reminded me of what I’d lost.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah. I know what you mean.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded a few times. “Do you still go hiking in the woods much?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After I processed the sudden change of subject, I hinted at a smile. “Is that what we used to do back then?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Maybe not in the classic sense. But I think so, yeah.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. But yeah, I still do. Though it’s changed.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“How?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I had to think about that, because most of the time I just let myself wander. “I think because there’s nothing left to discover. Because the world… has lost its magic.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded slightly. “A lot has changed. But we’ve seen a lot more by now than we had as kids, too. Maybe you just need to set out for somewhere unfamiliar again to find that same magic.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’ve wanted to do that so many times,” I replied, almost excitedly, then remembered. “So often I’ve wanted to just get on a bus and get off somewhere, so I could wander around a little and see different woods and mountains. But… I never dared.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I… don’t know. I was afraid I wouldn’t find my way back. That I’d get lost.” It surely would have happened much sooner if Lara hadn’t always taken my hand back then and shown me how to find my way around the world, at least a little. “Besides, the buses here don’t go anywhere beautiful.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“They just go from one town to another.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But who’d want that? If you could just get off somewhere in between.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You can.” When she saw the look I gave her, she rolled her eyes. “Maybe you shouldn’t, though. Getting another ride back is a lot harder.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t know what to do with that."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "That made Lara smile a little. “We should try it anyway.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“We should?” When she nodded, I added, “Um… try what?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“See if we can find a place where we can feel that same magic again.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah… That would be nice. I just somehow don’t think a place like that really exists anymore.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Of course you don’t. You were always a little… too pessimistic. Don’t get me wrong. In the end, everything ends in death and tears, but…” She searched for the right words."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Do you really believe that innocent beauty is still out there in the world?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Right away, she seemed a little more certain again. “Absolutely. You just have to get pretty far away from… civilization of any kind to find it.” But she seemed heavy and frustrated again almost at once. She briefly closed her eyes and shook her head almost imperceptibly, then tried to look reassuring again. “Besides, it’s not about what a place is like. What’s much more important is how we see it. What it means to us. And how we remember it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I blinked at her a few times. “I don’t understand.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. But I’m sure you will.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "As the light rain kept falling on us and a gentle breeze stole away a few moments, we just looked at each other."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Should we stretch our legs a little anyway?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a moment, I was a little disappointed that she’d broken our own bit of magic before I’d really had a chance to grasp it. But it had touched something in me and given me a rare sense of balance. “Are you afraid of cemeteries?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She glared at me pointedly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I mean, you’ve always been pretty easily spooked. I just didn’t think you still were.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why would that have changed? The more you learn about people, the more it should put you off.” She added more quietly, “Or scare you, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Since Lara was clearly uncomfortable, and I hadn’t meant to make her feel that way, I stood up and held out my hands to her. She hesitated for a moment, but finally slipped the rest of her cigarette between her lips and let me help her up, even if I could only help a little. Then we stood facing each other, so close, for a few fleeting moments, still holding hands. As I looked up at her, she looked down at me, and we both gazed deep into each other’s eyes. There was a strange but incredibly pleasant tingling inside me, accompanied by a still-shy little light. They were both very faint, but still managed to bring a little life to the dark abysses inside me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After a few excited heartbeats that still felt like a little eternity, I glanced down, a bit embarrassed, and stepped back from her. Lara smiled knowingly, slung her backpack over her shoulder, and after I silently said goodbye to my nameless boy, we walked down from our little hill and followed one of the paths. Somehow she managed to unhook the skateboard that was more or less attached to the back of her backpack without twisting herself into a pretzel. She dropped it in front of her and hopped on in one smooth motion. When I stared at her, impressed but also a little overwhelmed, she answered with a broad grin."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "As she rolled along beside me on the gravel path, making quite a bit of noise, which worked much better than I’d expected, I kept sneaking glances at her. But it wasn’t just that I thought it was really cool to watch her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Lara seemed to notice pretty quickly, too. “What?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I deliberately looked away from her. “Nothing?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Give it up, Luci. You’ve never been able to lie. So come on.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a moment, I tried to give her a pointedly icy look, but I was never very good at that, either. People had never really taken me seriously—not just because of my build. It had always been different with Lara, but every now and then it bothered me that she knew me so well. “I just don’t know if it’s… appropriate to get around a cemetery like that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled playfully. “Who exactly do you think would mind?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it, but then I wasn’t so sure anymore."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“See? The dead sure don’t. They’ve probably got bigger problems. Or none anymore. Anything else would be bullshit.” Still, she just sighed, hopped back, and casually stepped on the tail of her board, popping it into the air so she could catch it just as casually."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled at her, pleased—and impressed all over again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Less than ten seconds later, after she’d put out her cigarette on a metal trash can and tossed it inside, we’d left the delicate, really beautiful metal gate behind us and reached the paved road leading down to the highway. She repeated her little trick and gave me a knowing look as she rolled along beside me again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I just shrugged. “I still think you did the right thing.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled ruefully, then said with such tender feeling, “Maybe it’s a good thing I have you back with me now.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "That puzzled me a little. “Why?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you can tell me what’s right… and what isn’t.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I grimaced and looked down and away. “You’re making fun of me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No.” She let her gaze wander a little. “I’ve always needed you more than you think.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It moved me so much that she said that, but even more so how dejectedly she did it. I would have loved to say something kind to her, but I couldn’t think of anything. When I realized that, I remembered what Lara often did in these situations, and decided to try it, too."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“How’s Dakota?” I put on a completely innocent look."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She pushed off once more with her right foot and gave me a knowing glance before hinting at a grateful smile. “She’s doing better. I did go to the hospital after all, and got her something for the fever and an antibiotic.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What’s wrong with her, anyway?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Probably pneumonia.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yikes… That doesn’t sound good at all.” I really had no idea how dangerous it was, though. Still, I couldn’t help assuming the worst. “But she’s not alone, is she?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. Sky’s with her. And little Ronin hasn’t left her side.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I pictured it and smiled a little. “What else have you been up to these last few days? When you haven’t been out on a rescue mission or… enjoying the perks of our bureaucracy?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Nothing special, I guess,” she replied a little tensely."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And that means?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That… it’s always the same, ever since my parents…” She swallowed hard. “Ever since they separated us. In the morning, you find somewhere to wash or at least freshen up a little, then you try to find some money or something to eat, and before you know it you’re looking for a place to stay the next night.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But…” I hesitated a little, because I felt like she didn’t want to talk about it. But I wanted so badly to understand what she’d been through, so I tried anyway. “You have that house, though, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“We do.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But it’s still… hard?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Always. It’s more like a derelict shell of a building. Apparently the owners ran out of money, or maybe they had too much and just got bored with Cascadia halfway through. But it’s a lot better than most places we’ve had over the last few months.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“How long have you been traveling with the two of them?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought for a moment. “I met Sky in early March. Last year. Then Dakota a few days later. We stayed with her in Douglas for a while, then set off together.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you must have gotten along well.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Totally. It was the first time I felt… like I could really depend on someone. Like there was at least a little community there. The thing is, you don’t need much more than that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed. “I can’t even imagine what that’s like. Being completely on your own, I mean.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I think you can.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm…” I probably just didn’t want to. Through the trees to my right, I could see the tents of the young family. “Where else have you stayed?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it. “We’d much rather stay in abandoned houses. Unfortunately, there aren’t many of them, or they’re completely boarded up, and we never wanted to break anything. Besides, every now and then you get a pretty nasty surprise in there, which is a problem when there’s only one proper way in or out. Otherwise, lots of parks, or benches at bus stops, or little train stations and places like that. But it’s gotten more and more dangerous, and by now it’s a reason you can get thrown in jail in most states.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What about shelters?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I started avoiding those pretty quickly, and we kept doing that even after we started traveling together.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because they don’t help anyone. Because, at best, they’re well-intentioned but terribly run. Because it rarely goes well when you pack people who are usually at the end of their rope, with all kinds of problems and needs—mental health problems, too—into a tiny space together. Not to mention that they’re usually loud, dirty, and cold, and the people who work there often make you feel worthless and…” She grimaced. “They’re often just unbelievably unfriendly. There are exceptions, but… I never could get used to them.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’d never thought about it that way.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You shouldn’t have to. I’m probably being unfair to a lot of people, too, because some of them would have liked to do more, but often just couldn’t.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What do you mean?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She once more thought about it. “There were a lot of completely pointless rules. For example, they make you leave first thing in the morning, whatever the weather, even though the facilities sit empty all day. Pets are often banned, too, which is just incredibly stupid, because a lot of people living on the streets don’t have anything besides their dog. Their one friend. To make them choose between tying him up somewhere just to have a roof over their head for the night…” But then she stopped and gave her head a quick shake."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed hard. “But what do you do when it’s raining or really cold?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about what I’d said, then finally shrugged. “You just keep going. When I was still in school, I spent as much time there as I could, especially in winter. Pretty often I’d just hide in some corner and sleep a little, because it was rarely comfortable, but usually nice and warm and… relatively safe.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "When we reached the Oregon Coast Highway, Lara picked up her skateboard again and fastened it to her backpack, because she probably wouldn’t have gotten very far on it beside the road, with all the rocks and roots and little plants. Without discussing it, we headed north while big and small cars, and the occasional truck, sped past us on the old road, much faster than its condition probably warranted—though I never understood any of that."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "To distract myself from them, because they made me more than a little uneasy, I turned back to Lara and asked the first thing that came to mind. “Did you take any unusual classes in high school?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked me over. “Define unusual.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it. “I don’t know. Something I didn’t take?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Is that the official definition?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I hinted at an eye roll. “Probably not. Did you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t know. Would you call computer science unusual?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave her a very clear, and surely slightly annoyed, look."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She laughed softly. “Just kidding. So you’re still not into math and science?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. We never became friends.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Don’t feel bad. Even though you can use the stuff you learn in math way more often in everyday life than most people think, because they never really understood it, it doesn’t matter all that much in the end. Usually, you only need basic arithmetic. It’s pretty similar with programming—which was what fascinated me most about computer science. If you really know a programming language, you can do some pretty wild shit and write code that’s nice and simple and elegant.” She looked almost excitedly at me. “Can you follow me?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Um… I think so? If you know how to do something, you’re good at it, and the results speak for themselves.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She blinked at me blankly a few times. “When you put it like that, it sounds dumb.” She gave a little shudder. “What I meant was, you can get a lot done with just the basics. Then you have to combine and nest them really cleverly, sometimes in incredibly complicated ways, but that’s exactly what I always loved doing. Like, two to the fourth can be expressed more simply as multiplication, and that multiplication can be expressed as addition—but who’d want to do that?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I tried to follow as best I could. “Not me?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Of course not. You’re smart.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I grinned happily."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Unfortunately, the code gets messy pretty quickly, but if you’re working alone and can make sense of it, it couldn’t matter less.” She nodded, satisfied."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Okay?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked over and studied me. “You didn’t understand a word, did you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I just gave her a very strained smile."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s not that important. In the end, it always comes down to changing and testing your code until it all works and does what it’s supposed to.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So did you make programs or games with it, or…?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“There usually wasn’t enough time for that. Unfortunately, the classes at the schools I went to varied a lot, both in rigor and what they offered. Usually, we just wrote little systems that taught us how certain things worked. Like a ticketing system where you had to calculate discounts or something when certain conditions were met. Or one for managing test scores.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Doesn’t sound very exciting.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Not that much. But I really wanted a project where I could put together everything we’d done, so I wrote a little program and connected it to a database of the bodies in the solar system that I’d made, too. Then you could calculate things like their speeds around the sun, as well as the solar system’s speed around the galactic center. The results weren’t very accurate, of course, because I only included the major celestial bodies, but… if you consider that the sun makes up over ninety-nine percent of the solar system’s mass, the rest don’t make much difference.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That… sounds really cool.” And I meant that, even if I couldn’t picture much of it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. I always had a little USB drive so I could keep all of it with me through all the school changes, but at some point I lost it. So if I could wish for anything, it would probably be a laptop, so I could keep experimenting with it. That’s one of the things I’ve missed most over the last two years.” She sighed softly, then just shrugged. “But you can’t have everything.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]Why not, though? There’s more than enough for everyone.[/t] Before my thoughts could carry me away, I decided to distract myself. “What else have you missed?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it. “The normal, really simple things, I guess. A long shower all to yourself, or a door you can lock behind you. A hot meal brought to you. Not having to be on the move all the time, even though you’re not wanted wherever you end up. And not having to wear so many clothes constantly. Especially when it’s cold, it really sucks having to wear boots permanently, even though I love them. You really mess up your feet.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her, almost startled. “But you’re not in pain, are you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. It’s not so bad anymore, either. I figured out pretty quickly that thick socks, or just a lot of them, help a lot. What’s much more annoying is that you can only eat what’s around, not what you’re in the mood for.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled a little. “What would you have wanted to eat?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She glanced up and away for a moment. “Cookie dough. A huge bowl of cake or cookie dough. And I’d have wanted a soft bed to flop into after eating so much of it that I could barely move from all that stomachache.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled a little wistfully, because those were some of my fondest, and at the same time most uncomfortable, memories. “I understand. But you must have missed your parents, too, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "A terrible pain flickered across her face before her features seemed to turn to stone. “Yeah… them most of all.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I would have liked to ask her about it, because it was obvious something was wrong, but I couldn’t find the courage."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "We’d reached the southern edge of the old part of town, where the L. Shepard Memorial Park came into view and there was a sidewalk again. Lara hopped onto her skateboard once more, took a deep breath, and turned to me. “And you? What did you do over the weekend?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I hesitated for another moment, then let it go, deciding to bring it up again when the time felt right. “Not much. I actually spent most of the time in front of my computer playing Diablo.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh. You told me about that before, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“The second one.” I nodded. “But now I’m playing the third. It’s actually really cool. I especially love the direction and presentation of the main story, so the first time I played through it was really special.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you still play as much as you did back then?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No.” Back then, I had spent pretty much all the time I wasn’t with Lara or at school playing video games. “Not nearly as much now, and definitely not so obsessively that I sit in front of a screen from morning to night. Every now and then I still get into it, though. But I’ve also been useful.” I gave her an almost playful grin, then my eyes caught on the abandoned building where Peterman Will had once served his famous halibut. I’d gone to that restaurant with my parents now and then. It had already been closed for a few years, but I still liked remembering how good the food had been."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You have?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked back at her and nodded eagerly. “I looked into how you can get your birth certificate. It’s actually pretty easy. There’s an online form. You just have to enter some information about yourself—and especially about your parents—and then they’ll mail you a certified copy.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That… could be a problem.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. But apparently, you can just put down my address. They want fifty dollars for it, too, but I could probably help you with that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She didn’t seem to like that idea."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I deftly ignored that. “We can look at it on my smartphone later.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“If you don’t mind?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I just gave her a knowing look."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "We followed the highway a little farther, then came to the old industrial area beside the harbor. Apparently, sometime over the weekend, the whole place—including the freight depot—had been fenced off. There was only one construction entrance, also newly built, at the southern end. Without thinking, we stopped and looked across the road at the few large and many small warehouses, and the often massive buildings that no longer seemed allowed to serve their original purpose. Even when we were kids, relatively few people still worked there, and it had always seemed like a symbol of a change nobody wanted but no one could stop. There had been plans since back then to redevelop this once-important part of town, after all the politicians’ promises to revive it had faded away. But to us, it had always been a world that remained hidden from view, where evil often lurked in our imaginations. Now, standing on the highway and looking at the old industrial area, it only reminded us of decline and growing divisions—things that rarely showed themselves so clearly, but could be seen everywhere in smaller ways. Of change that passed people by and only benefited a few."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I read about it in the paper,” Lara said after a while. “That they want to start tearing it down even though the city hasn’t made a final decision on whether to grant a building permit. Typical.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her, surprised. “Since when do you read the paper?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it. “I don’t know. I started at some point because I wanted to know at least a little about what was going on in the world. That’s not so easy without TV or the internet, or talking with people who aren’t in the same situation as you. I mean, most of it is more propaganda and spin than anything else, but if you’re at least a little able to question what people tell you—or what you read somewhere—critically, and above all sensibly, it works pretty well.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That sounds like a good idea with all media.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded as we kept walking—I mean, I walked, and she rolled. “Still, what I read in those things usually made me pretty angry, because good things rarely happen, or they just don’t report them unless they can use them for something. But you find newspapers everywhere, because most people eventually just leave them lying around. You can tell fewer and fewer people care about the printed word, which is probably better for the environment, though you’d probably have to read a whole lot of newspapers to justify switching to an iPad, but…” She smiled a little. “Even if I feel incredibly old saying that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I remembered that Frank loved sitting in the living room or out in the garden on weekends, reading the paper and drinking coffee. He’d often keep at it until the stuff was completely cold. Lara had always taken after her dad so much. I would have liked to mention it, but she had usually reacted so strangely whenever her parents came up, so I let it go. One thought, though, wouldn’t leave me alone. “Does coffee still taste good when it’s cold?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She stopped herself and her board and looked at me, puzzled. “Where did that come from all of a sudden?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled a little awkwardly and nibbled at my lower lip. “Just wondering?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She eyed me suspiciously before we started moving again. “I guess it depends on the coffee. Probably not, though.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm…”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Are you thinking of trying some?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I just shook my head. “Some things never change.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“People don’t change,” she replied sharply. “Which basically always is a problem, because they change everything around them.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I deliberately looked away. “Basically always?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yep. But there are exceptions. Small, unassuming, and sometimes really sweet exceptions.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I hid a smile."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Lara let her gaze wander a little. “I wonder what this means for Cascadia.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Probably not that much. I mean, you were only gone for a few years, and…”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It already sucked back then?” she cut in."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I was going to say it already wasn’t doing so well.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Same thing. Just in your always so… careful and kind words.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Maybe.” Even so, I didn’t want to think that way about the world or people. “But more and more people still have to leave the old parts of town. And since there’s barely any room for them in New Cascadia, a lot of them have to leave altogether. Even though it makes no sense, because at the same time…” I felt so helpless and out of place. “More and more houses are sitting empty, or only being rented during the nice months.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah, I’ve noticed that. It’s just so…” She grimaced, swallowing a really nasty word—as I guessed, out of consideration for me. “Everyone deserves a home. A real one. It should be a goddamn human right. And I don’t just say that because of me. I’ve somehow managed over the last few years, and I’m sure that won’t change. But there are so many people who aren’t as lucky. People dealing with mental illness or severe physical disabilities. If cities or houses aren’t for the people who live in them anymore…” She growled softly, annoyed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded absently. “It’s almost eerie sometimes. When the weather isn’t nice, you hardly see anyone. In the whole old town, you don’t.” In fact, only a few cars were rushing through the light rain, trailing little clouds of water behind them. Otherwise, there was no one to be seen along the streets. The stores and restaurants seemed more or less deserted, too. “But when the weather’s nice, there are so many people around the harbor and the beach in New Cascadia that… it just stops being nice.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gave me a knowing look as we stopped at Main Street. “And all that’s left are a bunch of bars and fancy restaurants.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded, feeling a little sad."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Which you’ve never been to?” When I shyly shook my head, she smiled a little. “Probably for the best. So, got any plans for the Oregon-style, very springlike spring break? I mean, besides your library date.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her with my eyes narrowed in mild annoyance. “It’s not a date.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She didn’t seem to notice at all. “Would you even know if someone was asking you on one?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I opened my mouth to protest, then just looked at the ground and grumbled to myself."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She put a hand on my back and guided me across the street once the light turned green. “Maybe just hold on to the fact that there’s something good about it, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sniffled and looked up at her. “Is there?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Of course. Otherwise, you’d be incredibly nervous.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Even though I didn’t like it, I couldn’t argue with her. For a little while, I wondered whether she might be right, but I also wondered whether I would like getting to know Kathy in that particular way. In the end, I just couldn’t imagine that she—or anyone else—could like me in a way that felt so enormous to me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But did you have any plans?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I had to collect myself for a moment. “I wanted to study for my exams.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Which, luckily, you don’t have to do now.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I wouldn’t have done it anyway, because… I can never concentrate well. Besides… what would it have done?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gave me an understanding look and gestured past the harbor toward the water before we stopped at another traffic light."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I decided to take the chance and quietly change the subject. “How were your exams?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it for a moment. “Not much different from all the tests before them. Just a lot longer and more involved, and especially exhausting because I’d been sick for a long time beforehand. Nowhere near as bad as Dakota, but I guess I’d been carrying something around for a while.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed softly and said, mostly to myself, “I really hope she gets better.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "We crossed the highway, too."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Don’t worry. She’s pretty tough.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm. Still.” And then I knew exactly how naive I sounded. Even so, I said without hesitation, “Wouldn’t it be better if you weren’t staying in… a cold, damp ruin while she’s sick?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled a little. “Are you inviting all of us to stay with you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed. “Well… I think…”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But she cut me off right away. “We’re okay, Luci. Really.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I wanted to believe her, but I just pouted a little until I quickly pulled myself together again. “What did <u>you</u> do when you were sick? When there was no one around to take care of you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What do you do?” she replied, unfazed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I blinked at her, puzzled. “I stay in my warm bed and wait for it to pass.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded once. “That’s what I did, too. Just without a bed, warmth, or any of that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t like that, either, but I didn’t want to press her about it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "By then, we’d reached the promenade that ran along the beach for a stretch north of the harbor. It was made of really beautiful wood and sat about ten feet above the water, or the beach below, following the slope that connected the two. On sunny weekends, it got pretty busy there, too. But that day, all we saw were two lonely anglers among the partly massive-looking, angular boulders scattered across the beach, some half buried in the ground."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "At some point, Lara stopped beside me and hopped off her board. “Want to give it a try?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You mean…” I followed her gaze hesitantly. “I don’t think that’s a good idea.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because… I’d break every bone in my body?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She hinted at an eye roll. “I don’t think so.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then not every bone, just most of them? You know how… clumsy I’ve always been.” Since she wasn’t buying that, I tried to put it a little more diplomatically. “Maybe you could ask me again when it’s not so wet and slippery.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Slippery?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded, trying to sound sure. “Besides, isn’t a wooden surface like this pretty bad for it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She seemed disappointed, but then just shrugged. “I’ll keep that in mind.” Then she nodded toward the railing along the water side of the promenade. “Want to stay here for a bit?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded, relieved."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a few moments, we enjoyed the somewhat different view, which fascinated me, too. With all the dark, low-hanging clouds and the rain, the world—and the ocean—seemed much smaller. Beside me, Lara rolled a cigarette, offered it to me, and then put it between her lips after I politely declined."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Then I looked back at her. “Can you do tricks?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She lit it. “On my board?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She weighed it. “Depends who you ask. Probably not, though I could likely still pull off an ollie. If I tried a few times. And went really slowly. A very, very low ollie.” For once, she seemed a little unsure."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What’s that trick?” I asked, partly to make it a little easier for her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Probably the easiest jump there is. But tricks aren’t really important to me. I just like my board because… I like rolling around on it. Maybe part of it is about being different, showing people I don’t want to be like them with their cars and… everything.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]Is that part of why I like it, too?[/t] I thought about it for a moment, but quickly let it go. “Where did you get it? Have you had it long?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“About three years? Maybe a little less. I was at a concert. I can’t remember who was playing, but afterward there was this young woman who… apparently had taken something that didn’t agree with her. Anyway, she collapsed and seemed unable to breathe, and somehow no one cared. I called for the paramedics, or got someone else to call them, took care of her, and stayed with her until they arrived. That was it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You saved her life?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“If anyone did, it was the paramedics. I just made sure she didn’t choke. It probably wasn’t that bad, though.” Even as she took a drag from her cigarette, I could still see the always-helpful, self-sacrificing girl she’d once been."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But she was grateful anyway, and gave it to you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded. “They took her away, but her bag and her board were still there. I took both, and her phone was in the bag, so she called me a few days later. We met up, and she let me keep it. The board, not the phone. I gave her the other stuff back, though.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That was really sweet of you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She took another deep drag. “It was nothing.” Then her gaze drifted for a little while across the ashen sky and the flat gray ocean, running together. “When was the last time you went to a concert?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed inwardly. “I’ve never been to one.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She rarely showed so clearly that she thought I was kind of weird after all. Maybe she was just surprised. But she quickly recovered. “Then we definitely have to fix that. What do you say? Maybe we can celebrate my birthday a little late, too?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled ruefully. “I thought about you, you know?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“On my birthday?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “That day, and every other.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked incredibly moved. “I know. I always felt it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "And I believed her, because there had always been a very special connection between us."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then will you do me this favor?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Everything in me resisted. Still, I just nodded, which seemed to mean an awful lot to her. Then I looked again through the veil that hid the horizon. “Have you been to a lot of concerts?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You bet! I went to everything I could afford.” She grinned playfully. “Or sneak into.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you went alone?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Usually.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But you met people there?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Every now and then.” She took another drag and let out little bluish clouds that didn’t last long in the rain. “But mostly I just avoided the pushy ones.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I watched the smoke quickly unravel. “There aren’t many bands here that I’m interested in, but there are a few I’d really like to see. I’ve just never dared to go alone.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I wouldn’t recommend it. It sucks. And, like I just said, all the idiots are even more convinced they can get you to go home with them.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But you never did.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She grimaced, almost disgusted. “Not in a million years.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t know what to make of such a clear response."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Is there a place or a bar around here one could go to?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I pulled myself together a little. “I don’t know. What kind of music do you listen to?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it. “It doesn’t really matter that much. Punk, metal… I like darker stuff, too.” One corner of her mouth lifted slightly. “As long as it’s loud and fast.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But I’d hardly taken that in anymore. Either way, I didn’t know many nice places in Cascadia where you could have that kind of fun. Or any kind of fun, really. “I just know about the Black Attic, north of Norman Rockwell Park. They have live music every now and then—actually, pretty regularly—and often DJs, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you’ve been there?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded hesitantly. “But mostly in the afternoons. During the week. It’s a… probably the last real youth club in Cascadia. I’m sure you’d like it there.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh yeah?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I… think so. It’s colorful, and everything’s covered in graffiti, with sayings that are pretty provocative but sometimes really profound, too. And there are more posters and flyers on the walls than you can imagine. Some from really far away.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Covered in graffiti, huh?” She smiled, took another drag, then put out her cigarette on the metal railing we were leaning against before tucking it into her little tin."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You know what I mean, don’t you? Besides…” I hesitated and, once again, didn’t understand why this was so hard for me. What I was afraid of. “You seem like someone who’s into… graffiti and stuff?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it for a moment. “Not exactly. Not when people do it just for their ego and probably not even for the art. But there’s no question you should call attention to certain… problems in public spaces, too. And graffiti works pretty well for that.” She gave me a knowing little smile."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I somehow liked that. “That’s what I thought. Besides, the Black Attic always seemed really… progressive and left-wing alternative to me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And you think that suits me because…?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it, then shrugged. No, I really didn’t feel comfortable. But Lara seemed to enjoy playing that role so much that I didn’t want to spoil it, and at least wanted to try answering her questions. “I don’t know. I only have a vague idea what those two terms mean, too, but… The atmosphere there just mirrored exactly how I’d always seen you. The slightly older Lara I’d imagined.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "That seemed to please her even more, until she forgot everything else. “So you go there a lot?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. But now and then. Even though I always had other plans, I’d usually just sit a little off to the side, have something to drink, listen to everyone, and draw a little. I usually go when I just don’t want to be alone anymore.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But somehow, you were still alone anyway?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed. “Yeah. That’s the problem.” For a moment, I started to slip, but I just managed to catch myself before I really fell. “Besides that, I don’t know how people have fun in Cascadia.” I looked at her a little wistfully. [t]If you hadn’t left, you would have shown me that world, too, wouldn’t you?[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“We’ll find something. If there’s one thing I’ve learned, it’s that even in the smallest, dullest towns, there’s always a show somewhere—in an abandoned factory, an old barn, or a shut-down mine.” Then she nodded down the promenade."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her, puzzled. “Now?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She glanced up and away for a moment. “No. But do you still want to keep walking?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled awkwardly, then gave a little nod and we headed back toward the road."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Beside me, she hopped onto her skateboard again, which seemed to handle the somewhat different ground just fine. “What else do you do in your free time when you’re not gaming or hanging out at the cemetery, the lighthouse, or the library—even if that’s probably not the right word?” She grinned playfully."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I grumbled to myself a little, then looked at her, at a loss. “But I don’t do that much else. I draw a lot, or wander around town with some music on, watching everything.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Looking for inspiration?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. [t]And to feel like I belong.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s actually kind of… soothing. I mean, that you still do it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah… After you left… I only started doing it as regularly as I used to, maybe a year or two ago. The drawing, I mean.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why did you stop?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t know. I… just stopped finding comfort in it. I just couldn’t… do it anymore. But then I also started… I’d always played games to escape into other worlds, and after you left, I tried WoW and…” I smiled wistfully. “I got lost in Azeroth right away.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’ve heard of that. A few guys from my computer science classes were really into it. I never understood why, because the way they talked about it made it sound more like work.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It kind of is. But that doesn’t always have to be a bad thing, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I suppose that’s debatable.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Maybe.” I wasn’t entirely sure what she meant by that. “Either way, it’s a really magical world, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You don’t play anymore, though?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. I… drank a lot during that time, and… at some point I didn’t want to keep going like that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You drank?” This time she seemed less surprised and more shocked. Or worried."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "We crossed the highway once more, though this time there was no traffic light, and then wandered through the smaller, equally rainy streets."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded awkwardly. “Quite a lot, actually. And usually the really hard stuff my parents had.” I quickly added, “Though I always diluted it. I couldn’t stand being around people otherwise, even there.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Lara sighed inwardly. “Don’t feel bad. A lot of people do that. And I don’t just mean alcohol. I’ve never done anything myself, but if you’re out on the streets a lot, you see quite a bit. Like who meets up with all those dealers trying so hard to look unremarkable. There’s really everything. From poor retirees and rich businessmen, to high school students at the most elite schools. Sometimes even middle schoolers. All of them have something they… can’t let go of.” When she saw that my thoughts were about to take me somewhere unpleasant again, she changed the subject almost casually. “Do you still go to that little shop at Moon Gardens sometimes?” She nodded down Salem Avenue in that direction."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Nerd Culture?” When she nodded, I added, “Definitely! Not as often as I’d like, but I still go.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because there are too many people there, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Something inside me tensed a little. “Yeah. Though mostly because there are all these nice things, but I rarely actually have any money.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Like what?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it. “A replica of Frostmourne for almost two thousand dollars.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Of what?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled. “It’s a sword from WoW. It’s <u>the</u> sword. Probably the most iconic one. Like the One Ring, only frostier.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Apparently, she was having a hard time following me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But whatever. It’s full-size, anyway, and made of real metal with leather and…” I sighed. “But even if I had the money, there’s surely something more useful I could do with it than hang a weapon on my wall. Even if it belonged to the Lich King and is really cool.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Lara thought about that. “I’d be into it. Anyway. When was the last time you went there?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought for a moment. “It’s been a while. I buy my comics there pretty regularly, more or less, and… I’ve wanted to go again for a long time, because I try to pick up individual issues of at least a few series every month. Besides, I’m out of things to read.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She stopped, popped her skateboard up into her hand, and fastened it to her backpack again. “Then we should definitely fix that, don’t you think?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I was a little overwhelmed by that, and didn’t know what to do."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She offered me her arm. “Will the lady accompany me?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled shyly and hesitated only for a moment before slipping my arm through hers, or under it, and we headed that way, back toward the southern edge of the original part of town."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What do you read?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Mostly DC. Everything Batman, but Supergirl and Wonder Woman are pretty cool, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled knowingly down at me. “Figures an artist like you would be so into comics, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Do you think? I feel like the art world looks down on them a little. Though maybe that’s starting to change. Very slowly.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But they let you bring your passions together?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded hesitantly, then leaned a little closer to her, almost without thinking, or at least without being fully aware of it—which didn’t seem to bother her—while I was a little surprised by how much I liked being close to her. “I think it’s more that I have trouble focusing on regular books. Especially when there are people around me. I just needed something to distract me from everything at school. Comics were perfect for that, because you don’t lose the thread as quickly. I also always hid way in the back so no one would talk to me or notice me, which usually worked pretty well, but it was always so much nicer to hide behind a comic.” I smiled ruefully. “People hardly ever saw me without one. No matter how short the break was. Unfortunately, that was just one more thing I got… teased for a lot.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I could feel Lara tense up for a few moments. But when I heard her voice again, there was no trace of it left."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You were already reading manga back then.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But mostly because of you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Really?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah. They always felt…” I thought about it. “I’m sure there are some really good ones, but overall, they always seemed strangely over-the-top and excitable to me. Which is probably dumb, because classic superhero comics aren’t exactly pure realism. Or particularly restrained.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. I get what you mean.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Do <u>you</u> still read?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded. “Every now and then. It’s always been hard to stick with a series, though.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What have you read over the last few years?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Pretty much just Chrono Crusade. I could only hope to stumble across a volume by chance, so it took forever to finish.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I just looked up at her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She immediately knew what my look meant and started telling me about it almost casually. “It’s mainly about Chrno—which you can’t pronounce without tying your tongue in a knot, so I think they call him Chrono in the English anime, and that’s why I call the manga that, too. I don’t know if I remember it right, but he’s a kind of cute devil, though not in that weird Christian sense, who accompanies the exorcist Rosette, whom he helps. Starting in 1920s New York, the two of them fight demonic threats and other really evil devils, and soon they set out to find Rosette’s brother Joshua, who was seduced by the sinner Aion, whom Chrono had known from a long time ago.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I had to process that for a moment. For some reason, the name Joshua kept echoing in my head for a long time. I didn’t like that, so I quickly pushed it away. “How did it end?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "By then, we’d already left Main Street behind again and were following Salem Avenue, the very same street we’d crossed a little earlier. As I listened to her attentively, and probably a little dreamily, I watched the big buildings on both sides of us quickly get smaller as we left downtown behind."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I guess the way stories like that usually do. Aion was defeated and Pandemonium was destroyed, which gave Earth a ring of its own.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But you liked it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah. I mean, the jokes and slapstick all felt pretty forced, and I could’ve done without the obligatory lecherous old creep, but I guess that’s just part of it, because the Japanese are apparently kind of… particular. Especially about showing underage girls’ bodies. Real kids, I mean. But I guess you just shouldn’t think about that, and as long as you can call it cultural, apparently it’s all fine.” She rolled her eyes and shook her head. “Besides, there were a lot of places where I just wanted it to take itself more seriously, but overall, I really liked the story and most of the twists. It’s definitely one of those manga that’s better if you keep spinning it out in your head while you read.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed inwardly. [t]Yeah… I know that feeling.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And maybe block some parts out.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And what happened to the two of them?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it. “Chrono was gone for a long time. Rosette waited for him.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Were they more than friends?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Probably. But then she died just as he came back to her.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh…” It really affected me, because once again, those few words of hers had been enough to carry me off into another world. “So there wasn’t a happy ending?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She hesitated then. “I think they left it open.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But I’m wondering what you think.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it again. “I don’t think there was one. Not in the classic sense. But I also think Rosette got one, even though she died at the end. She got to see Chrono again, then fell asleep happily and contentedly in his arms.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]And I can understand her.[/t] Without thinking, I wrapped my arm around hers a little more tightly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Even if that’s incredibly sappy.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She talked a little more about it, about Chrono and his Rosette, wishing they could have been together far more than she seemed willing to admit. It was really nice, because I’d always loved listening to her, and that had never changed. After all those years apart, I especially cherished the moments when she seemed a little more relaxed and carefree again, because I’d quickly realized that so much of what had once made her who she was lay hidden behind dark walls after everything she’d been through."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "When we reached the little shop on Francis Fletcher Drive, I reluctantly let go of her and went inside after she held the door for me. The sales floor was pretty small, but it formed an inviting, dimly lit maze of countless different shelves and display cases that had always fascinated me. It was pleasantly warm inside, and surprisingly crowded for a Monday. With the two of us just coming in, there were five of us in all, which was a lot. The owner, Timothy, seemed to be in the adjoining stockroom, while the others browsed and chatted across the room. People who came to Nerd Culture knew one another, and even though I’d never really joined in those conversations, they had never bothered me—as so many others did—and I always liked listening to them. Still, people knew me, so they greeted me warmly again, and I thanked them in my usual way with a wave."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Before heading over to the comics, we looked at the tabletop games and admired the wonderfully detailed figures of dragons and other fantasy creatures. We mostly passed by the more standard merchandise for the big movie and game franchises, but among the little bit of jewelry Timothy sold, I always found a few really beautiful pieces. Naturally, my little tour also took me past Frostmourne again. I stopped reverently for a few moments, then let my fingers drift over the smooth steel, and for a few seconds I was surrounded by an icy chill."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After that, we looked through all the shelves and displays, where most of the used comics were. I didn’t have to look very hard for the new ones, because I knew exactly what I wanted and where to find them. I’d always loved carefully flipping through them with two fingers, front to back, the way people did in old record stores, pulling one out now and then to leaf through it and just see what was there—because it had quickly become clear that I’d never be able to read everything. For a while we did that mostly on our own, but Lara kept coming over to ask excited questions about certain series or specific comics. Even then, I could only tell her much about the series, if anything."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "At some point, I’d gotten lost in my thoughts again and had been watching Timothy for a little while behind his modest counter, which was probably why it was so chaotic and cluttered. The first time I’d come to Nerd Culture, as a very little girl, he’d still been pretty young. By now, he seemed much older, since my first visit had surely been ten years ago, but at least in my eyes, he hadn’t changed much. He’d always been a little rounder, but never really heavy. He still looked as if he’d just gotten up, was always bustling around somewhere, and yet seemed pleasantly calm. I’d always been so impressed that he seemed to know absolutely everything about comics, especially the ones he sold but all the others, too, and the people who made them. Where did a character first appear? Who created them? Which artists worked especially well with certain writers? He had an answer to everything, but usually kept to himself unless someone asked. He’d mostly just listen, then casually slip in a little clue to point them in the right direction, so they’d leave with a comic that was exactly what they wanted and the feeling that they’d discovered it themselves. I’d always liked him so very much, and I was always happy to spend time at Nerd Culture because of him, too."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Lara must have been standing beside me for a little while already when she said, “Does someone have a crush?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I startled a little, but when her words finally registered, I just stared at her, stunned. “I don’t… He’s not…” But I didn’t know what else to say, so I looked down, tried to make myself a little smaller, and added, a little defiantly, “I’ve never had a crush.” In truth, though, I’d often wished I had."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Too bad.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Now I just looked up at her, completely puzzled."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“For you. But especially for him.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I just sniffled. “He’s married. Has been for a long time.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That doesn’t stop most people.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm.” I glanced over at him again. “I don’t think he’s like that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She studied me, then finally shrugged. “Then someone’s really lucky.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded eagerly. “And she’s really nice, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Of course.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I just looked at her for a few moments, trying to figure out what she’d meant by that. But then something else interested me more. “Would you be like that?” I couldn’t explain why I’d asked."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It took her a moment to understand. “A cheating asshole?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“If that’s what you want to call it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She laughed briefly, but melodious. “I don’t know. What do <u>you</u> think?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it, then suddenly pictured myself lying cuddled up beside her in my bed. The image and the feeling it stirred in me were incredibly lovely, but they scared me a little, too. Mostly, I couldn’t make sense of them, so I stepped a little away from her and just looked up at her, wide-eyed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "That seemed to be enough for her, because she smiled, satisfied, and looked back toward Timothy. “So… where were we?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It took me a moment to calm down again. Then I moved a little closer to her once more, but didn’t dare look at her or him, so my eyes just darted nervously around, and I spoke very softly. “I… was just wondering if Timothy might be looking for someone to help out.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked surprised. “You want to work for him?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed. “Is that really so far-fetched?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Not at all. I can really see you working here.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She thought about it. “No but. Is he looking for someone?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t think so. I mean, I could probably only be an assistant, because… I don’t really know my way around, but…” I searched for the right words."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You’re afraid you won’t do a good job?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded hesitantly. “But I also think… You could always tell that his little shop meant everything to him, and he liked spending as much time here as he could. And whenever things got really busy, his girlfriend—or now his wife—was always here to help him. I don’t think… he needs me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Is that something you’d like to do?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nibbled lightly at my lower lip. “I think so?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And you’re doing this because you got kicked out of school?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "This time, I just shrugged."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled knowingly. “Then just ask him. Maybe he’ll let you work here for a week and see what it’s like. Otherwise, I think you’ll find something else that’s better suited to your… talents.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]I don’t think so.[/t] I sighed inwardly. “Have you ever had a real job?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Define real. But I guess so. I just never had one for more than a few days. A few weeks at most.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because you got bored?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That sounds like me, doesn’t it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked up at her, horrified. “That’s not what I meant!”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s okay.” She smiled knowingly. “And I’m sure that was part of it. Mostly, I was never in one place for long enough. But a lot of people also got tired of <u>me</u> pretty quickly.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because you were too nice?” I was completely serious, and I still stand by that question today."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She laughed briefly. “Yeah, Luci. That’s exactly why.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Isn’t it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She hinted at an eye roll. “I rarely let people tell me what to do. Most bosses aren’t big fans of that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Lara had always been so well-behaved and kind back then. Still, I could really picture it. And for some reason, I liked the idea, so I had to hide a smile. “What kinds of things have you done?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She didn’t seem very comfortable talking about it. “Unfortunately, I’ve always had to rely on doing the kinds of things people themselves didn’t want to do when it came to making money.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Like what?” I asked carefully."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That… I did a lot of stupid and pointless shit when I had no choice. A lot of farm work, small construction or trade jobs, or work right out on the streets. But I never sold myself, even though every now and then I had to… set my principles aside a little.” She smiled slightly. “I even tried busking once.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Wow.” Somehow, that really spoke to me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Apparently, she hadn’t noticed. She made a slightly grumpy face. “I mean, I played the same song over and over again and probably butchered it completely.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "That seemed to be what <u>I</u> had missed. “You play an instrument?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She sighed. “Not really. And since I’m just as bad at singing, that didn’t work, either. Besides, I didn’t feel like carrying a guitar around all the time.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave her a meaningful look."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She pointedly glanced up and away, annoyed. “Maybe. But not now.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I grinned broadly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Anyway. Are you done?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded and picked up a few comics I’d already set aside. She seemed pretty interested, so I showed them to her. “Every month, I mostly read the main Batman and Batgirl series. Both Batman and Detective Comics. I’ve been doing that for a long time. Only recently have I started reading Wonder Woman and Supergirl, too. I really like both of them, even if I don’t love where the good Kara seems to be headed right now.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Kara?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Our Supergirl.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Ah.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Exactly. I also have three used collected editions here. Two Birds of Prey and one Teen Titans. There are some new Sandman comics, too, but… I don’t have enough money on me for those right now. It’s going to be tough enough as it is.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then can we go?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded again. “That should give me enough to read for now. At least through April, if I take my time.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "We walked toward the front together while Lara kept looking around with interest. I found even less money in my pocket than I’d expected, so paying was actually a little difficult. As usual, Timothy didn’t seem to mind and just said I could pay the rest the next time I happened to come by. Since I’d known him for a long time but didn’t visit all that often, I found that kind of trust in me a little strange, but I appreciated it a lot, too. It also put some pressure on me, because I didn’t like owing people money, a favor, or anything else. It meant I’d have to come back before long, too. That wasn’t a bad thing in itself; it was just the trip there that put me off a little, so I could live with it. I didn’t dare ask him if he needed a part-time helper, even though Lara was encouraging me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Once I’d tucked my latest finds safely into my bag, we went back outside. It was raining a little harder, and the wind had picked up, too. But we were both used to that, and Lara had surely had to endure much worse over the last few years, so I just adjusted my jacket a little and we set off in the general direction of L. Shepard Memorial Park."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Into that soothing melody, Lara eventually asked, “Why didn’t you ask him?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Even though my thoughts had wandered somewhere else again, I knew right away what she meant. “I think you know exactly why.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Maybe. But you don’t have to be so… unsure all the time.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s easy for you to say.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. And you don’t have to succeed every time. You just can’t forget that.” She waited for a response for a few moments, but none came. “Otherwise, I understand why you’ve stayed loyal to the shop. It’s a wonder such a small, and above all such a friendly, store has lasted this long.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah. It’s so sad that all those little stores along the highway are gone. I remember how excited we always were to look at them back then. It was so cool to walk past and look in the windows. There was always something to discover. Now everything’s so… samey.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled somehow emptily. “It’s all the same cheap crap nobody needs, and countless people are exploited to make it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave her a meaningful look."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“All right. But for everything one person has, someone else had it taken away from them. That’s how capitalism works. Thanks to globalization, we don’t see it anymore, because the two sides hardly ever meet. But even then, not much would really change, because…” She faltered as we stopped, then reached into one of her pockets and looked at her little, slightly old-fashioned phone."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I grew uneasy right away, because something changed in her face, in her eyes."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "A few moments passed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Are you okay?” I finally asked, trying to be careful."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She finished the message she’d been writing. “Always.” Then she put the little phone away again and looked at me with deliberate confidence. “Sky texted. It sounds like they need me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But nothing bad happened, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She shook her head. “It’s probably just about what we’re having for dinner.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm.” I hesitated, but then made myself say it. “I could help.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m sure you could, but that’s not necessary. We’ll manage. Besides, we don’t want your new comics to get wet or anything.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Once again, I couldn’t understand why Lara was so determined not to let me come with her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“How about I walk you to the bus, and then we’ll see each other sometime in the next few days?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "No, I didn’t like it at all, but I just shrugged."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She put her arm around me and led me toward the corner of Fairvale Drive and Salem Avenue."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "As we followed the main road we’d just reached, and eventually walked along Moon Gardens, I tried to understand what she was hiding from me. I just couldn’t figure it out. In the end, I guessed she didn’t want me to see how she lived. That she was ashamed in front of me. But I couldn’t understand that, either, because I was sure she must have known I’d never think badly of her—or anyone else—because of the way they lived, or for any other reason."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It all upset me quite a bit, and I grew quieter and quieter. Lara hadn’t said much either, which only strengthened my impression that she was hiding something from me and made me worry more and more. I didn’t break free of that feeling until we reached the bus stop."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Another feeling took its place, though, gnawing at me with its little greedy teeth, telling me I had to say something, so I just did. “Would you like to come see my apartment sometime?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But so much had been going through my mind that I regretted it immediately. While my eyes nervously searched for something to hold on to, I tried to understand what I’d just done and why I’d said it with almost a little excitement. Looking back, the reasons seem pretty obvious, and besides the big one there were probably a few little ones, too, but back then it overwhelmed me again. My fear that she might say no almost got lost in all of that."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She just looked at me for a little while, smiling knowingly and again in that utterly wonderful way. “As if I’d pass that up.” Then her voice was once more like a soft whisper, a warm breath. So light and melodic."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But the strained squeal of the old bus stopping beside us ruined everything."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I just sighed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’ll reach out to you.” Because I looked up at her sadly, perhaps a little wistfully, she added, “Or you can reach out to me if you can’t take it anymore.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed. “And that’s okay?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "We drew closer to the rattling, irregular vehicle."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Always.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "When she simply held out her arms to me, I fell into them without really thinking about it and held on to her for what felt like an eternity, enjoying the gentle, playful tingling of her fingers as they moved across my back. The feeling spread through my whole body from there and filled me completely for one fleeting moment. It made me feel safe and let me float."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Then came a rough, not-very-friendly shout, though I never blamed the bus driver for it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "So I looked up at her one last time. “Say hi to the two of them for me. And the little one, too. Even if they don’t know me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled ruefully. “Luci… What do you think I’ve talked to them about all this past year?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I couldn’t think of anything to say to that. And since I knew that would still be true a moment later, too, I turned around with her help, waved to her once more, and got on the bus. The doors closed without ceremony, and it was already pulling away. I looked back at her as I walked down the fairly crowded aisle, and even looked out the back window where I eventually sat, until we turned at the highway and the little gas station and she disappeared. I already felt alone again, but some of the lovely feeling she’d just given me stayed with me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sat up a little straighter and moved over to the window on the side facing the ocean. We’d quickly left the industrial area and freight depot behind and entered the woods, where the large, mostly unusual single-family houses that made up Oceanside appeared among the spring-green trees drifting quietly past me. But I didn’t really see them, because my thoughts had taken me somewhere else again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]Or does she not want me to meet Sky and Dakota? But why wouldn’t she want that? Is it because of me or… because of them? She’s changed so much. So much is different.[/t] I sighed. [t]Why is this always so hard for me?[/t] I closed my eyes briefly and sighed again. [t]But it was so wonderful, anyway. I don’t think I’ve talked as much in all the last few years as I did today. Though I can be almost as open with Kathy, too. It’s really nice with her, too, but with Lara it’s somehow… different. It feels so… natural, and I feel like she can catch me. Like she’s a light or a hopeful whisper in a dark place.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "To my right, Montezuma Street led into a lightly wooded grove and then quickly past Oceanside Park, which was the heart of this very different part of town, compared both with the original Cascadia and the often somewhat sad new one. I glanced down the street, and a shiver ran through me when for a moment I felt as if some evil force were pulling me off my path and back into that big, always empty and cold house. But I resisted, closed my eyes, and thought myself somewhere else."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]I’m so glad she’s back with me. That she’s back, and she’s okay. That she’s still my Lara. So why am I so… unsure? Because I’ve always been? But I don’t want to run away. I don’t want to hide from her. Quite the opposite. I just want her with me so badly. So close. Like just now.[/t] I smiled a little, thinking about that wonderful moment. [t]Does she feel that way, too? Should I ask her? But what if she doesn’t? What if it isn’t the same for her as it is for me? And… what is it for me, anyway? What if I just mess everything up again?[/t] I sighed heavily. [t]I don’t want to be like this anymore. Why is it always so easy for everyone else? Why are <u>they</u> so free and blithe, while… all these chains are holding me down and burning me and…[/t] I shook my head slightly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a little while, the world seemed to turn without me. But when I made it to the southern part of Cascadia Bay, it seemed to turn all the faster, and either there were suddenly a lot more people on the big bus—which didn’t really make sense, since it didn’t stop between the old and new parts of town—or they just seemed much more excited. I probably just noticed them a lot more. Either way, I definitely hadn’t noticed before that there hadn’t been any music playing, music that usually wrapped around me like protective armor. So I quickly put it on, and right away—even though I know it’s ridiculous—the world receded again as the dark yet wonderfully melodic sounds enveloped me and my thoughts led me back to Lara."
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Cascadia Bay",
+        "de": "Lucis Suche - Addendum - Cascadia Bay"
+    },
+    "Keywords": {
+        "en": ["Cascadia Bay", "Oregon", "West Coast", "Small Town", "Portus Vernalis", "Town History", "Settlers", "Salish", "Indigenous Peoples", "Cascade Range", "Oregon Coast Range", "Nature", "Forests", "Fishing", "Harbor", "Fishing Boats", "Logging Industry", "Agriculture", "Community", "Change", "Decline", "Tourism", "Inequality", "The Thorntons", "Bitterroot Academy", "Art", "Lighthouse", "Memories", "Home", "Melancholy", "Loss", "Hope"],
+        "de": ["Cascadia Bay", "Oregon", "Westküste", "Kleinstadt", "Portus Vernalis", "Stadtgeschichte", "Siedler", "Salish", "Ureinwohner", "Kaskadenkette", "Oregon Coast Range", "Natur", "Wälder", "Fischerei", "Hafen", "Fischerboote", "Holzwirtschaft", "Landwirtschaft", "Gemeinschaft", "Wandel", "Niedergang", "Tourismus", "Ungleichheit", "Thorntons", "Bitterroot Academy", "Kunst", "Leuchtturm", "Erinnerungen", "Heimat", "Melancholie", "Verlust", "Hoffnung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts about her hometown and learn more about Cascadia’s difficult beginnings, selfless helpers and golden years, but also a slow transformation and fading dreams.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu ihrer Heimatstadt und erfahre mehr über Cascadias beschwerliche Anfänge, selbstlose Helfer und goldene Zeiten, aber auch einen schleichenden Wandel und verblasste Träume."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "Cascadia Bay",
+            "description": "Nestled between the ocean and the green mountains of Oregon’s west coast, Cascadia Bay is a rather unassuming town of around 15,000 residents, holding little significance beyond its own borders. Yet as Luci’s hometown, it means a great deal to her, which is why it pains her to watch a small handful of people reshape the town while so many others find themselves with less and less of a place in it."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Cascadia Bay",
+            "description": "Gelegen zwischen Ozean und grünen Bergen an Oregons Westküste ist Cascadia Bay eine eher unscheinbare Stadt mit etwa 15.000 Einwohnern, die kaum über ihre Grenzen hinaus von Bedeutung ist. Als Lucis Heimatstadt liegt ihr viel an ihr, weshalb es ihr sehr nahe geht, mitansehen zu müssen, wie einige wenige Menschen sie sehr verändern, während viele andere immer weniger von ihr haben."
+        }
+    }
+}

@@ -1,0 +1,65 @@
+---
+
+import ChapterReader from "../../../components/contentReader.astro";
+import PageInfo from "../../../components/pageInfo.astro";
+import Data from "../../../content/stories/lucisQuest-de.json";
+import MetaData from "../../../content/stories/lucisQuest-meta.json";
+import { navPathRootDe } from "../../../scripts/navigationRoot";
+import { countWords } from "../../../scripts/wordCount.ts"; 
+import { countWordsOverMultiChapters } from "../../../scripts/wordCount.ts";
+import { getFellows } from "../../../scripts/addendumGatherer.ts"; 
+import { getPlaces } from "../../../scripts/addendumGatherer.ts"; 
+import { getStoryTitle } from "../../../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../../../scripts/headingGatherer.ts";
+
+const language = "de";
+const filePath = new URL("../../../content/stories/lucisQuest-de.json", import.meta.url);
+const chapterFiles = import.meta.glob('../../../content/stories/lucisQuest/**/*.json', { eager: true });
+const computedWordCount = countWords(Data.Data, language);
+const computedWordCountChildren = countWordsOverMultiChapters(chapterFiles, language);
+const siteDescription = MetaData.SiteDescription.de;
+const title = MetaData.Title.de;
+const navHeading = getOtherHeading("LucisStory", language);
+const storyTitle = getStoryTitle(Data.novel, language);
+
+const characters = getFellows([  ], language);
+const places = getPlaces([  ], language);
+
+---
+
+<ChapterReader 
+  contentID="luci_Main"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootDe + " > " + navHeading + " > " + storyTitle}
+  language={language}
+  paragraphs={Data.Data}
+  kind="lucisQuest"
+> 
+
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/foreword/" lang={language}>
+  Die Geschichte von Anfang an erleben.
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/act-1/" lang={language}>
+  Zum ersten Akt blättern.
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/act-2/" lang={language}>
+  Zum zweiten Akt blättern.
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/act-3/" lang={language}>
+  Zum dritten Akt blättern.
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/act-4/" lang={language}>
+  Zum vierten Akt blättern.
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/" lang={language}>
+  Das Addendum näher anschauen.
+</a></p>
+
+<p class="pageBottomLink backLink"><a href="/de/root/" lang={language}>
+  Zurück zu Lucis Geschichten.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={computedWordCountChildren}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

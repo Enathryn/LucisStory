@@ -1,0 +1,114 @@
+---
+import SchemaHandler from "./schemes/schemaHandler.astro";
+import BaseLayout from "../layouts/baseLayout.astro";
+import { addAddendumLinks } from "../scripts/storyParagraphLinkHandler.ts";
+import { styleTheText } from "../scripts/textStyler.ts";
+import { schemaDe as bookSchemaDe } from "./schemes/bookSchema.ts";
+import { schemaEn as bookSchemaEn } from "./schemes/bookSchema.ts";
+import { getChapterSchema} from "./schemes/chapterSchema.ts";
+import { getAboutMeSchema} from "./schemes/aboutMeSchema.ts";
+import { getContactSchema} from "./schemes/contactSchema.ts";
+
+type GermanParagraph = {
+  styles: string[];
+  de: string;
+};
+
+type EnglishParagraph = {
+  styles: string[];
+  en: string;
+};
+
+interface Props {
+  contentID: string;
+  title: string;
+  description: string;
+  navPath: string;
+  language: string;
+  paragraphs: GermanParagraph[] | EnglishParagraph[];
+  kind: "root" | "contact" | "lucisQuest" | "story" | "aboutMe" | "about" | "addendumFellows" | "addendumPlaces";
+  schemaProps?: Record<string, any>;
+}
+
+const {contentID, title, description, navPath, language, paragraphs, kind, schemaProps } = Astro.props;
+
+---
+
+<BaseLayout title={title} description={description} navPath={navPath} language={language}>
+
+    {kind === "root" && (<SchemaHandler slot="schema" data={language === "de" ? bookSchemaDe : bookSchemaEn} />)}
+    {kind === "lucisQuest" && (<SchemaHandler slot="schema" data={language === "de" ? bookSchemaDe : bookSchemaEn} />)}
+
+    {kind === "story" && schemaProps && (
+        <SchemaHandler
+            slot="schema"
+            data={getChapterSchema(
+                schemaProps.position,
+                schemaProps.keywords,
+                schemaProps.character,
+                schemaProps.contentLocation,
+                schemaProps.description,
+                schemaProps.wordCount,
+                language
+            )}
+        />
+    )}
+
+    {kind === "aboutMe" && (<SchemaHandler slot="schema" data={getAboutMeSchema(language)} />)}
+    {kind === "contact" && (<SchemaHandler slot="schema" data={getContactSchema(language)} />)}
+
+
+
+    {paragraphs.map((item, index) => {
+
+        var styles = item.styles.join(" ");
+        const id = kind + "_" + contentID + "_" + index;
+
+        var textContent = language === "de" ? ("de" in item ? item.de : "") : ("en" in item ? item.en : "");
+        if (textContent === "") {
+            console.log("Language not handled!");
+        }
+
+        if (!textContent || textContent.trim() === "") return null;
+
+        // TEXT PROCESSING
+
+        if (item.styles.includes("text")) {
+            textContent = addAddendumLinks(textContent);
+        }
+
+        textContent = styleTheText(textContent);
+        
+        // KIND PROCESSING
+
+        if (kind === "story") {
+            styles += " story";
+        }
+
+        return (
+            <p class={styles} id={id} lang={language} set:html={textContent}>{textContent}</p>
+        );
+    })}
+
+    <img class="greyLine" src="/assets/images/hr-grey.png">
+
+    <slot />
+
+    <script>
+        import "../scripts/storyParagraph.ts";
+        import "../scripts/paragraphSaveButtons.js";
+        import "../scripts/storyLinkToggle.js";
+    </script>
+
+    {paragraphs.some(item => item.styles.some(style => style.includes("handwriting"))) && (
+        <script>
+            import "../scripts/handwritingHelper.js";
+        </script>
+    )}
+    {paragraphs.some(item => item.styles.some(style => style.includes("imageParagraph"))) && (
+        <script>
+            import "../scripts/ParagraphImageHandler.js";
+        </script>
+    )}
+
+</BaseLayout>

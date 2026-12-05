@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 23: A Special Closeness",
+        "de": "Lucis Suche - Akt 3 - Kapitel 23: Besondere Nähe"
+    },
+    "Keywords": {
+        "en": ["Special Closeness", "Luci", "Lara", "Cascadia Bay", "Montgomery Drive", "Love", "Trust", "Intimacy", "Relationship", "Mental Health", "Healing", "Self-Doubt", "First Love", "Closeness", "Safety", "Growing Up", "Coming of Age", "Romance", "Vulnerability", "Fears", "Hope", "Past", "Future", "Ashley Finley", "Medication", "Recovery", "Emotional Bond", "Friendship", "Loyalty", "Despair"],
+        "de": ["Besondere Nähe", "Luci", "Lara", "Cascadia Bay", "Montgomery Drive", "Liebe", "Vertrauen", "Intimität", "Beziehung", "Mentale Gesundheit", "Heilung", "Selbstzweifel", "Erste Liebe", "Nähe", "Geborgenheit", "Erwachsenwerden", "Coming of Age", "Romantik", "Verletzlichkeit", "Ängste", "Hoffnung", "Vergangenheit", "Zukunft", "Ashley Finley", "Tabletten", "Genesung", "Emotionale Bindung", "Freundschaft", "Treue", "Verzweiflung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Lara for a little while as they share what may be their final moments together, suspended between vulnerability and a closeness unlike any other.",
+        "de": "Begleite Luci und Lara ein kleines Stück zwischen Verletzlichkeit und einer ganz besonderen Vertrautheit, während sie teilen, was möglicherweise ihre letzten gemeinsamen Momente sind."
+    },
+    "Characters": ["dakota", "frank", "lara2", "luci", "sky"],
+    "Places": ["cascadiaBay", "lucisHome"]
+}

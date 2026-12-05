@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1 - Chapter 10: Emotional Turmoil",
+        "de": "Lucis Suche - Akt 1 - Kapitel 10: Gefühlschaos"
+    },
+    "Keywords": {
+        "en": ["Emotional Turmoil", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Friendship", "Reunion", "Cascadia Bay", "Coming of Age", "Past", "Future", "Trust", "Loss", "Hope", "Expulsion", "Self-Discovery", "Lake Adeline", "Forest", "Art", "Conversations", "Homelessness", "New Beginnings", "Emotions", "Memories", "Character Development"],
+        "de": ["Gefühlschaos", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Freundschaft", "Wiedersehen", "Cascadia Bay", "Coming of Age", "Vergangenheit", "Zukunft", "Vertrauen", "Verlust", "Hoffnung", "Schulverweis", "Selbstfindung", "Lake Adeline", "Wald", "Kunst", "Gespräche", "Obdachlosigkeit", "Neuanfang", "Emotionen", "Erinnerungen", "Charakterentwicklung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and share with her the moment she has been longing for what feels like an eternity, as she spends it beside the person who has always meant more to her than anyone else.",
+        "de": "Begleite Luci ein kleines Stück und erlebe mit ihr den Moment, den sie sich seit einer kleinen Ewigkeit herbeigewünscht hat, während sie ihn mit dem Menschen verbringt, der ihr schon immer am meisten bedeutet hat."
+    },
+    "Characters": ["dakota", "frank", "kathy", "lara", "liv", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "mary", "sky", "tris"],
+    "Places": ["cascadiaBay", "enchantedDreams", "lucisHome"]
+}

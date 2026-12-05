@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 17: Magical Moments",
+        "de": "Lucis Suche - Akt 4 - Kapitel 17: Magische Momente"
+    },
+    "Keywords": {
+        "en": ["Magical Moments", "Lucienne Tynion", "Luci", "Dakota", "Sky", "Ronin", "Friendship", "Birthday", "Belonging", "New Beginnings", "Bitterroot Academy", "Art Studies", "Comic Exhibition", "Enchanted Dreams", "Lake Adeline", "Art", "Creativity", "Fantasy", "Drawings", "Magic: The Gathering", "Trading Card Game", "Tabletop Gaming Culture", "Community", "Trust", "Apartment Hunting", "Support", "Animal Shelter", "Nessie", "Dogs", "Mentorship", "Liv", "Mimi", "Cascadia Beacon", "Richard Thornton", "Politics", "Manipulation", "Populism", "Hubris", "Hope", "Togetherness", "Leisure Time", "Student Life", "Growing Up", "Self-Discovery", "Melancholy", "Finding One's Place", "Belonging"],
+        "de": ["Magische Momente", "Lucienne Tynion", "Luci", "Dakota", "Sky", "Ronin", "Freundschaft", "Geburtstag", "Zugehörigkeit", "Neuanfang", "Bitterroot Academy", "Kunststudium", "Comic-Ausstellung", "Enchanted Dreams", "Lake Adeline", "Kunst", "Kreativität", "Fantasy", "Zeichnungen", "Magic The Gathering", "Sammelkartenspiel", "Rollenspielkultur", "Gemeinschaft", "Vertrauen", "Wohnungssuche", "Unterstützung", "Tierheim", "Nessie", "Hunde", "Mentorschaft", "Liv", "Mimi", "Cascadia Beacon", "Richard Thornton", "Politik", "Manipulation", "Populismus", "Hybris", "Hoffnung", "Zusammenhalt", "Freizeit", "Studentenleben", "Erwachsenwerden", "Selbstfindung", "Melancholie", "Ankommen", "Dazugehören"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while into a world of misunderstanding, but also of long-awaited familiarity and a carefree joy she had spent so long believing was nothing more than a myth.",
+        "de": "Begleite Luci ein kleines Stück zu Unverständnis, aber auch ersehnter Vertrautheit und einer Unbeschwertheit, die sie lange nur für einen Mythos gehalten hat."
+    },
+    "Characters": ["dakota", "kathy", "kristine", "liv", "luci", "mimi", "misterThornton", "sky"],
+    "Places": ["bitterroot", "dormAtBitterroot", "cascadiaBay", "enchantedDreams"]
+}

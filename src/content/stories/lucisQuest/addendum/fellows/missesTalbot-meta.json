@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mrs. Talbot",
+        "de": "Lucis Suche - Addendum - Mrs. Talbot"
+    },
+    "Keywords": {
+        "en": ["Mrs. Talbot", "Chief Attending Physician", "Stanley Hall Asylum", "Psychiatry", "Psychology", "Medicine", "Adolescent Patients", "Mental Illness", "Trauma", "Emotional Distance", "Lack of Empathy", "Authority",  "Patient Perspective", "Life in a Psychiatric Hospital", "Power Imbalance", "Helplessness", "Cold Treatment", "View of Humanity", "Humanity in Medicine", "Critique of the Healthcare System", "Commercialization", "Mental Health", "Loss of Trust", "Senior Physician", "Character Introduction"],
+        "de": ["Mrs. Talbot",  "leitende Oberärztin", "Stanley Hall Asylum", "Psychiatrie", "Psychologie", "Medizin", "Jugendliche Patienten", "mentale Erkrankungen", "Trauma", "Unnahbarkeit", "Empathiemangel", "Autorität", "Patientensicht", "Klinikalltag", "Machtgefälle", "Hilflosigkeit", "Kalte Behandlung", "Menschenbild", "Menschlichkeit in der Medizin", "Kritik am Gesundheitssystem", "Kommerzialisierung", "Psychische Gesundheit", "Vertrauensverlust", "Oberärztin", "Charaktervorstellung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mrs. Talbot, whom she met in her role as Chief Attending Physician at Stanley Hall Asylum, and discover why she never forgot her, even though she wished she could.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mrs. Talbot, der sie in ihrer Rolle als leitende Oberärztin am Stanley Hall Asylum begegnet ist, und erfahre, warum sie sie nie vergessen hat, obwohl sie es gern gewollt hätte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Frances Talbot",
+            "description": "Whether Mrs. Talbot, the Chief Attending Physician at Stanley Hall Asylum, was truly good at her job is difficult to say. From the institution’s perspective, she apparently was. The patients, Luci foremost among them, often suffered under the power imbalance that is ever-present in such environments, a reality that her distant, almost authoritarian manner only seemed to make all the more palpable."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Frances Talbot",
+            "description": "Ob die leitende Oberärztin am Stanley Hall Asylum, Mrs. Talbot, ihren Job richtig gemacht hat, ist nicht eindeutig zu sagen. Aus Sicht der Einrichtung, war das offenbar der Fall. Die Patienten, allen voran Luci, litten aber nicht selten an dem Machtgefälle, das in diesem Kontext allgegenwärtig ist, von ihr aber durch eine unnahbare, fast etwas autoritäre Arbeitsweise oft noch deutlich stärker fühlbar gemacht wurde."
+        }
+    }
+}

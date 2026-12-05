@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 2: New Horizons",
+        "de": "Lucis Suche - Akt 2 - Kapitel 2: Neue Horizonte"
+    },
+    "Keywords": {
+        "en": ["New Horizons", "Luci", "Lucienne Delilah", "Kathy", "Lara", "Cascadia Bay", "Library", "Friendship", "New Beginnings", "Hope", "Self-Discovery", "Coming of Age", "Expulsion", "Marshall Plan", "Public Library", "Literature", "The Tempest", "Shakespeare", "Nerd Culture", "Comics", "Ocean Coast", "Prom", "Fear of the Future", "Relationships", "Faith", "Teen Drama", "Growing Up"],
+        "de": ["Neue Horizonte", "Luci", "Lucienne Delilah", "Kathy", "Lara", "Cascadia Bay", "Bibliothek", "Freundschaft", "Neuanfang", "Hoffnung", "Selbstfindung", "Coming of Age", "Schulverweis", "Marshallplan", "Gemeindebibliothek", "Literatur", "The Tempest", "Shakespeare", "Nerd Culture", "Comics", "Ocean Coast", "Abschlussball", "Zukunftsängste", "Beziehungen", "Glaube", "Teenagerdrama", "Erwachsenwerden"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while, and get to know Kathy better as well, as the two of them first try to be sensible before allowing themselves a chance to simply relax and enjoy the moment.",
+        "de": "Begleite Luci ein kleines Stück, lerne jedoch auch Kathy besser kennen, während die beiden sich erst vernünftig zeigen und dann noch etwas die Seele baumeln lassen."
+    },
+    "Characters": ["dakota", "frank", "joshua", "kathy", "kristine", "lara2", "luci", "lucisMother", "lucisFather", "mia", "misterThornton", "sky", "sophie", "tris"],
+    "Places": ["bitterroot", "cascadiaBay", "enchantedDreams", "harbor"]
+}

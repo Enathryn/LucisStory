@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mrs. Cole",
+        "de": "Lucis Suche - Addendum - Mrs. Cole"
+    },
+    "Keywords": {
+        "en": ["Mrs. Cole", "Teacher", "Art Class", "Music Class", "Mentor", "Talent Development", "Understanding", "Harmony", "Quick Wit", "Tolerance", "Personal Growth", "Creativity", "Artistic Style", "Self-Discovery", "Chinook", "Formative Influence", "School Years", "Inspiration", "Individual Encouragement", "Cascadia", "Ms. Williams", "Kindness", "Unconventional Teacher", "Art", "Life Path"],
+        "de": ["Mrs. Cole", "Lehrerin", "Kunstunterricht", "Musikunterricht", "Mentorin", "Förderung von Talenten", "Verständnis", "Harmonie", "Schlagfertigkeit", "Toleranz", "Persönliche Entwicklung", "Kreativität", "Künstlerischer Stil", "Selbstfindung", "Chinook", "Prägender Einfluss", "Schulzeit", "Inspiration", "Individuelle Förderung", "Cascadia", "Ms. Williams", "Freundlichkeit", "Unkonventionelle Lehrerin", "Kunst", "Lebensweg"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on her art teacher, Mrs. Cole, and discover why both she and her classes left such a lasting impression on Luci, even though Luci often would have preferred to explore very different aspects of art.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu ihrer Kunstlehrerin Mrs. Cole und erfahre, warum sie und ihr Unterricht Luci sehr geprägt haben, obwohl sie sich oft lieber mit anderen Aspekten der Kunst beschäftigt hätte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Cameron Gwyneth Cole",
+            "description": "At Chinook High, Mrs. Cole was undoubtedly one of the more popular teachers. Much of that was probably due to the subjects she taught, particularly art and music, but her understanding, inspiring, and altogether unconventional nature likely played a part as well. Though she never shied away from showing young people their limits, she always preferred to encourage them to find and follow their own path."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Cameron Gwyneth Cole",
+            "description": "An der Chinook High gehörte Mrs. Cole sicher zu den beliebteren Lehrern. Zu großen Teilen lag das vermutlich an den Fächern, vor allem Kunst und Musik, die sie unterrichtete, doch auch ihre verständnisvolle, inspirierende und alles in allem unkonventionelle Art mögen dazu beigetragen haben. Obwohl sie nicht davor zurückschreckte, den jungen Menschen ihre Grenzen aufzuzeigen, hat sie sie doch stets lieber auf ihrem eigenen Weg gefördert."
+        }
+    }
+}

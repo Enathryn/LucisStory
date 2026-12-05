@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - ",
+        "de": "Lucis Suche - Akt 3 - Kapitel 16: Wiedervereint"
+    },
+    "Keywords": {
+        "en": ["Reunited", "Luci", "Lucienne Tynion", "Lara", "Esther", "Tessie", "Kathy", "Kristine", "Victoria", "Ashley", "Stanley Hall", "Cascadia Bay", "Psychiatry", "Psychiatric Hospital", "Friendship", "Connection", "Trust", "Hope", "Escape", "Freedom", "Self-Determination", "Homecoming", "Trauma", "Aftermath", "Recovery", "Captivity", "Breakout", "Courage", "Loyalty", "Support", "Togetherness", "Despair", "Love", "Identity", "Despondency", "Mental Health", "Friendship Among Outsiders", "Coming of Age", "Art", "Drawings", "Camera", "Rain", "Forest", "New Beginnings"],
+        "de": ["Wiedervereint", "Luci", "Lucienne Tynion", "Lara", "Esther", "Tessie", "Kathy", "Kristine", "Victoria", "Ashley", "Stanley Hall", "Cascadia Bay", "Psychiatrie", "Psychiatrische Klinik", "Freundschaft", "Verbundenheit", "Vertrauen", "Hoffnung", "Flucht", "Freiheit", "Selbstbestimmung", "Heimkehr", "Trauma", "Nachwirkungen", "Genesung", "Gefangenschaft", "Ausbruch", "Mut", "Loyalität", "Unterstützung", "Zusammenhalt", "Verzweiflung", "Liebe", "Identität", "Niedergeschlagenheit", "Mentale Gesundheit", "Freundschaft unter Außenseitern", "Coming of Age", "Kunst", "Zeichnungen", "Kamera", "Regen", "Wald", "Neuanfang"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness her little guardian angel come to rescue her from her nightmare with the help of a few dear friends, finally bringing her home again.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie ihr kleiner Wächterengel kommt, um sie mit Hilfe einiger lieber Freunde aus ihrem Alptraum zu retten und wieder heim zu bringen."
+    },
+    "Characters": ["ashley", "dakota", "esther", "frank", "kathy", "kristine", "lara2", "luci", "sky", "victoria"],
+    "Places": ["stanleyHall"]
+}

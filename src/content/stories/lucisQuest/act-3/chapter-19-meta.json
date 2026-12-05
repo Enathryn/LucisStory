@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 19: Reality Check",
+        "de": "Lucis Suche - Akt 3 - Kapitel 19: Realitätscheck"
+    },
+    "Keywords": {
+        "en": ["Reality Check", "Lucienne Tynion", "Luci", "Lara", "Ashley Finley", "Kathy Villars", "Therapy", "Mental Health", "Depression", "Antidepressants", "Antipsychotics", "Stanley Hall Asylum", "Trauma Processing", "Fears", "Self-Doubt", "Healing", "Recovery", "Friendship", "Love", "Trust", "Bitterroot Academy", "Comics", "Batman", "Batman Eternal", "Nerd Culture", "Enchanted Dreams", "Coming of Age", "Mental Burden", "Hope", "Future", "Personal Growth", "Cascadia Bay", "Psychotherapy", "Recovery"],
+        "de": ["Realitätscheck", "Lucienne Tynion", "Luci", "Lara", "Ashley Finley", "Kathy Villars", "Therapie", "Psychische Gesundheit", "Depression", "Antidepressiva", "Antipsychotika", "Stanley Hall Asylum", "Traumaverarbeitung", "Ängste", "Selbstzweifel", "Heilung", "Genesung", "Freundschaft", "Liebe", "Vertrauen", "Bitterroot Academy", "Comics", "Batman", "Batman Eternal", "Nerd Culture", "Enchanted Dreams", "Coming of Age", "Mentale Belastung", "Hoffnung", "Zukunft", "Persönliche Entwicklung", "Cascadia Bay", "Psychotherapie", "Recovery"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and experience her fear of the future, her inner conflict, and her doubts, before she escapes into another world and, for at least a little while, is finally allowed to share a moment of closeness.",
+        "de": "Begleite Luci ein kleines Stück und erlebe ihre Angst vor der Zukunft, ihre Zerrissenheit und Zweifel, bevor sie in eine andere Welt flieht und wenigstens eine kleine Weile etwas Zweisamkeit erfahren darf."
+    },
+    "Characters": ["ashley", "esther", "frank", "greg", "lara2", "luci", "missesTalbot"],
+    "Places": ["ashleysPlace", "nerdCulture", "stanleyHall"]
+}

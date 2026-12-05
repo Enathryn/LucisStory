@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 8: Separation of Powers",
+        "de": "Lucis Suche - Akt 4 - Kapitel 8: Gewaltenteilung"
+    },
+    "Keywords": {
+        "en": ["Separation of Powers", "Luci", "Sky", "Dakota", "Ronin", "Kristine Thornton", "Mr. Thornton", "GED", "Community College", "Demonstration", "Protest", "Cascadia Bay", "Vivid Opportunities Campus", "Politics", "Corruption", "Capitalism", "Police", "Friendship", "Trust", "Homelessness", "Self-Discovery", "Coming of Age", "Art", "Comic Exhibition", "Magic: The Gathering", "Mental Health", "Fear of the Future", "Hope", "Social Justice", "Social Commentary"],
+        "de": ["Gewaltenteilung", "Luci", "Sky", "Dakota", "Ronin", "Kristine Thornton", "Mr. Thornton", "GED", "Community College", "Demonstration", "Protest", "Cascadia Bay", "Vivid Opportunities Campus", "Politik", "Korruption", "Kapitalismus", "Polizei", "Freundschaft", "Vertrauen", "Obdachlosigkeit", "Selbstfindung", "Coming of Age", "Kunst", "Comic-Ausstellung", "Magic the Gathering", "Mentale Gesundheit", "Zukunftsängste", "Hoffnung", "Soziale Gerechtigkeit", "Gesellschaftskritik"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and share with her a hesitant sense of pride and belonging, but also an encounter with rebellion and the shadows that come with it.",
+        "de": "Begleite Luci ein kleines Stück und erfahre mit ihr einen zögerlichen Stolz und Gemeinschaft, aber auch Rebellion und ihre Schattenseiten."
+    },
+    "Characters": ["chandra", "dakota", "konny", "kristine", "liv", "luci", "misterThornton", "sky"],
+    "Places": ["blackAttic", "cascadiaBay", "chinook", "kathysHome"]
+}

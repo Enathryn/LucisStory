@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Sophie",
+        "de": "Lucis Suche - Addendum - Sophie"
+    },
+    "Keywords": {
+        "en": ["Sophie", "Cascadia Bay", "Cheerleader", "Popularity", "Peer Pressure", "Clique", "Tris", "Mia", "Rejection", "Resentment", "Homophobia", "Prejudice", "Exclusion", "Bullying", "Friendship", "Respect", "Compassion", "Hope", "Self-Discovery", "Character Study", "Ambivalence", "Group Dynamics", "Youth", "High School", "Memories", "Athleticism", "Blonde Hair", "Fashion", "Jeans", "Change"],
+        "de": ["Sophie", "Cascadia Bay", "Cheerleader", "Popularität", "Gruppendruck", "Clique", "Tris", "Mia", "Ablehnung", "Missgunst", "Homophobie", "Vorurteile", "Ausgrenzung", "Mobbing", "Freundschaft", "Respekt", "Mitgefühl", "Hoffnung", "Selbstfindung", "Charakterstudie", "Zwiespältigkeit", "Gruppendynamik", "Jugend", "Highschool", "Erinnerungen", "Sportlichkeit", "Blonde Haare", "Mode", "Jeans", "Veränderung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Sophie, and discover how difficult it can sometimes be to do the right thing and keep believing in the good within people, even though, in the end, Sophie and Luci were not nearly that different.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Sophie und erfahre, wie schwer es manchmal ist, das Richtige zu tun und an das Gute in den Menschen zu glauben, obwohl sich Sophie und Luci am Ende gar nicht so unähnlich waren."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Sophie Gerety",
+            "description": "As part of the circle that formed around Tris, Sophie often followed a similarly questionable path in her search for something that would give her life meaning and fulfillment. She, too, could be remarkably unpleasant toward her fellow students at Chinook High School. Luci had to endure more than her fair share of that treatment, all the while holding on to the fragile hope that Sophie might one day realize that neither she nor anyone else would ever find happiness that way."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Sophie Gerety",
+            "description": "Als Teil der Clique rund um Tris folgte Sophie oft einem ähnlich fragwürdigen Weg auf der Suche nach etwas, das sie erfüllt. Auch sie zeigte sich nicht selten unausstehlich gegenüber ihren Mitschülern und Mitschülerinnen an der Chinook High School. Luci musste ebenfalls viel über sich ergehen lassen, während sie die zerbrechliche Hoffnung hochhielt, Sophie würde eines Tages erkennen, dass so weder sie noch irgendjemand sonst glücklich werden wird."
+        }
+    }
+}

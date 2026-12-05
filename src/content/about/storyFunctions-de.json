@@ -1,0 +1,61 @@
+{
+    "lang": "de",
+    "type": "About",
+    "identifier": "storyFunctions",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Nützliche Funktionen"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Nachfolgend findet sich eine kurze Übersicht über nützliche Funktionen, die vielleicht nicht gleich ins Auge fallen."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Während ganz normal über das Navigationsmenü auf Lucis ergänzende Gedanken zu Menschen und Orte zugegriffen werden kann, können viele von ihnen auch direkt über die Geschichte durch Klick auf die jeweiligen Namen innerhalb von normalen Absätzen abgerufen werden. Lucis Notizen erscheinen in diesem Fall in einem zusätzlichen Fenster, sodass sie während der eigentlichen Reise gelesen werden können."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "<a class=\"storyLinkOption\">Hervorhebung dieser Namen aktivieren.</a>"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "<br>"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "In der Geschichte können normale Absätze durch einen einfachen Klick auf diese (abseits von oben genannten Links) farblich markiert werden. Diese Hervorhebung wird gespeichert. Die Idee ist, dass sie so als Lesezeichen dienen kann. Gibt es im aktuellen Kapitel markierte Absätze außerhalb des aktuell sichtbaren Bereichs, kann über den entsprechenden Button (rechts oben oder unten) schnell zu diesem gesprungen werden. Es können mehrere Absätze pro Kapitel in beliebig vielen von ihnen markiert werden. Die Markierung ist sprachübergreifend."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "<br>"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Da es manch einem vielleicht schwerfallen mag, die handschriftlichen Passagen zu lesen, lassen sie sich in der Hauptschriftart anzeigen, indem die Shift-Taste gedrückt wird, wenn sich die Maus über einem entsprechenden Absatz befindet."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "<a class=\"handwritingOption\">Anzeige von Handschriften gänzlich deaktivieren.</a>"
+        }
+    ]
+}

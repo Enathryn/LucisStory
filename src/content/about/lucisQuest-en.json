@@ -1,0 +1,19 @@
+{
+    "lang": "en",
+    "type": "About",
+    "identifier": "lucisQuest",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Project Background – Luci’s Quest"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Here you’ll find all my thoughts on the novel <i>Luci’s Quest for Reality</i>. What are you curious about right now?"
+        }
+    ]
+}

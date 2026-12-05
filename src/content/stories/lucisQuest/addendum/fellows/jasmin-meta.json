@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Jasmin",
+        "de": "Lucis Suche - Addendum - Jasmin"
+    },
+    "Keywords": {
+        "en": ["Jasmin Haley Meadows", "Jazzy", "Friendship", "Close Confidante", "Bitterroot", "Cascadia", "Computer Science", "Game Design", "California", "Anaheim", "Difficult Childhood", "Rejecting Parents", "Self-Discovery", "New Beginning", "Courage", "Independence", "Leaving Home at Sixteen", "High School", "Work", "Game Developer", "CGE", "Video Games", "Gaming", "World of Warcraft", "Azeroth", "Nerd Culture", "Rainbow Flags", "Queer Identity", "Honesty", "Reliability", "Self-Confidence", "Reserved Nature", "Loneliness", "Personal Growth", "Emotional Closeness", "Chosen Family", "Acceptance", "Connection"],
+        "de": ["Jasmin Haley Meadows", "Jazzy", "Freundschaft", "enge Vertraute", "Bitterroot", "Cascadia", "Informatik", "Gamedesign", "Kalifornien", "Anaheim", "schwierige Kindheit", "ablehnende Eltern", "Selbstfindung", "Neuanfang", "Mut", "Unabhängigkeit", "Auszug mit sechzehn", "High School", "Arbeit", "Spieleentwickler", "CGE", "Videospiele", "Gaming", "World of Warcraft", "Azeroth", "Nerdkultur", "Regenbogenflaggen", "Queere Identität", "Aufrichtigkeit", "Verlässlichkeit", "Selbstbewusstsein", "Zurückhaltung", "Einsamkeit", "persönliche Entwicklung", "emotionale Nähe", "Wahlfamilie", "Akzeptanz", "Verbundenheit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Jasmin and discover how she found a kindred spirit in the somewhat reserved yet sharp-tongued young woman.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Jasmin und erfahre, wie sie in der ein wenig reservierten, aber nicht auf den Mund gefallenen jungen Frau eine verwandte Seele gefunden hat."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Jasmin Haley Meadows",
+            "description": "Jasmin, who came to Cascadia Bay from Anaheim to study Computer Science and Game Design at the Bitterroot Academy, brought with her not only a difficult past of her own when Luci first got to know her, but also proof that it is possible to follow one’s own path regardless, and in doing so find both oneself and a sense of fulfillment. Of all the things Luci admired about her, it may well have been the comforting thought that she would no longer have to endure her little exile as a Champion of Azeroth alone in the real world."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Jasmin Haley Meadows",
+            "description": "Jasmin, die aus Anaheim nach Cascadia Bay gekommen ist, um Informatik und Gamedesign an der Bitterroot Academy zu studieren, brachte nicht nur eine eigene schwere Vergangenheit mit, als Luci sie kennenlernen durfte, sie zeigte ebenso, dass es trotzdem möglich ist, den eigenen Weg zu gehen und dabei sich selbst und Erfüllung zu finden. Neben allem, das Luci an ihr mochte, war es möglicherweise die Vorstellung, ihr kleines Exil als Champion von Azeroth in der wirklichen Welt nicht mehr allein überstehen zu müssen, die sie am meisten mochte."
+        }
+    }
+}

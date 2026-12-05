@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mary",
+        "de": "Lucis Suche - Addendum - Mary"
+    },
+    "Keywords": {
+        "en": ["Mary Lilienthal", "Mary Allen", "Mother", "Family", "Lara", "Frank Lilienthal", "Cascadia Bay", "Self-Sacrifice", "Family Unity", "Discipline", "Care", "Love", "Working-Class Family", "Poverty", "Difficult Childhood", "Retail", "Gas Station", "Second Job", "Unfulfilled Dreams", "Selflessness", "Optimism", "Perseverance", "Strong Woman", "Family Traditions", "Christmas", "Seattle", "Responsibility", "Humility", "Hope", "Prejudice"],
+        "de": ["Mary Lilienthal", "Mary Allen", "Mutter", "Familie", "Lara", "Frank Lilienthal", "Cascadia Bay", "Aufopferung", "Zusammenhalt", "Disziplin", "Fürsorge", "Liebe", "Arbeiterfamilie", "Armut", "schwere Kindheit", "Einzelhandel", "Tankstelle", "Zweitjob", "unerfüllte Träume", "Selbstlosigkeit", "Optimismus", "Durchhaltevermögen", "starke Frau", "familiäre Rituale", "Weihnachten", "Seattle", "Verantwortung", "Bescheidenheit", "Hoffnung", "Vorurteile"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mary, Lara’s mom, and discover how, despite the firmness and discipline that were sometimes necessary, she found in her the love and care her own mother could never give her.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mary, Laras Mom, und erfahre, wie sie in ihre trotz manchmal gebotener Strenge die Liebe gefunden hat, die ihr ihre eigene Mutter nie schenken konnte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Mary Lilienthal",
+            "description": "Although she had to leave school at an early age after a difficult childhood in order to help support her family financially, Mary never had the good fortune of finding work that was truly fulfilling or rewarding. Even though the days were often long and the times frequently harsh, and although she was usually the one responsible for rules and consequences within her small family, which included not only her husband and daughter but, in many ways, a second daughter as well, she always devoted herself selflessly to the people she loved."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Mary Lilienthal",
+            "description": "Auch wenn sie nach nicht immer einfacher Kindheit schon früh die Schule verlassen musste, um Geld dazuzuverdienen, hatte Mary nie das Glück, eine erfüllende oder lohnende Arbeit zu finden. Obwohl die Tage oft lang und die Zeiten nicht selten sehr rau gewesen sind und sie in ihrer kleinen Familie, in der es neben ihrem Mann und ihrer echten Tochter auch noch eine zweite gab, eher für Regeln und Konsequenzen zuständig gewesen ist, hat sie sich zu Hause immer aufopferungsvoll um ihre Lieben gekümmert."
+        }
+    }
+}

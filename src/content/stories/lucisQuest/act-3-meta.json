@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3: Despair",
+        "de": "Lucis Suche - Akt 3: Verzweiflung"
+    },
+    "Keywords": {
+        "en": ["Luci", "Lara", "Friendship", "Emotional Bond", "Coming of Age", "Inner Conflicts", "Personal Growth", "Self-Doubt", "Memory", "Healing", "Despair", "Search for Identity", "Reality", "Reality and Illusion", "Mental Health", "Depression", "Loneliness", "Trauma", "Self-Discovery", "Hope", "Fantasy Novel", "Psychological Fantasy", "Urban Fantasy", "Mystery", "Dark Fantasy", "Character Drama", "Melancholic Literature", "Emotional Story", "Surrealism", "Dream Worlds", "Search for Reality", "Psychological Fiction", "Mental Health in Literature", "Imaginary Companions", "Alternate Realities", "Depression and Hope", "Philosophical Fantasy", "Emotional Character Study", "Trauma Recovery", "German-Language Fantasy"],
+        "de": ["Luci", "Lara", "Freundschaft", "emotionale Bindung", "Coming of Age", "innere Konflikte", "persönliche Entwicklung", "Selbstzweifel", "Erinnerung", "Heilung", "Verzweiflung", "Identitätssuche", "Wirklichkeit", "Realität und Illusion", "psychische Gesundheit", "Depression", "Einsamkeit", "Trauma", "Selbstfindung", "Hoffnung", "Fantasy-Roman", "psychologische Fantasy", "Urban Fantasy", "Mystery", "düstere Fantasy", "Charakterdrama", "melancholische Literatur", "emotionale Geschichte", "Surrealismus", "Traumwelten", "Suche nach der Wirklichkeit", "psychologische Romane", "mentale Gesundheit in der Literatur", "imaginäre Begleiter", "alternative Realitäten", "Depression und Hoffnung", "philosophische Fantasy", "emotionale Charakterstudie", "Trauma-Bewältigung", "deutschsprachige Fantasy"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci in her desperate struggle against forces beyond her control and the demons within herself, and witness her find what she has always been searching for, only to lose everything in the end.",
+        "de": "Begleite Luci bei ihrem verzweifelten Kampf gegen äußere Mächte und ihre eigenen Dämonen und erlebe, wie sie findet, was sie immer gesucht hat, letztlich aber doch alles verliert."
+    },
+    "Characters": ["ashley", "principalBoyd", "esther", "fiona", "frank", "greg", "joshua", "kathy", "konny", "kristine", "lara2", "liv", "luci", "mary", "mimi", "missWilliams", "missesGarcia", "missesTalbot", "nessie", "rick", "tris", "victoria"],
+    "Places": ["ashleysPlace", "bitterroot", "blackAttic", "cascadiaBay", "enchantedDreams", "kathysHome", "larasOldHome", "lighthouse", "lucisParentsHouse", "lucisHome", "nerdCulture", "stanleyHall"]
+}

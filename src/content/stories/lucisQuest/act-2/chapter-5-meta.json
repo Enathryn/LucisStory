@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 5: A Rude Awakening",
+        "de": "Lucis Suche - Akt 2 - Kapitel 5: Böses Erwachen"
+    },
+    "Keywords": {
+        "en": ["Rude Awakening", "Luci", "Lara", "Kathy", "Cascadia Bay", "Family Conflict", "Growing Up", "Coming of Age", "Friendship", "Self-Discovery", "Housing Loss", "Fear of the Future", "Emotional Crisis", "Support", "CCO", "Enchanted Dreams", "Art", "Drawings", "Lighthouse", "Ocean", "Hope", "Despair", "Nonprofit Organization", "Trauma", "Healing", "Nighttime Walk", "New Beginnings", "Montgomery Drive", "New Cascadia", "Turquoise River"],
+        "de": ["Böses Erwachen", "Luci", "Lara", "Kathy", "Cascadia Bay", "Familienkonflikt", "Erwachsenwerden", "Coming of Age", "Freundschaft", "Selbstfindung", "Wohnungsverlust", "Zukunftsangst", "Emotionale Krise", "Unterstützung", "CCO", "Enchanted Dreams", "Kunst", "Zeichnungen", "Leuchtturm", "Ozean", "Hoffnung", "Verzweiflung", "Hilfsorganisation", "Trauma", "Heilung", "Nächtlicher Spaziergang", "Neuanfang", "Montgomery Drive", "New Cascadia", "Turquoise River"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and share in her small triumphs, perhaps even moments of joy, but also in devastating setbacks and new uncertainties she no longer has to face alone, though.",
+        "de": "Begleite Luci ein kleines Stück und erlebe kleine Erfolgserlebnisse, vielleicht sogar Freuden, aber auch große Rückschläge und neue Ungewissheiten, die sie aber nicht mehr allein durchstehen muss."
+    },
+    "Characters": ["frank", "kathy", "kristine", "lara2", "liv", "luci", "lucisMother", "lucisFather", "mary", "misterBenson"],
+    "Places": ["cascadiaBay", "cco", "enchantedDreams", "lighthouse", "lucisHome"]
+}

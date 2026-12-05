@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 12: A Familiar Understanding",
+        "de": "Lucis Suche - Akt 2 - Kapitel 12: Vertrautes Verständnis"
+    },
+    "Keywords": {
+        "en": ["Familiar Understanding", "Luci", "Lara", "Ashley Finley", "Psychotherapy", "Therapy", "Mental Health", "Anxiety Disorder", "Trauma", "Self-Discovery", "Coming of Age", "Queer Love", "Friendship", "Trust", "Healing", "Personal Growth", "Cascadia Bay", "Enchanted Dreams", "Tris", "Cyberbullying", "World of Warcraft", "Art", "The Sandman", "Neil Gaiman", "Death of the Endless", "Delirium", "Hope", "Therapeutic Alliance", "Self-Harm", "New Beginnings"],
+        "de": ["Vertrautes Verständnis", "Luci", "Lara", "Ashley Finley", "Psychotherapie", "Therapie", "Mentale Gesundheit", "Angststörung", "Trauma", "Selbstfindung", "Coming of Age", "Queere Liebe", "Freundschaft", "Vertrauen", "Heilung", "Persönliches Wachstum", "Cascadia Bay", "Enchanted Dreams", "Tris", "Cybermobbing", "World of Warcraft", "Kunst", "Sandman", "Neil Gaiman", "Death of the Endless", "Delirium", "Hoffnung", "Therapeutische Allianz", "Selbstverletzung", "Neuanfang"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while on her search for help as she confronts her own demons, and discover how, in the end, she is still granted the chance to wander through dreamlike worlds alongside her beloved Lara.",
+        "de": "Begleite Luci ein kleines Stück auf der Suche nach Hilfe, während sie sich ihren eigenen Dämonen stellt und am Ende doch noch mit ihrer lieben Lara in träumerischen Welten weilen darf."
+    },
+    "Characters": ["ashley", "kathy", "kristine", "lara2", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "misterThornton", "tris"],
+    "Places": ["ashleysPlace", "cascadiaBay", "cco", "chinook", "enchantedDreams", "rvPark", "stanleyHall"]
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Luci’s Home",
+        "de": "Lucis Suche - Addendum - Lucis Zuhause"
+    },
+    "Keywords": {
+        "en": ["Home", "Apartment", "Retreat", "Self-Discovery", "Identity", "Sense of Security", "Safety", "Freedom", "New Beginning", "Living Alone", "Coming of Age", "Independence", "New Cascadia", "Montgomery Drive", "Minimalism", "Loneliness", "Personal Growth", "Family Conflicts", "Belonging", "Self-Acceptance", "Inner Strength", "Sanctuary", "Living Room", "Bookshelf", "Art", "Luis Royo", "View of Nature", "Oregon Coast Range", "Neighborhood", "Mrs. Garcia", "Change", "Home", "Chosen Family", "Privacy", "Finding One's Place"],
+        "de": ["Zuhause", "Apartment", "Rückzugsort", "Selbstfindung", "Identität", "Geborgenheit", "Sicherheit", "Freiheit", "Neuanfang", "Alleinleben", "Erwachsenwerden", "Unabhängigkeit", "New Cascadia", "Montgomery Drive", "Minimalismus", "Einsamkeit", "Persönliche Entwicklung", "Familienkonflikte", "Zugehörigkeit", "Selbstakzeptanz", "Innere Stärke", "Refugium", "Wohnzimmer", "Bücherregal", "Kunst", "Luis Royo", "Naturblick", "Oregon Coast Range", "Nachbarschaft", "Mrs. Garcia", "Veränderung", "Heimat", "Wahlfamilie", "Privatsphäre", "Ankommen"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts about her own little fortress of solitude and discover how it transformed from an ominous threat into a true home, one she could no longer imagine living without.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu ihrer eigenen kleinen Festung der Einsamkeit und erfahre, wie sie von einer unheilvollen Drohung zu einem richtigen Zuhause, das sie nicht mehr missen wollte, wurde."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "Luci’s Home",
+            "description": "The modest apartment in one of the large, somewhat dreary housing blocks lining Montgomery Drive on the eastern edge of New Cascadia was, at first, nothing more than another reminder to Luci that she had never truly been wanted anywhere. Yet after her parents cast her out and she was forced to learn far too quickly how to stand on her own, she gradually transformed it into a place that would always remain a small refuge to her. A place where, for the first time in her life, she could discover who she was and begin to become the person she wanted to be."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Lucis Zuhause",
+            "description": "Das überschaubare Apartment in einem der großen, ein wenig tristen Häuserblocks entlang des Montgomery Drives am östlichen Rand von New Cascadia war für Luci anfangs nichts als ein weiterer Beweis dafür, dass sie nie irgendwo gewollt gewesen ist. Nachdem sie von ihren Eltern vor die Tür gesetzt worden war und sie so schnell hatte lernen müssen, auf eigenen Beinen zu stehen, hat sie sich jedoch schnell einen Ort geschaffen, der ihr stets ein kleines Refugium sein sollte. An dem sie sich das erste Mal selbst finden und ein wenig verwirklichen konnte."
+        }
+    }
+}

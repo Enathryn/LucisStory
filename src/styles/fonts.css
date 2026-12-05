@@ -1,0 +1,101 @@
+@font-face {
+    font-family: 'Garamond';
+    src: url("/assets/fonts/Garamond.TTF") format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+@font-face {
+    font-family: 'Garamond';
+    src: url("/assets/fonts/GaramondItalic.TTF") format('truetype');
+    font-style: italic;
+    font-weight: normal;
+}
+@font-face {
+    font-family: 'Garamond';
+    src: url("/assets/fonts/GaramondBold.TTF") format('truetype');
+    font-style: normal;
+    font-weight: bold;
+}
+@font-face {
+    font-family: 'SpaceGrotesk';
+    src: local("Space Grotesk"), local("Space Grotesk Regular"), local("SpaceGrotesk-Regular"), url("/assets/fonts/SpaceGrotesk-Regular.ttf") format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+@font-face {
+    font-family: 'SpaceGrotesk';
+    src: local("Space Grotesk Bold"), local("SpaceGrotesk-Bold"), url("/assets/fonts/SpaceGrotesk-Bold.ttf") format('truetype');
+    font-style: normal;
+    font-weight: bold;
+}
+@font-face {
+    font-family: 'CascadiaCode';
+    src: local("Cascadia Code Light"), local("CascadiaCode-Light"), url("/assets/fonts/CascadiaCode-Light.ttf") format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+@font-face {
+    font-family: 'CascadiaCode';
+    src: local("Cascadia Code Bold"), local("CascadiaCode-Bold"), url("/assets/fonts/CascadiaCode-Bold.ttf") format('truetype');
+    font-style: normal;
+    font-weight: bold;
+}
+@font-face {
+    font-family: 'Domine';
+    src: local("Domine"), local("Domine Regular"), local("Domine-Regular"), url("/assets/fonts/Domine-Regular.ttf") format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+@font-face {
+    font-family: 'Domine';
+    src: local("Domine Bold"), local("Domine-Bold"), url("/assets/fonts/Domine-Bold.ttf") format('truetype');
+    font-style: normal;
+    font-weight: bold;
+}
+
+
+@font-face {
+  font-family: 'LucisHandwriting';
+  src: local("Babylonica"), local("Babylonica Regular"), url('/assets/fonts/Babylonica-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'LarasHandwriting';
+    src: local("Qwitcher Grypen"), local("Qwitcher Grypen Regular"), local("QwitcherGrypen-Regular"), url("/assets/fonts/QwitcherGrypen-Regular.ttf") format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+@font-face {
+    font-family: 'LarasHandwriting';
+    src: local("Qwitcher Grypen Bold"), local("QwitcherGrypen-Bold"), url("/assets/fonts/QwitcherGrypen-Bold.ttf") format('truetype');
+    font-style: normal;
+    font-weight: bold;
+}
+@font-face {
+  font-family: 'LucisGrandparentsHandwriting';
+  src: local("Mrs Saint Delafield"), local("Mrs Saint Delafield Regular"), url('/assets/fonts/MrsSaintDelafield-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'FantasyHandwriting';
+  src: local("Mea Culpa"), local("Mea Culpa Regular"), url('/assets/fonts/MeaCulpa-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'KathyHandwriting';
+  src: url('/assets/fonts/ShadowsIntoLight-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'JennaHandwriting';
+  src: url('/assets/fonts/ReenieBeanie-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'EmilyHandwriting';
+  src: url('/assets/fonts/GochiHand-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'YearBookHandwriting';
+  src: url('/assets/fonts/RugeBoogie-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'ThorntonHandwriting';
+  src: url('/assets/fonts/Shalimar-Regular.ttf') format('truetype');
+}

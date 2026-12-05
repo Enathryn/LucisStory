@@ -1,0 +1,85 @@
+{
+    "lang": "de",
+    "type": "About",
+    "identifier": "usageRights",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Nutzung von Lucis Geschichte"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Wie ich ja an anderer Stelle bereits ausgeführt habe, wollte ich mit Lucis Geschichte nie etwas schaffen, das nur mir gehört. Wenn du mehr darüber erfahren möchtest, schau doch <a href=\"/de/about/lucisQuest/myIntention/\" lang=\"de\">hier</a> vorbei."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "So oder so ergibt sich daraus auch, dass ich Menschen – so es sie denn geben mag – erlauben möchte, selbst für eigene kreative Projekte zu nutzen, was ich geschaffen habe. Dafür gibt es jedoch eine wichtige Unterscheidung zu beachten:"
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "de": "<b>Der konkrete Text</b>, Lucis Geschichte selbst, ist urheberrechtlich geschützt. Er darf weder vollständig noch in wesentlichen Teilen kopiert und an anderer Stelle veröffentlicht oder weiterverbreitet werden. Kurze, als solche kenntlich gemachte Zitate im üblichen Rahmen bleiben davon natürlich unberührt."
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "de": "Solltest du <b>das Universum, die Lore und die Figuren</b> jedoch für ein eigenes Projekt jeglicher Art nutzen wollen, möchte ich dich ermutigen, es gern zu versuchen. Eine gesonderte Erlaubnis ist dafür nicht notwendig."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Des Weiteren halte ich für angemessen:"
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "de": "Was auch immer du zu schaffen gedenkst, sollte durch deine eigene kreative Arbeit zu einem eigenständigen Werk werden."
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "de": "Bitte mach in geeigneter Weise deutlich, dass dein Werk auf meinem Universum, meinen Figuren oder meiner Geschichte basiert. Es muss dabei nicht zwingend eine bestimmte Formulierung verwendet werden – wichtig ist mir vor allem, dass die Herkunft erkennbar bleibt."
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "de": "Auch wenn ich mein Universum eher als einen Ausgangspunkt denn als etwas Unveränderliches verstehe, bitte ich dich, grundlegende Aspekte (etwa das Offene, eher Versöhnliche und Menschliche) beizubehalten."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "So oder so:"
+        },
+        {
+            "styles": [
+                "normalText",
+                "hint"
+            ],
+            "de": "Eine kommerzielle Nutzung ist <b>nicht</b> angedacht, aber schon gar nicht ohne vorherige Absprache gestattet. Das hat weniger mit einem grundsätzlichen Wunsch nach Kontrolle zu tun als damit, dass eine kommerzielle Verwertung meiner Vorstellung widersprechen würde, Luci und ihre Geschichten allen ohne Barrieren zugänglich zu machen."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Ich freue mich sehr über dein Interesse an Luci und ihrer Welt und dass sie dir offenbar Inspiration gewesen sind. Mehr hätte ich mir wohl nicht erhoffen können."
+        }  
+    ]
+}

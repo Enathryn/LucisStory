@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 8: New Challenges",
+        "de": "Lucis Suche - Akt 3 - Kapitel 8: Neue Herausforderungen"
+    },
+    "Keywords": {
+        "en": ["New Challenges", "Luci", "Liv", "Lara", "Kathy Villars", "Kristine Thornton", "Tris", "Enchanted Dreams", "Lake Adeline", "Cascadia Bay", "Art Gallery", "Art Exhibition", "Metamorphosis", "Impermanence", "New Beginnings", "Vanitas", "Art Studies", "GED", "High School Diploma", "Social Justice", "Homelessness", "RV Park", "Social Media", "Bullying", "Friendship", "Personal Growth", "Self-Doubt", "Therapy", "Community", "Creativity"],
+        "de": ["Neue Herausforderungen", "Luci", "Liv", "Lara", "Kathy Villars", "Kristine Thornton", "Tris", "Enchanted Dreams", "Lake Adeline", "Cascadia Bay", "Kunstgalerie", "Kunstausstellung", "Metamorphose", "Vergänglichkeit", "Neubeginn", "Vanitas", "Kunststudium", "GED", "High-School-Abschluss", "Soziale Gerechtigkeit", "Obdachlosigkeit", "RV-Park", "Soziale Medien", "Mobbing", "Freundschaft", "Persönliche Entwicklung", "Selbstzweifel", "Therapie", "Community", "Kreativität"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she makes plans for the future and tries to find herself, only to be caught up once more by the shadows of her past.",
+        "de": "Begleite Luci ein kleines Stück, während sie Pläne für die Zukunft schmiedet und versucht, sich selbst zu finden, einmal mehr jedoch auch von ihrer Vergangenheit eingeholt wird."
+    },
+    "Characters": ["kathy", "kristine", "liv", "luci", "mimi", "misterThornton", "tris"],
+    "Places": ["bitterroot", "cascadiaBay", "chinook", "enchantedDreams", "harbor", "rvPark"]
+}

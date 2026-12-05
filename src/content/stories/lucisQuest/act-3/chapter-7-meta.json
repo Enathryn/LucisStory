@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 7: Shared Adventures",
+        "de": "Lucis Suche - Akt 3 - Kapitel 7: Gemeinsame Abenteuer"
+    },
+    "Keywords": {
+        "en": ["Shared Adventures", "Luci", "Lara", "Kathy Villars", "Kristine", "Pen and Paper", "Roleplaying Game", "Friendship", "Trust", "Community", "Fantasy", "Science Fiction", "Self-Doubt", "Hope", "Mental Health", "Coming of Age", "Adventure", "Star Wars", "Star Trek", "Space Opera", "Storytelling", "Cascadia Bay", "SNAP", "Social Support", "Imagination", "Togetherness", "Healing", "Creativity", "Lyra", "R5", "Enathryn", "Rilmíriel"],
+        "de": ["Gemeinsame Abenteuer", "Luci", "Lara", "Kathy Villars", "Kristine", "Pen and Paper", "Rollenspiel", "Freundschaft", "Vertrauen", "Gemeinschaft", "Fantasy", "Science-Fiction", "Selbstzweifel", "Hoffnung", "psychische Gesundheit", "Coming of Age", "Abenteuer", "Star Wars", "Star Trek", "Weltraumoper", "Geschichtenerzählen", "Cascadia Bay", "SNAP", "soziale Unterstützung", "Imagination", "Zusammenhalt", "Heilung", "Kreativität", "Lyra", "R5", "Enathryn", "Rilmíriel"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci, and the two people with whom she feels most at ease, for a little while, as they embark on an adventure of their own through unfamiliar, yet undeniably promising, worlds.",
+        "de": "Begleite Luci, aber auch die beiden Menschen, mit denen sie sich am wohlsten fühlt, ein kleines Stück, während sie ein eigenes Abenteuer in unbekannten, doch aber auch verheißungsvollen Welten erleben."
+    },
+    "Characters": ["frank", "kathy", "kristine", "lara2", "liv", "luci", "lucisMother", "lucisFather", "missWilliams"],
+    "Places": ["cascadiaBay", "enchantedDreams", "lucisHome"]
+}

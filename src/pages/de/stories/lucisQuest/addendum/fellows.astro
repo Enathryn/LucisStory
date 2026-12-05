@@ -1,0 +1,187 @@
+---
+
+import ChapterReader from "../../../../../components/contentReader.astro";
+import PageInfo from "../../../../../components/pageInfo.astro";
+import Data from "../../../../../content/stories/lucisQuest/addendum/fellows-de.json";
+import MetaData from "../../../../../content/stories/lucisQuest/addendum/fellows-meta.json";
+import { navPathRootDe } from "../../../../../scripts/navigationRoot";
+import { countWords } from "../../../../../scripts/wordCount.ts"; 
+import { countWordsOverMultiChapters } from "../../../../../scripts/wordCount.ts";
+import { getStoryTitle } from "../../../../../scripts/headingGatherer.ts";
+import { getAddendumHeading } from "../../../../../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../../../../../scripts/headingGatherer.ts";
+
+const language = "de";
+const filePath = new URL("../../../../../content/stories/lucisQuest/addendum/fellows-de.json", import.meta.url);
+const chapterFiles = import.meta.glob('../../../../../content/stories/lucisQuest/addendum/fellows/**/*.json', { eager: true });
+const computedWordCount = countWords(Data.Data, language);
+const computedWordCountChildren = countWordsOverMultiChapters(chapterFiles, language);
+const siteDescription = MetaData.SiteDescription.de;
+const title = MetaData.Title.de;
+const navHeading = getOtherHeading("LucisStory", language);
+const storyTitle = getStoryTitle(Data.novel, language);
+
+---
+
+<ChapterReader 
+  contentID="luci_Fellows"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootDe + " > " + navHeading + " > " + storyTitle + " > " + getOtherHeading("Addendum", language) + " > " + getOtherHeading("LucisFellows", language)}
+  language={language}
+  paragraphs={Data.Data}
+  kind="lucisQuest"
+> 
+
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/ashley/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "ashley", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/chandra/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "chandra", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/dakota/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "dakota", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/esther/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "esther", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/fiona/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "fiona", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/frank/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "frank", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/greg/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "greg", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/jack/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "jack", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/jasmin/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "jasmin", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/joshua/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "joshua", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/kathy/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "kathy", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/konny/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "konny", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/kristine/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "kristine", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/lara/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "lara", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/lara2/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "lara2", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/liv/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "liv", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/luci/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "luci", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/lucisFather/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "lucisFather", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/lucisGrandparents/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "lucisGrandparents", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/lucisMother/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "lucisMother", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/mary/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "mary", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/mia/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "mia", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/mimi/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "mimi", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missesAvena/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missesAvena", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missesCole/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missesCole", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missesCollins/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missesCollins", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missesEstevez/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missesEstevez", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missesGarcia/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missesGarcia", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missesKryll/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missesKryll", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missesTalbot/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missesTalbot", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missLao/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missLao", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missWilkerson/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missWilkerson", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/missWilliams/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "missWilliams", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/misterBenson/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "misterBenson", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/misterMortensen/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "misterMortensen", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/misterPotts/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "misterPotts", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/misterThornton/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "misterThornton", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/nessie/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "nessie", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/principalBlack/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "principalBlack", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/principalBoyd/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "principalBoyd", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/rick/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "rick", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/shelby/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "shelby", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/sky/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "sky", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/sophie/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "sophie", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/timothy/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "timothy", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/tris/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "tris", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/valerie/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "valerie", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/fellows/victoria/" lang={language}>
+  {getAddendumHeading(Data.novel, "Fellow", "victoria", language)}
+</a></p>
+
+<p class="pageBottomLink backLink"><a href="/de/stories/lucisQuest/addendum/" lang={language}>
+  Etwas anderes versuchen.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={computedWordCountChildren}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

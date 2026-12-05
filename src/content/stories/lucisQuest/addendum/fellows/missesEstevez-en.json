@@ -1,0 +1,32 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "type": "Fellow",
+    "identifier": "missesEstevez",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "en": "Mrs. Estevez"
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "I’ve been trying for quite a while now, but all I can find are blurred images. I don’t really remember Mrs. Estevez anymore. I can’t remember what she looked or what her voice sounded like. I can’t remember how old she was or what subjects she taught. But I do remember that I always liked being in her geography class. That she was always my favorite teacher at William Eliot Junior High School."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "If I’d known all this might matter someday, if I’d known I would one day write down for you the story that had seemed so insignificant to me for so long, I’m sure I would have paid a little more attention to these things. To the world and the people around me. But I was still so young. And there were still so many others. Worlds, I mean."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "What probably matters, though, is simply that I really liked Mrs. Estevez, even if it probably didn’t seem that way very often, because even as a child, I was already much the way I still often am today."
+        }
+    ]
+}

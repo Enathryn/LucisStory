@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 11: Among Wolves",
+        "de": "Lucis Suche - Akt 3 - Kapitel 11: Unter Wölfen"
+    },
+    "Keywords": {
+        "en": ["Among Wolves", "Luci", "Lucienne Tynion", "Esther", "Tessie", "Victoria", "Lara", "Kathy", "Stanley Hall Asylum", "Psychiatry", "Friendship", "Trust", "Mindfulness", "Group Therapy", "Self-Harm", "Trauma", "Depression", "Dissociation", "Depersonalization", "Isolation", "Hope", "Stories", "Fairy Tales", "Wolves", "Healing", "Mental Health", "Coming of Age", "Cascadia Bay"],
+        "de": ["Unter Wölfen", "Luci", "Lucienne Tynion", "Esther", "Tessie", "Victoria", "Lara", "Kathy", "Stanley Hall Asylum", "Psychiatrie", "Freundschaft", "Vertrauen", "Achtsamkeit", "Gruppentherapie", "Selbstverletzung", "Trauma", "Depression", "Dissoziation", "Depersonalisierung", "Isolation", "Hoffnung", "Geschichten", "Märchen", "Wölfe", "Heilung", "Psychische Gesundheit", "Coming of Age", "Cascadia Bay"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she tries to find her footing in this strange and, above all, oppressive world, and share with her experiences of indifference and coldness, but also of understanding and compassion.",
+        "de": "Begleite Luci ein kleines Stück, während sie versucht, sich in dieser merkwürdigen, vor allem aber bedrückenden Welt zurechtzufinden, und erfahre mit ihr Gleichgültigkeit und Kälte, aber auch Verständnis."
+    },
+    "Characters": ["ashley", "esther", "greg", "kathy", "kristine", "lara2", "liv", "luci", "missesTalbot", "tris", "victoria"],
+    "Places": ["chinook", "enchantedDreams", "stanleyHall"]
+}

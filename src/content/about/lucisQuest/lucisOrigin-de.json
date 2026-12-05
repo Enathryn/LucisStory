@@ -1,0 +1,43 @@
+{
+    "lang": "de",
+    "type": "About",
+    "identifier": "lucisOrigin",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Wie Lucis Geschichte entstand"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Als ich es vor zehn Jahren noch einmal mit dem Schreiben versucht habe, war mein erstes Projekt ein eigener Fantasy-Roman. Obwohl er als Dreiteiler geplant war, habe ich ihn nach anderthalb Teilen eingestellt und mit allem, was ich gelernt hatte, etwas Neues begonnen."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Die folgenden sechs Jahre habe ich eine sehr ausführliche Geschichte (oder auch FanFiction) im Life-is-Strange-Universum erzählt. Nämlich gerade jene, die ich gern erlebt hätte. Vor allem war es jedoch ein Weg für mich, um mit meiner Einsamkeit umzugehen, da ich sie gerade so niedergeschrieben und mir dabei auch selbst erzählt habe, dass ich das Gefühl hatte, den beiden (Max und Chloe) sehr nah folgen zu können. Das hat mir viel gegeben. Viel mehr, als ich am Anfang für möglich gehalten hätte."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Als ich schließlich das dreizehnte Buch und damit den fünften Teil dieser Erzählung abgeschlossen hatte, blieb deshalb eine Leere in mir, die zu füllen ich nicht in der Lage war. Obwohl ich mich nach den vielen Jahren eigentlich in eine andere Richtung engagieren wollte, hat mir das Schreiben und diese – sicher seltsam anmutende – Form der Gesellschaft sehr gefehlt. Deshalb habe ich schließlich damit begonnen, Lucis Geschichte, die im Kleinen schon als Innengeschichte in jener von Max und Chloe existiert hat, weiter auszuarbeiten. Dafür habe ich auch Elemente aus meinen früheren Werken verwendet (manch einem mögen sicher Parallelen zu einer anderen, aber deutlich kleineren Küstenstadt in Oregon und vielleicht auch deren Einwohnern aufgefallen sein)."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Eigentlich hatte ich, wie das auch schon bei Max und Chloe der Fall gewesen ist, nur ein kurzes Projekt geplant, habe aber schnell gemerkt, dass ich einmal mehr etwas deutlich Größeres schaffen würde – und größer heißt hier einfach nur, umfangreicher oder dass es für mich schnell noch einmal eine deutlich größere Bedeutung bekommen hat."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Auch wenn ich es sehr bedauerlich finde, dass man mitttlerweile darauf hinweisen muss, möchte ich an dieser Stelle kurz erwähnen, dass Lucis Geschichte gänzlich ohne den Einsatz von generativer AI entstanden ist."
+        }    
+    ]
+}

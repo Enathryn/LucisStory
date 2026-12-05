@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1 - Chapter 8: On Courage and Trust",
+        "de": "Lucis Suche - Akt 1 - Kapitel 8: Von Mut und Vertrauen"
+    },
+    "Keywords": {
+        "en": ["Luci", "Lucienne Delilah", "Kathy", "Lara", "Friendship", "Trust", "Courage", "Diary", "Memories", "Coming of Age", "Cascadia Bay", "Chinook High School", "Past", "Family", "Self-Doubt", "Healing", "Loneliness", "Art", "Drawings", "School", "Grief", "Hope", "Closeness", "Personal Growth", "Childhood"],
+        "de": ["Luci", "Lucienne Delilah", "Kathy", "Lara", "Freundschaft", "Vertrauen", "Mut", "Tagebuch", "Erinnerungen", "Coming of Age", "Cascadia Bay", "Chinook High School", "Vergangenheit", "Familie", "Selbstzweifel", "Heilung", "Einsamkeit", "Kunst", "Zeichnungen", "Schule", "Trauer", "Hoffnung", "Nähe", "Persönliche Entwicklung", "Kindheit"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and lose yourself with her in memories that ache and beckon in equal measure, while Kathy gifts her a collection of wonderful new ones.",
+        "de": "Begleite Luci ein kleines Stück und schwelge mit ihr in schmerzenden und doch lockenden Erinnerungen, während ihr Kathy ganz wundervolle neue schenkt."
+    },
+    "Characters": ["ashley", "fiona", "frank", "kathy", "lara", "luci", "lucisGrandparents", "mary", "tris"],
+    "Places": ["chinook", "lucisHome"]
+}

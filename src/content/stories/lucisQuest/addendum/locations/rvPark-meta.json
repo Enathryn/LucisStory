@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - The RV Park (Hartley Area)",
+        "de": "Lucis Suche - Addendum - Der RV-Park (Hartley-Areal)"
+    },
+    "Keywords": {
+        "en": ["RV Park", "Hartley Grounds", "Troubled Neighborhood", "Prejudice", "Poverty", "Social Inequality", "Housing Shortage", "Informal Settlement", "Community", "Living Together", "Exclusion", "Urban Development", "Gentrification", "Crime", "Social Responsibility", "Homelessness", "Trailers", "Trailer Community", "Self-Built Homes", "Nature Park", "Neighborhood", "Social Issues", "Empathy", "Perspective Shift", "Cascadia", "Oceanside", "Hartley District"],
+        "de": ["RV-Park", "Hartley-Areal", "Brennpunkt", "Vorurteile", "Armut", "soziale Ungleichheit", "Wohnungsnot", "informelle Siedlung", "Gemeinschaft", "Zusammenleben", "Ausgrenzung", "Stadtentwicklung", "Gentrifizierung", "Kriminalität", "gesellschaftliche Verantwortung", "Obdachlosigkeit", "Wohnwagen", "Wagenburg", "selbstgebaute Häuser", "Naturpark", "Nachbarschaft", "soziale Probleme", "Empathie", "Perspektivwechsel", "Cascadia", "Oceanside", "Hartley-Viertel"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on the RV Park in the poorer northern reaches of Cascadia Bay, a place most people always kept their distance from, yet one about which they never lacked opinions, just as they did about the people who ended up living there.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zum RV-Park in den ärmeren, nördlichen Bereichen von Cascadia Bay, den die meisten immer gemieden haben, zu dem sie aber genauso stets eine Meinung hatten, wie zu den Menschen, die dort untergekommen waren."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "The RV Park (Hartley Area)",
+            "description": "The long-disputed and infamous site in the poorer northern reaches of Cascadia Bay was once meant to symbolize a brighter future for the town and its people. It stood for a fragile promise of hope and for a vision of how to confront the sweeping changes that no one wanted, yet few were willing to resist. It stood for further transformation. In the end, however, it became a home for those who had the least, people living in aging trailers, makeshift shacks, or tents because there was nowhere else willing to take them in. It became a home to so many that problems inevitably arose, and in time, even there, they were driven away."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Der RV-Park (Hartley-Areal)",
+            "description": "Das lange umstrittene und berüchtigte Areal in den ärmeren, nördlichen Bereichen von Cascadia Bay war einmal ein Symbol für eine bessere Zukunft für Cascadia und die Menschen dort. Es stand für eine trügerische Hoffnung und die Idee, wie mit den großen Umbrüchen umzugehen sei, die niemand wollte, gegen die aber auch niemand aufstand. Es stand für weiteren Wandel. Am Ende war es ein Zuhause für die, die am wenigsten hatten und dort in alten Bauwagen, einfachen Verschlägen oder Zelten lebten, weil man sie nirgend sonst haben wollte. Ein Zuhause für so viele Menschen, dass es immer wieder zu Problemen kam und sie auch dort vertrieben wurden."
+        }
+    }
+}

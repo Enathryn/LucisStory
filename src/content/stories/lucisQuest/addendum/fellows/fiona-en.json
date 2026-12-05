@@ -1,0 +1,32 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "type": "Fellow",
+    "identifier": "fiona",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "en": "Fiona"
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "I wish I’d had the chance to meet you. I wish God—if there really is one—hadn’t made the world the way it is. There’s so much suffering, and so many people who never get to really live their lives. I don’t know why he allows it. Kathy would surely say he has a plan for everyone, and that the people who have suffered most in life will find the greatest bliss at his side afterward. Maybe I just don’t know what that’s like. Maybe I just can’t imagine that kind of bliss. Either way, I’ve always found that a pretty poor consolation."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "And still, I’m glad I heard about you, and that I eventually even found you. That we got to spend a little time together. But who knows, maybe you’d found me long before that. I’d like to believe that."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "No, I probably don’t know much about happiness or any of those things, but I wish them for you more than I do for anyone else."
+        }
+    ]
+}

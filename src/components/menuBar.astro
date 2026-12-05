@@ -1,0 +1,245 @@
+---
+
+import "../styles/menuBar.css"
+
+---
+
+<div id="menu-bar">   
+
+    <div id="language-selector" class="select-wrapper">
+        <select id="lang-switcher">
+            <option value="en" selected=false>English</option>
+            <option value="de" selected=false>Deutsch</option>
+        </select>
+    </div>
+
+    <span class="slectorDivider"> | </span>
+
+    <div id="theme-selector" class="select-wrapper">
+        <select id="theme-switcher">
+            <option value="dark"></option>
+            <option value="bright"></option>
+        </select>
+    </div>
+
+    <span class="slectorDivider"> | </span>
+                
+    <div id="fontSize-Selector" class="select-wrapper">
+        <select id="fontSize-switcher">
+            <option value="200%"></option>
+            <option value="150%"></option>
+            <option value="120%"></option>
+            <option value="100%" selected></option>
+            <option value="85%"></option>
+            <option value="70%"></option>
+        </select>
+    </div>
+
+</div>
+
+
+<script is:inline>
+    document.addEventListener('astro:page-load', () => {
+        console.log("Menu Bar Initialized");
+
+        const themeSelect = document.getElementById('theme-switcher');
+        const langSelect = document.getElementById('lang-switcher');
+        const fontSizeSelect = document.getElementById('fontSize-switcher');
+
+        const t = {
+                en: {
+                    dark: 'dark',
+                    bright: 'bright',
+                    vast: 'vast',
+                    bigger: 'bigger',
+                    big: 'big',
+                    normal: 'normal',
+                    small: 'small',
+                    smaller: 'smaller',
+                },
+                de: {
+                    dark: 'dunkel',
+                    bright: 'hell',
+                    vast: 'riesig',
+                    bigger: 'größer',
+                    big: 'groß',
+                    normal: 'normal',
+                    small: 'klein',
+                    smaller: 'kleiner',
+                }
+            };
+
+        if (!themeSelect || !langSelect || !fontSizeSelect) return;
+
+        loadSettings();
+        initiateLang();
+        changeFontSize(fontSizeSelect.value, true);
+        horizontalScrolling();
+
+        // SAVE MANAGER
+
+        function saveSettings() {
+            const settings = {
+                lang: langSelect.value,
+                theme: themeSelect.value,
+                fontSize: fontSizeSelect.value
+            };
+            localStorage.setItem('userSettings', JSON.stringify(settings));
+            console.log("settings saved");
+        }
+
+        function loadSettings() {
+            const saved = JSON.parse(localStorage.getItem('userSettings'));
+            if (saved) {
+                // Language
+                if (saved.lang && langSelect.value !== saved.lang) {
+                    langSelect.value = saved.lang;
+                }
+                
+                // Theme
+                const theme = saved.theme || 'bright';
+
+                themeSelect.value = theme;
+                changeTheme(themeSelect.value);
+                
+                // Font Size (add your font size application logic here if needed)
+                fontSizeSelect.value = saved.fontSize || '100%';
+            } else {
+                themeSelect.value = 'bright';
+            }
+        }
+
+
+        // LANGUAGE
+
+        function initiateLang() {
+            var currentPathLang = window.location.pathname.startsWith("/de/") ? "de" : "en";
+            if (langSelect.value !== currentPathLang) {
+                langSelect.value = currentPathLang;
+            }
+
+            updateLabels(currentPathLang);
+
+            langSelect.onchange = (e) => {
+                const selectedLang = e.target.value;
+                changeLang(selectedLang);
+            };
+        }
+
+        function changeLang(language) {
+            saveCurrentParagraph();
+
+            updateLabels(language);
+            saveSettings();
+
+            if (language === 'de' && !window.location.pathname.startsWith("/de/")) {
+                const newUrl = window.location.href.replace('/en/', '/de/');
+                window.location.href = newUrl;
+                return;
+            } 
+            else if (language !== 'de' && window.location.pathname.startsWith("/de/")) {
+                const newUrl = window.location.href.replace('/de/', '/en/');
+                window.location.href = newUrl;
+                return;
+            }
+        }
+
+        function updateLabels(lang) {
+
+            document.querySelector('#theme-switcher option[value="dark"]').textContent = t[lang].dark;
+            document.querySelector('#theme-switcher option[value="bright"]').textContent = t[lang].bright;
+
+            document.querySelector('#fontSize-switcher option[value="200%"]').textContent = t[lang].vast;
+            document.querySelector('#fontSize-switcher option[value="150%"]').textContent = t[lang].bigger;
+            document.querySelector('#fontSize-switcher option[value="120%"]').textContent = t[lang].big;
+            document.querySelector('#fontSize-switcher option[value="100%"]').textContent = t[lang].normal;
+            document.querySelector('#fontSize-switcher option[value="85%"]').textContent = t[lang].small;
+            document.querySelector('#fontSize-switcher option[value="70%"]').textContent = t[lang].smaller;
+
+        }
+
+        function saveCurrentParagraph() {
+            const storyArea = document.getElementById("story-area");
+            const paragraphs = storyArea.querySelectorAll("p[id]");
+
+            const containerRect = storyArea.getBoundingClientRect();
+            const centerY = containerRect.top + containerRect.height / 2;
+
+            let closestParagraph = null;
+            let closestDistance = Infinity;
+
+            paragraphs.forEach(p => {
+                const rect = p.getBoundingClientRect();
+                const paragraphCenter = rect.top + rect.height / 2;
+                const distance = Math.abs(paragraphCenter - centerY);
+
+                if (distance < closestDistance) {
+                    closestDistance = distance;
+                    closestParagraph = p;
+                }
+            });
+
+            if (closestParagraph) {
+                sessionStorage.setItem("scrollTargetParagraph",closestParagraph.id);
+            }
+        }
+
+
+
+
+        // THEME
+
+        themeSelect.onchange = (e) => {
+            const theme = e.target.value;
+            changeTheme(theme);
+            saveSettings();
+        };
+
+        function changeTheme(theme) {
+            if (theme === "dark" && !document.body.classList.contains("dark")) {
+                document.body.classList.add("dark");
+            }
+            if (theme === "bright") {
+                document.body.classList.remove("dark");
+            }
+
+            const event = new CustomEvent('themeChange');
+            window.dispatchEvent(event);
+        }
+
+
+        // FONT SIZE
+
+        fontSizeSelect.onchange = (e) => {
+            const value = e.target.value;
+            changeFontSize(value, false);
+            saveSettings();
+        };
+
+        function changeFontSize(value, disableAnimation) {
+            if (disableAnimation === true) {
+                document.documentElement.classList.add('no-transition');
+            }
+            
+            document.documentElement.style.fontSize = value;
+
+            if (disableAnimation === true) {
+                requestAnimationFrame(() => {
+                    document.documentElement.classList.remove('no-transition');
+                });
+            }
+
+            const event = new CustomEvent('fontsizechange', { detail: { fontSize: value } });
+            window.dispatchEvent(event);
+        }
+    });
+
+</script>
+<script>
+
+    import "../scripts/langSwitchScroller.js";
+    import "../scripts/main.js";
+    import "../scripts/buttons.js";
+    import "../scripts/horizontalScrolling.js"; 
+    
+</script>

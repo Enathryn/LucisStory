@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Sky",
+        "de": "Lucis Suche - Addendum - Sky"
+    },
+    "Keywords": {
+        "en": ["Sky", "Manda Lee", "Luci", "Lara", "Ronin", "Labrador", "Friendship", "Gratitude", "Foster Families", "Foster Child", "Childhood Trauma", "Neglect", "Violence", "Rejection", "Homelessness", "Life on the Streets", "Struggle for Survival", "Oregon", "Corvallis", "Canada", "Veterinary Medicine", "University Studies", "Scholarship", "Lost Dreams", "New Beginning", "Scars", "Piercings", "Tattoos", "Alternative Lifestyle", "Rebellion", "Social Criticism", "Justice", "Empathy", "Helping Others", "Selflessness", "Loneliness", "Hope", "Resilience", "Faith", "Video Diary", "Music", "Guitar", "Home", "Identity", "Courage", "Humanity"],
+        "de": ["Sky", "Manda Lee", "Luci", "Lara", "Ronin", "Labrador", "Freundschaft", "Dankbarkeit", "Pflegefamilien", "Heimkind", "Kindheitstrauma", "Vernachlässigung", "Gewalt", "Ablehnung", "Obdachlosigkeit", "Leben auf der Straße", "Überlebenskampf", "Oregon", "Corvallis", "Kanada", "Tiermedizin", "Studium", "Stipendium", "Verlorene Träume", "Neuanfang", "Narben", "Piercings", "Tätowierungen", "Alternativer Lebensstil", "Rebellion", "Sozialkritik", "Gerechtigkeit", "Empathie", "Hilfsbereitschaft", "Selbstlosigkeit", "Einsamkeit", "Hoffnung", "Resilienz", "Glaube", "Videotagebuch", "Musik", "Gitarre", "Heimat", "Identität", "Mut", "Menschlichkeit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Sky, as well as little Ronin, and discover why she means so much to her, why she ultimately became a light in her life, even though Luci spent a long time believing that she was chasing nothing more than a phantom.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Sky, aber auch dem kleinen Ronin, und erfahre, warum sie ihr so wichtig ist, sie ihr am Ende sogar ein Licht war, obwohl Luci lange glaubte, nur einem Phantom hinterherzujagen."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Manda Lee",
+            "description": "Sky found her way back to Oregon at Lara’s side, and in doing so into Luci’s life as well. In time, she enriched it greatly, even as she struggled to come to terms with the sometimes traumatic experiences that had marked her childhood and adolescence."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Manda Lee",
+            "description": "Sky fand ihren Weg an Laras Seite zurück nach Oregon und damit auch in Lucis Leben, das sie später sehr bereichert hat, während sie versuchte, mit den teils traumatischen Erfahrungen in ihrer Kindheit und Jugend zurechtzukommen."
+        }
+    }
+}

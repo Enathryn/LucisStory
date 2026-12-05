@@ -1,0 +1,37 @@
+{
+    "Data": [
+        {
+            "styles": [
+                "titleHeading",
+                "center"
+            ],
+            "de": "Lucis Geschichte"
+        },
+        {
+            "styles": [
+                "titleSubHeading",
+                "center"
+            ],
+            "de": "Eine literarische Reise"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Begleite Luci auf ihrer Reise und erlebe ihre Geschichten vollständig, kostenlos und online. Zur Zeit ist das vor allem "
+        },
+        {
+            "styles": [
+                "chapterHeading",
+                "center"
+            ],
+            "de": "Luci und die Suche nach der Wirklichkeit"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "ein vierteiliger, introspektiver psychologischer Gegenwartsroman mit Coming-of-Age-, philosophischen und fantastischen Elementen. Die Geschichte begleitet Luci auf ihrer Suche nach Zugehörigkeit, Identität, Liebe und der Bedeutung von Wirklichkeit – und erzählt dabei unter anderem von Einsamkeit, psychischer Gesundheit, Verlust und gesellschaftlicher Ausgrenzung, aber auch Kunst, Träumen und Selbstfindung."
+        }
+    ]
+}

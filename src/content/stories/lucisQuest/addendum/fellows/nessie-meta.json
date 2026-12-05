@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Nessie",
+        "de": "Lucis Suche - Addendum - Nessie"
+    },
+    "Keywords": {
+        "en": ["Nessie", "Animal Shelter", "German Shepherd", "Labrador Mix", "Dog Adoption", "Responsibility", "Empathy", "Love for Animals", "Humanity", "Indifference", "Abandoned", "Lost Souls", "Animal Welfare", "Friendship", "Trust", "Care", "Disability", "Special Needs", "Nature", "Forest Walks", "River", "Loyalty", "Compassion", "Social Criticism", "Philosophical Reflections", "Second Chance", "Connection", "Animal Well-Being", "Sense of Responsibility", "Personal Memories", "Heart Dog"],
+        "de": ["Nessie", "Tierheim", "Schäferhündin", "Labrador-Mischling", "Hundeadoption", "Verantwortung", "Empathie", "Tierliebe", "Menschlichkeit", "Gleichgültigkeit", "Ausgesetzt", "Verlorene Seelen", "Tierschutz", "Freundschaft", "Vertrauen", "Fürsorge", "Behinderung", "Besondere Bedürfnisse", "Natur", "Waldspaziergänge", "Fluss", "Loyalität", "Mitgefühl", "Gesellschaftskritik", "Philosophische Gedanken",  "Zweite Chance", "Verbundenheit", "Tierwohl", "Verantwortungsbewusstsein", "Persönliche Erinnerungen", "Herzenshund"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Nessie, an energetic doggy in whom she immediately recognized herself, for Nessie, too, was different from the other dogs and had therefore always been kept at a distance.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Nessie, einer aufgeweckten Hündin, in der sie sich gleich wiedererkannte, war doch auch Nessie anders als die anderen Hunde und deshalb stets gemieden worden."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Nessie",
+            "description": "To most people, Nessie was simply one of many unfortunate animals at the Cascadia Bay shelter. To Luci, however, the young dog was always a friend. She would have loved to give her a better life, but instead cared for her as best she could with the means she had."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Nessie",
+            "description": "Nessie mag für die meisten nur ein eines von vielen armen Wesen im Tierheim von Cascadia gewesen sein. Für Luci war das noch recht junge Hündchen stets eine Freundin, der sie gern ein besseres Leben geschenkt hätte, um die sie sich jedoch kümmerte, so gut ihr das möglich war."
+        }
+    }
+}

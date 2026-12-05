@@ -1,0 +1,238 @@
+:root {
+    font-size: 16px;
+
+    --transitionTime: 0.6s;
+
+    --vLargeFontSize: 2.5rem;
+    --largeFontSize: 2rem;
+    --mediumFontSize: 1.5rem;
+    --normalFontSize: 1rem;
+    --smallFontSize: 0.8rem;
+
+    --barHeight: 30px;
+    --borderRadius: 3px;
+
+    --greenHighlighting: #16b91e;
+    --darkGray: #293133;
+    --lightGray: #EAECEE;
+    --normalText: #ABABAB;
+    --backChoice: #ea0a0a;
+    --turquoise: #20B2AA;
+    --darkBlue: #217BC7;
+    --lightBlue: #87CEEB;
+    --darkRed: #C92A2A;
+    --lightRed: #FF6B6B;
+}
+
+* {
+    transition: color var(--transitionTime), background-color var(--transitionTime), transform var(--transitionTime), font-size var(--transitionTime);
+}
+
+
+html.no-transition, html.no-transition * {
+    transition: none !important;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    background: white;
+    background-image: url("/assets/images/BG\(bright\).jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: bottom center;
+    background-size: cover;
+    overflow: hidden;
+    font-family: 'Garamond';
+    font-size: var(--font-size);
+    font-weight: normal;
+    color: black;
+    -webkit-hyphens: auto;
+    -ms-hyphens: auto;
+    hyphens: none;
+    text-align: justify;
+    box-sizing: border-box;
+}
+
+body.dark {
+    background: black;
+    background-image: url("/assets/images/BG\(dark\).jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: bottom center;
+    background-size: cover;
+    color: white;
+}
+
+#nav-menu li a {
+    all: unset;
+}
+
+a:not(#storyInfoLink), a:visited:not(#storyInfoLink) {
+    color: var(--darkBlue);
+    text-decoration: none;
+}
+
+.dark a:not(#storyInfoLink), .dark a:visited:not(#storyInfoLink) {
+    color: var(--lightBlue);
+}
+
+.storyLinkOption {
+    cursor: pointer;
+}
+
+:not(.pageBottomLink) + .greyLine {
+    margin-top: 50px;
+}
+
+.pageBottomLink {
+    text-align: center;
+    line-height: 75%;
+}
+
+.pageBottomLink a {
+    padding: 3px 10px 3px 10px;
+}
+
+.pageBottomLink a:hover {
+    border-radius: var(--borderRadius);
+    background-color: var(--darkBlue);
+    color: white !important;
+}
+
+.dark .pageBottomLink a:hover {
+    background-color: var(--lightBlue);
+    color: black !important;
+}
+
+.backLink a, .backLink a:visited {
+    color: var(--darkRed) !important;
+}
+
+.dark .backLink a, .dark .backLink a:visited {
+    color: var(--lightRed)  !important;
+}
+
+.backLink a:hover {
+    background-color: var(--darkRed);
+    color: white !important;
+}
+
+.dark .backLink a:hover {
+    background-color: var(--lightRed);
+    color: black !important;
+}
+
+p {
+    border-radius: var(--borderRadius);
+}
+
+p:has(.chapterImage) {
+    width: 100%;
+}
+
+.normalText {
+    text-align: left;
+    font-family: 'Garamond';
+    color: var(--normalText);
+}
+
+.hint {
+    display: block;
+    background-color: var(--darkGray);
+    text-align: center;
+    padding: 10px 25px 10px 25px;
+}
+
+.divider {
+    font-family: 'Garamond';
+    color: var(--normalText);
+    text-align: center;
+    letter-spacing: 10%;
+}
+
+
+
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    max-height: 600px;
+}
+
+nav {
+    margin: 0 0;
+    padding: 0;
+}
+
+ul {
+    list-style-type: none;
+    text-align: left;
+    padding: 0;
+}
+
+li {
+    list-style-type: none;
+    text-align: left;
+    padding: 0;
+}
+
+div {
+    overflow: hidden;
+    white-space: nowarp;
+}
+
+.center {
+    text-align: center;
+}
+
+.left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
+
+
+
+.pageInfo {
+    margin-bottom: 0;
+    font-size: var(--smallFontSize);
+    font-family: 'Garamond';
+    color: var(--normalText);
+}
+
+.horizontalScrolling {
+    display: inline-block;
+    padding: 0 15px;
+    white-space: nowrap;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.scrolling {
+    animation: scroll-left var(--scroll-duration, 15s) linear 5s forwards;
+    animation-play-state: running;
+}
+
+@keyframes scroll-left {
+    to {
+        transform: translateX(var(--scroll-distance, -100%));
+    }
+}
+
+.horizontalScrolling:hover {
+    animation-play-state: paused;
+}
+
+.fade-out {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.fadeable {
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}

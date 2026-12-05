@@ -1,0 +1,34 @@
+---
+
+import ChapterReader from "../../../../components/contentReader.astro";
+import PageInfo from "../../../../components/pageInfo.astro";
+import Data from "../../../../content/about/lucisQuest/myIntention-de.json";
+import MetaData from "../../../../content/about/lucisQuest/myIntention-meta.json";
+import { navPathRootDe } from "../../../../scripts/navigationRoot";
+import { countWords } from "../../../../scripts/wordCount.ts"; 
+
+const language = "de";
+const filePath = new URL("../../../../content/about/lucisQuest/myIntention-de.json", import.meta.url);
+const computedWordCount = countWords(Data.Data, language);
+const siteDescription = MetaData.SiteDescription.de;
+const title = MetaData.Title.de;
+
+---
+
+<ChapterReader 
+  contentID="about_myIntention"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootDe + " > Projekt-Hintergrund > Luci und die Suche nach der Wirklichkeit > Meine Intention"}
+  language={language}
+  paragraphs={Data.Data}
+  kind="about"
+>
+
+<p class="pageBottomLink backLink"><a href="/de/about/lucisQuest/" lang={language}>
+  Zur Übersicht zurückkehren.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={0}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

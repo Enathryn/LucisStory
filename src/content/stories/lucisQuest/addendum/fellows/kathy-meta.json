@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Kathy",
+        "de": "Lucis Suche - Addendum - Kathy"
+    },
+    "Keywords": {
+        "en": ["Kathy", "Friendship", "Trust", "Acceptance", "Loneliness", "Connection", "School Years", "Chinook", "Compassion", "Kindness", "Open-Mindedness", "Second Chance", "Understanding", "Personal Growth", "Violin", "Music", "Faith", "Responsibility", "Family", "Siblings", "Loss", "Coming of Age", "Selflessness", "Hope", "Longing", "Courage", "Support", "Deep Pain", "Inner Strength", "Kindness", "Sincerity", "Humility", "Loyalty", "Sense of Security", "Humanity"],
+        "de": ["Kathy", "Freundschaft", "Vertrauen", "Akzeptanz", "Einsamkeit", "Verbundenheit", "Schulzeit", "Chinook", "Mitgefühl", "Herzensgüte", "Vorurteilsfreiheit", "Zweite Chance", "Verständnis", "Persönliches Wachstum", "Geige", "Musik", "Glaube", "Verantwortung", "Familie", "Geschwister", "Verlust", "Erwachsenwerden", "Selbstlosigkeit", "Hoffnung", "Sehnsucht", "Mut", "Unterstützung", "Tiefer Schmerz", "Innere Stärke", "Freundlichkeit", "Aufrichtigkeit", "Bescheidenheit", "Loyalität", "Geborgenheit", "Menschlichkeit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Kathy, the light that guided her through the darkness and stood selflessly by her side in her darkest hour, even while carrying so many responsibilities of her own far beyond school.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Kathy, die Luci ein Licht war und ihr in ihrer dunkelsten Stunde selbstlos zur Seite stand, obwohl sie selbst noch neben der Schule so viel Verantwortung trug."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Kathryn Villars",
+            "description": "After a difficult and often deeply oppressive childhood, Kathy soon found herself alone in caring for her two younger brothers, to whom she devoted herself tirelessly alongside the demands of school and work. Although others often placed unnecessary obstacles in her path, she never lost her optimism or her kindness. Through perseverance, compassion, and quiet determination, she became a guiding light and a source of great strength for Luci as well."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Kathryn Villars",
+            "description": "Nach einer schweren, oft sehr bedrückenden Kindheit fand sich Kathy schnell allein mit ihren beiden jüngeren Brüdern, um die sie sich neben Schule und Arbeit stets aufopferungsvoll kümmerte. Obwohl man ihr oft unnötig viele Steine in den Weg legte, blieb sie immer zuversichtlich und freundlich, während sie am Ende sogar auch Luci ein Licht und große Unterstützung war."
+        }
+    }
+}

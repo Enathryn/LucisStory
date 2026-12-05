@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 11: In Flux",
+        "de": "Lucis Suche - Akt 4 - Kapitel 11: Im Wandel"
+    },
+    "Keywords": {
+        "en": ["In Transition", "Luci", "Ashley Finley", "Kristine Thornton", "Kathy", "Mimi", "Mr. Thornton", "Lake Adeline", "Enchanted Dreams", "CCO", "Bitterroot Academy", "GED", "Therapy", "Self-Doubt", "Personal Growth", "Democracy", "Misinformation", "Media Criticism", "Social Engagement", "Cascadia Beacon", "Vivid Opportunities Campus", "Coming of Age", "Friendship", "Memories", "Self-Efficacy", "Home", "Change", "Art", "Hope", "Cascadia Bay"],
+        "de": ["Im Wandel", "Luci", "Ashley Finley", "Kristine Thornton", "Kathy", "Mimi", "Mr. Thornton", "Lake Adeline", "Enchanted Dreams", "CCO", "Bitterroot Academy", "GED", "Therapie", "Selbstzweifel", "Persönlichkeitsentwicklung", "Demokratie", "Falschinformationen", "Medienkritik", "Soziales Engagement", "Cascadia Beacon", "Vivid Opportunities Campus", "Coming of Age", "Freundschaft", "Erinnerungen", "Selbstwirksamkeit", "Heimat", "Veränderung", "Kunst", "Hoffnung", "Cascadia Bay"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while on her search for hope and a comforting sense of familiarity, but also for answers she would rather never have to hear.",
+        "de": "Begleite Luci ein kleines Stück auf ihrer Suche nach Hoffnung und einer wohligen Vertrautheit, aber auch Antworten, die sie gar nicht hören will."
+    },
+    "Characters": ["ashley", "dakota", "esther", "kathy", "kristine", "liv", "luci", "missWilliams", "misterThornton", "sky"],
+    "Places": ["ashleysPlace", "bitterroot", "cascadiaBay", "cco", "enchantedDreams", "harbor", "larasOldHome", "rvPark"]
+}

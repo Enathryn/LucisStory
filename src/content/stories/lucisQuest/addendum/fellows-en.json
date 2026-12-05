@@ -1,0 +1,18 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "en": "Addendum: Luci’s Fellows and Other Beings"
+        },
+        {
+            "styles":[
+                "normalText"
+            ],
+            "en": "Which of the entries listed below would you like to take a closer look at?"
+        }
+    ]
+}

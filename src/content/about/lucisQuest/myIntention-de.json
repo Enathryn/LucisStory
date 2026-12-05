@@ -1,0 +1,31 @@
+{
+    "lang": "de",
+    "type": "About",
+    "identifier": "myIntention",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Meine Intention"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Als ich den letzten Absatz in Lucis Geschichte geschrieben hatte, hatte sie für mich ihre Aufgabe gänzlich erfüllt. Sie, die Geschichte und Luci gleichermaßen, hatten mir einige Jahre die Möglichkeit gegeben, Teil von etwas zu sein. Mehr habe ich mir während des Schreibens nicht gewünscht."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Auch wenn ich diese Idee unterbewusst sicher von Anfang an verfolgt habe, habe ich am Ende doch lange mit mir gehadert. Dass ich mich letztlich doch dazu entschlossen habe, Lucis Geschichte öffentlich zugänglich zu machen, obwohl mir klar ist, dass sie nicht jedem gefallen wird, liegt daran, dass ich die Hoffnung hege, dass einige andere etwas Ähnliches in ihr finden. Dass sie für sie beim Lesen ist, was sie für mich beim Schreiben war. Dass sie ein Freund ist für all die, die gerade einen gebrauchen können, vielleicht aber auch nur eine Ablenkung. Ich würde ihnen gern etwas geben, an dem sie sich festhalten können. Das ihnen ein Licht ist."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Letztlich hoffe ich aber sicher auch, dass Lucis Geschichte noch etwas mehr Bedeutung erfahren wird, indem andere Bedeutung in ihr finden."
+        }
+    ]
+}

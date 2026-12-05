@@ -1,0 +1,37 @@
+{
+    "Data": [
+        {
+            "styles": [
+                "titleHeading",
+                "center"
+            ],
+            "en": "Luci’s Story"
+        },
+        {
+            "styles": [
+                "titleSubHeading",
+                "center"
+            ],
+            "en": "A Literary Journey"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Join Luci on her journey and experience her stories in full, online, and free of charge. For now, the story centers on one work:"
+        },
+        {
+            "styles": [
+                "chapterHeading",
+                "center"
+            ],
+            "en": "Luci’s Quest for Reality"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "The work is a four-part, introspective psychological novel set in the present day, with coming-of-age, philosophical, and fantastical elements. It follows Luci in her search for belonging, identity, love, and the meaning of reality. Along the way, it explores loneliness, mental health, loss, and social exclusion, alongside art, dreams, and self-discovery."
+        }
+    ]
+}

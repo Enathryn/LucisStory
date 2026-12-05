@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Ms. Wilkerson",
+        "de": "Lucis Suche - Addendum - Ms. Wilkerson"
+    },
+    "Keywords": {
+        "en": ["Ms. Wilkerson", "Physician", "Hospital", "Medical Care", "Patient", "Luci", "Trust", "Kindness", "Professionalism", "Health", "Blood Test Results", "Illness", "Understanding", "Empathy", "Hospital Visits", "Healing", "Doctor-Patient Relationship", "Safety", "Well-Being", "Personal Perspective"],
+        "de": ["Ms. Wilkerson", "Ärztin", "Krankenhaus", "medizinische Betreuung", "Patientin", "Luci", "Vertrauen", "Freundlichkeit", "Professionalität", "Gesundheit", "Blutwerte", "Krankheit", "Verständnis", "Empathie", "Krankenhausbesuche", "Heilung", "Arzt-Patient-Beziehung", "Sicherheit", "Wohlbefinden", "persönliche Wahrnehmung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Ms. Wilkerson, who stood by her at Cascadia Bay Hospital while she was taking the medication that was supposed to make everything better.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Ms. Wilkerson, die ihr am Krankenhaus von Cascadia Bay beistand, während sie das Medikament nahm, das doch eigentlich alles besser machen sollte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Sarah Wilkerson",
+            "description": "For Luci, Ms. Wilkerson was never more than a relatively young and evidently very dedicated physician at Cascadia Bay’s regional hospital. Yet despite the institution’s ever-present clinical atmosphere and the sense of unease that often came with it, she showed Luci that it is possible to remain true to oneself and one’s calling even within a profit-driven healthcare system. More than that, she demonstrated that it is often the smallest gestures that make patients feel genuinely cared for, and perhaps even help them find their way back to health a little sooner."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Sarah Wilkerson",
+            "description": "Für Luci war Ms. Wilkerson nie mehr als eine eher junge und offenbar sehr engagierte Ärztin am überregional arbeitenden Krankenhaus von Cascadia Bay. Trotz der immer etwas bedrückenden und klinischen Atmosphäre zeigte sie Luci vor allem, dass man sich und seiner Berufung selbst in einem gewinnorientierten Gesundheitssystem treu bleiben kann und es oft die kleinen Dinge sind, die dafür sorgen, dass sich Patienten gut behandelt fühlen und dann bestimmt auch schnell wieder gesund werden."
+        }
+    }
+}

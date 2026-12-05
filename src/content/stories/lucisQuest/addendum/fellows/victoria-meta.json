@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Victoria",
+        "de": "Lucis Suche - Addendum - Victoria"
+    },
+    "Keywords": {
+        "en": ["Victoria", "Stanley Hall Asylum", "Psychiatric Hospital", "Patient", "Unpredictable", "Hurtful", "Self-Centered", "Aggressive", "Intrusive", "Extroverted", "Insecurity", "Bullying", "Rumors", "Manipulation", "Tris", "Loneliness", "Lack of Visitors", "Compassion", "Greg", "Care", "Emotional Support", "Abandonment", "Character Study", "Understanding", "Forgiveness", "Personal Growth", "Humanity", "Sadness", "Gratitude",  "Past"],
+        "de": ["Victoria", "Stanley Hall Asylum", "Psychiatrische Klinik", "Patientin", "unberechenbar", "verletzend", "selbstverliebt", "aggressiv", "aufdringlich", "extrovertiert", "Unsicherheit", "Mobbing", "Gerüchte", "Manipulation", "Tris", "Einsamkeit", "fehlende Besuche", "Mitgefühl", "Greg", "Pflege", "emotionale Fürsorge", "Verlassenheit", "Charakterstudie", "Verständnis", "Vergebung", "persönliche Entwicklung", "Menschlichkeit", "Traurigkeit", "Dankbarkeit", "Vergangenheit"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Victoria and discover, above all, that there are times when it is wiser not to judge people solely by their actions, and not to take oneself quite so seriously.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Victoria und erfahre vor allem, dass es manchmal von Vorteil sein kann, Menschen nicht an ihren Taten zu messen und sich selbst nicht so wichtig zu nehmen."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Victoria Gray",
+            "description": "Victoria was only a brief part of Luci’s life. During that time, her own demons made it impossible for her to treat Luci with kindness or understanding. Even so, Luci never came to resent her."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Victoria Gray",
+            "description": "Victoria begleitete Luci nur kurz. Während dieser Zeit machten es ihr ihre eigenen Dämonen unmöglich, ihr freundlich und friedfertig gegenüberzutreten. Dennoch hegte Luci nie ein Gräuel gegen sie."
+        }
+    }
+}

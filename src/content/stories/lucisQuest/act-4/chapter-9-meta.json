@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 9: Milestones",
+        "de": "Lucis Suche - Akt 4 - Kapitel 9: Meilensteine"
+    },
+    "Keywords": {
+        "en": ["Milestones", "Luci", "Kathy", "Kristine Thornton", "Liv", "Mimi", "Ms. Williams", "Lara", "Sky", "Dakota", "GED", "High School Diploma", "Bitterroot College", "Chinook High School", "Art", "Comic Exhibition", "Zeitgeist Exhibition", "Scholarship", "Friendship", "Self-Discovery", "Growing Up", "Mental Health", "Hope", "New Beginnings", "Artistic Growth", "Education", "Future", "Cascadia Bay", "Coming of Age", "Memories", "Diary"],
+        "de": ["Meilensteine", "Luci", "Kathy", "Kristine Thornton", "Liv", "Mimi", "Ms. Williams", "Lara", "Sky", "Dakota", "GED", "Schulabschluss", "Bitterroot College", "Chinook High School", "Kunst", "Comic-Ausstellung", "Zeitgeist-Ausstellung", "Stipendium", "Freundschaft", "Selbstfindung", "Erwachsenwerden", "Mentale Gesundheit", "Hoffnung", "Neuanfang", "Künstlerische Entwicklung", "Bildung", "Zukunft", "Cascadia Bay", "Coming of Age", "Erinnerungen", "Tagebuch"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she is finally rewarded for her courage, for the hard work of the past few weeks, and perhaps even for a certain streak of stubborn defiance.",
+        "de": "Begleite Luci ein kleines Stück, während sie endlich belohnt wird für ihren Mut, die viele Arbeit der vergangenen Wochen und vielleicht auch einen gewissen Trotz."
+    },
+    "Characters": ["dakota", "principalBoyd", "frank", "kathy", "kristine", "lara2", "liv", "luci", "mary", "mimi", "missWilliams", "missesCole", "misterThornton", "sky", "tris"],
+    "Places": ["bitterroot", "dormAtBitterroot", "cco", "chinook", "enchantedDreams"]
+}

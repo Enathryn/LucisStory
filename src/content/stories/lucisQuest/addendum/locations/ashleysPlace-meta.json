@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Ashley's little Refuge",
+        "de": "Lucis Suche - Addendum - Ashleys kleines Refugium"
+    },
+    "Keywords": {
+        "en": ["Ashley", "Sanctuary", "Peckinpah Road", "Therapy Practice", "Childhood Memory", "Sense of Security", "Familiar Place", "Fairy-Tale Garden", "Natural Paradise", "Flowers", "Butterflies", "Squirrels", "Wooden House", "Enchanted Atmosphere", "Patients", "Therapy Room", "Healing", "Trust", "Safety", "Return", "Stability", "Change", "Nostalgia", "Luci", "Childhood", "Emotional Strength", "Well-Being", "Refuge", "Familiarity", "Lara"],
+        "de": ["Ashley", "Refugium", "Peckinpah Road", "Therapiepraxis", "Kindheitserinnerung", "Geborgenheit", "Vertrauter Ort", "Märchenhafter Garten", "Naturparadies", "Blumen", "Schmetterlinge", "Eichhörnchen", "Holzhaus", "Verwunschene Atmosphäre", "Patienten", "Therapieraum", "Heilung", "Vertrauen", "Sicherheit", "Rückkehr", "Beständigkeit", "Veränderung", "Nostalgie", "Luci", "Kindheit", "Emotionale Stärke", "Wohlbefinden", "Zuflucht", "Vertrautheit", "Lara"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts about this dreamy little cottage, where Ashley not only lives, but also does her best to help those in need.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu diesem verträumten kleinen Häuschen, in dem Ashley nicht nur lebt, sondern auch versucht, den Menschen zu helfen."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "Ashley's little Refuge",
+            "description": "An unassuming house at 35 Peckinpah Road in Cascadia Bay, where Ashley lives and offers psychotherapeutic support to people, including Luci."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Ashleys kleines Refugium",
+            "description": "Ein unscheinbares Haus in der Peckinpah Road 35 in Cascadia Bay, in dem Ashley lebt und Menschen wie auch Luci psychotherapeutische Hilfe anbietet."
+        }
+    }
+}

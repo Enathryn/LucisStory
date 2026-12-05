@@ -1,0 +1,102 @@
+---
+
+import ChapterReader from "../../../../components/contentReader.astro";
+import PageInfo from "../../../../components/pageInfo.astro";
+import Data from "../../../../content/stories/lucisQuest/act-2-en.json";
+import MetaData from "../../../../content/stories/lucisQuest/act-2-meta.json";
+import { navPathRootEn } from "../../../../scripts/navigationRoot";
+import { countWords } from "../../../../scripts/wordCount.ts"; 
+import { countWordsOverMultiChapters } from "../../../../scripts/wordCount.ts"; 
+import { getFellows } from "../../../../scripts/addendumGatherer.ts"; 
+import { getPlaces } from "../../../../scripts/addendumGatherer.ts"; 
+import { getStoryHeading } from "../../../../scripts/headingGatherer.ts";
+import { getStoryTitle } from "../../../../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../../../../scripts/headingGatherer.ts";
+
+const language = "en";
+const filePath = new URL("../../../../content/stories/lucisQuest/act-2-en.json", import.meta.url);
+const chapterFiles = import.meta.glob('../../../../content/stories/lucisQuest/act-2/**/*.json', { eager: true });
+const computedWordCount = countWords(Data.Data, language);
+const computedWordCountChildren = countWordsOverMultiChapters(chapterFiles, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+const keywords = MetaData.Keywords.en;
+const characters = getFellows(MetaData.Characters, language);
+const places = getPlaces(MetaData.Places, language);
+const navHeading = getOtherHeading("LucisStory", language);
+const storyTitle = getStoryTitle(Data.novel, language);
+const actHeading = getStoryHeading(Data.novel, Data.act, -1, language);
+
+---
+
+<ChapterReader 
+  contentID="luci_A2"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn + " > " + navHeading + " > " + storyTitle + " > " + actHeading}
+  language={language}
+  paragraphs={Data.Data}
+  kind="story"
+  schemaProps={{
+    position: "Act 2",
+    keywords: keywords,
+    character: characters,
+    contentLocation: places,
+    description: siteDescription,
+    wordCount: computedWordCount
+}}
+> 
+
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-1/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 1, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-2/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 2, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-3/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 3, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-4/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 4, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-5/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 5, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-6/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 6, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-7/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 7, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-8/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 8, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-9/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 9, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-10/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 10, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-11/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 11, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-12/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 12, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-13/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 13, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-14/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 14, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-2/chapter-15/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 15, language)}
+</a></p>
+
+<p class="pageBottomLink backLink"><a href="/en/stories/lucisQuest/" lang={language}>
+    Return to the act overview.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={computedWordCountChildren}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

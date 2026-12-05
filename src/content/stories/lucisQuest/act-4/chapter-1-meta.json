@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 1: A World Turned Upside Down",
+        "de": "Lucis Suche - Akt 4 - Kapitel 1: Verkehrte Welt"
+    },
+    "Keywords": {
+        "en": ["Upside-Down World", "Luci", "Lara", "Fiona", "Ashley Finley", "Cascadia Bay", "Memories", "Forgetting", "Diary", "Grief", "Identity", "Family Secret", "Sister", "Loss", "Therapy", "Healing", "Self-Discovery", "Enchanted Dreams", "Kristine", "Kathy", "Mount Hood", "Ramona Falls", "Coming of Age", "Mental Health", "Past", "Comic Art", "Exhibition", "New Beginnings", "Growing Up", "Secrets"],
+        "de": ["Verkehrte Welt", "Luci", "Lara", "Fiona", "Ashley Finley", "Cascadia Bay", "Erinnerungen", "Vergessen", "Tagebuch", "Trauer", "Identität", "Familiengeheimnis", "Schwester", "Verlust", "Therapie", "Heilung", "Selbstfindung", "Enchanted Dreams", "Kristine", "Kathy", "Mt. Hood", "Ramona Falls", "Coming of Age", "Psychische Gesundheit", "Vergangenheit", "Comickunst", "Ausstellung", "Neuanfang", "Erwachsenwerden", "Geheimnisse"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she struggles to understand that she may never truly have been alone, even though, all at once, she finds herself feeling lonelier than ever before.",
+        "de": "Begleite Luci ein kleines Stück, während sie zu begreifen versucht, dass sie offenbar nie wirklich allein gewesen ist, obwohl sie sich plötzlich noch einsamer fühlt als jemals zuvor."
+    },
+    "Characters": ["ashley", "dakota", "fiona", "frank", "kathy", "kristine", "lara2", "liv", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "mary", "missWilkerson", "misterThornton", "sky", "timothy"],
+    "Places": ["cascadiaBay", "enchantedDreams", "larasOldHome", "lucisParentsHouse", "lucisHome", "nerdCulture"]
+}

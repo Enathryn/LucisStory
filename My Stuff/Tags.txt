@@ -1,0 +1,27 @@
+actHeading
+chapterHeading
+establisher
+text
+<br>
+<u>
+</u>
+[t]
+[/t]
+
+message
+[nho][/nho][no][/no]
+[nhr][/nhr][nr][/nr]
+
+
+divider
+• • • ✦ • • •
+
+Füge die englische Übersetzung hinzu. Benutze amerikanisches Englisch and behalte die Tonalität und sprachlichen Eigenheiten der einzelnen Protagonisten, vor allem jedoch der Erzählerin Luci, sowie die generelle Stimmung bei.
+Übernimm außerdem html-Tags <...> und meine eigenen Tags [...].
+
+\s*"en":\s*"(?:[^"\\]|\\.)*",?\r?
+\s*"de":\s*"(?:[^"\\]|\\.)*",?\r?
+("en"\s*:\s*"([^"\\]|\\.)*")\s*,    $1
+
+-en
+-de

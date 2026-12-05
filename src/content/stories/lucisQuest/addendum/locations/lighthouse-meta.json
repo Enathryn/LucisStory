@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - The Lighthouse",
+        "de": "Lucis Suche - Addendum - Der Leuchtturm"
+    },
+    "Keywords": {
+        "en": ["Lighthouse", "Cascadia", "Cliff", "Memories", "Lara", "Friendship", "Home", "The Past", "Nostalgia", "Decay", "Guidance", "Sense of Security", "Loneliness", "Loss", "Childhood", "Nature", "Forest", "Cascadia Bay", "Seattle", "Longing", "Retreat", "Hope", "Peace", "Homecoming", "Light", "Direction", "Identity", "Dreams", "Connection", "Emotional Refuge"],
+        "de": ["Leuchtturm", "Cascadia", "Klippe", "Erinnerungen", "Lara", "Freundschaft", "Heimat", "Vergangenheit", "Nostalgie", "Verfall", "Orientierung", "Geborgenheit", "Einsamkeit", "Verlust", "Kindheit", "Natur", "Wald", "Cascadia Bay", "Seattle", "Sehnsucht", "Rückzugsort", "Hoffnung", "Ruhe", "Zuhause", "Licht", "Führung", "Identität", "Träume", "Verbundenheit", "Emotionale Zuflucht"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts about the somewhat lonely yet majestic lighthouse of Cascadia Bay, perched high upon its cliff. Though its beacon has long since gone dark, it has always held a quiet sense of comfort for her.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zum ein wenig einsam und doch erhaben auf seiner Klippe thronenden Leuchtturm von Cascadia Bay, dessen Licht lange verloschen ist, der für sie jedoch immer etwas Tröstliches hatte."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "The Lighthouse",
+            "description": "The lighthouse of Cascadia Bay, perched atop its grass-covered cliff, has not guided ships or boats for many years. It was never remarkable, always small and unassuming, and perhaps that is why it gradually slipped into obscurity. Yet there were some, Luci among them, who remained drawn to it until the very end and cherished it not for what it was, but for what it could be. For what it continued to be in their thoughts, long after it had no longer been allowed to serve its purpose."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Der Leuchtturm",
+            "description": "Der auf seiner begrünten Klippe thronende Leuchtturm von Cascadia Bay, der schon lange keinen Schiffen oder Booten mehr den Weg gewiesen hat, war nie etwas Besonderes, immer eher klein und unscheinbar gewesen. Vielleicht geriet er auch deshalb mit der Zeit immer mehr in Vergessenheit. Einige jedoch, so wie Luci, habe sich bis zuletzt zu ihm hingezogen gefühlt und ihn sehr geschätzt für das, was er sein konnte, was er in ihren Gedanken weiter war, obwohl er es schon so lange nicht mehr sein durfte."
+        }
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "lang": "de",
+    "type": "About",
+    "identifier": "aboutMe",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Über mich"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Am Ende der achtziger Jahre geboren, bin ich in Berlin aufgewachsen und hegte von Anfang an eine gewisse Faszination für Geschichten. In ihrer geschriebenen Form habe ich mich nie wirklich tiefgreifend mit ihnen auseinandergesetzt, doch zusammen mit Filmen und Hörspielen, aber auch Videospielen und Comics haben sie mich doch immer begleitet. Sie haben mir etwas gegeben. Sie waren die beste Möglichkeit – zumindest unter den legalen – um der Welt zu entfliehen. Einer Welt, die, während ich älter wurde, zunehmend Gründe zu liefern schien, genau das zu tun."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Schon in meiner Jugend habe ich mit eigenen Texten und kleinen Geschichten experimentiert, das Thema am Ende aber schnell wieder aus den Augen verloren."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Viel später, vor guten zehn Jahren nämlich, habe ich es jedoch noch einmal probiert und bin dann bis heute dabei geblieben. Falls du mehr darüber erfahren möchtest, wie ich schließlich zu Lucis Geschichte gekommen bin, kannst du das <a href=\"/de/about/lucisOrigin/\" lang=\"de\">hier</a> nachlesen."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Das Schreiben – vielmehr aber das Erzählen von Geschichte und Erschaffen von Charakteren sowie Welten – ist für mich nicht bloß ein Hobby, sondern vor allem eine Bewältigungsstrategie. Seit etwa zehn Jahren bestimmt es mein Leben in maßgeblicher Weise."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "So viel von mir."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Um ehrlich zu sein, hatte ich keine Ahnung, was ich hier schreiben soll, hielt es jedoch für obligatorisch. Auch wenn Lucis Geschichte viel von mir enthält, ist es mir doch irgendwie unangenehm, über mich selbst zu schreiben. Dennoch hoffe ich, dass es dir etwas gebracht hat."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Sollte das nicht so sein, vergiss einfach, was du gerade gelesen hat."
+        }    
+    ]
+}

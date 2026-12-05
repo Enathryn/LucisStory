@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mrs. Avena",
+        "de": "Lucis Suche - Addendum - Mrs. Avena"
+    },
+    "Keywords": {
+        "en": ["Mrs. Avena", "School Social Worker", "Chinook High School", "Accepting Help", "Missed Opportunities", "Empathy", "Understanding", "School System", "Student Perspective", "Self-Reflection", "Social Support", "Young Professionals", "Trust", "Isolation", "Counseling", "Personal Responsibility", "Public Perception", "Institutional Critique", "Compassion", "Memories"],
+        "de": ["Mrs. Avena", "Schulsozialarbeiterin", "Chinook High School", "Hilfe annehmen", "verpasste Chancen", "Empathie", "Verständnis", "Schulsystem", "Schülerperspektive", "Selbstreflexion", "soziale Unterstützung", "junge Fachkräfte", "Vertrauen", "Isolation", "Beratung", "persönliche Verantwortung", "Außenwirkung", "institutionelle Kritik", "Mitgefühl", "Erinnerungen"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on the school counselor, Mrs. Avena, and discover, above all, why this kind of help so often fails under the weight of its own limitations.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zur Schulsozialarbeiterin Mrs. Avena und erfahre doch vor allem etwas darüber, warum diese Art Hilfe oft an sich selbst scheitert."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Lisa Avena",
+            "description": "As a school counselor at Chinook High, Mrs. Avena worked tirelessly to support students with their many different needs. Though she often found herself constrained by institutional requirements and, just as often, unable to reach young people who were carrying burdens far heavier than anyone their age should have to bear, she never gave up. With empathy, patience, and determination, she kept trying again and again."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Lisa Avena",
+            "description": "Als Schulsozialarbeiterin an der Chinook High hat Mrs. Avena sehr engagiert versucht, den Schülerinnen und Schülern mit all ihren ganz unterschiedlichen Bedürfnissen zur Seite zu stehen. Obwohl sie nicht selten an institutionellen Vorgaben, oft jedoch auch an den Jugendlichen, die viel zu oft viel zu schwer an ihrem Leben zu tragen hatten, selbst gescheitert ist, hat sie nie aufgegeben und es mit viel Empathie, Geduld und Entschlossenheit wieder und wieder versucht."
+        }
+    }
+}

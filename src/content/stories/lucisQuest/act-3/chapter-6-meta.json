@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 6: Hollow Glow",
+        "de": "Lucis Suche - Akt 3 - Kapitel 6: Hollow Glow"
+    },
+    "Keywords": {
+        "en": ["Hollow Glow", "Luci", "Lara", "Liv", "Kathy Villars", "Konny", "Mimi", "Tris", "Enchanted Dreams", "Lake Adeline", "Art Gallery", "Café", "Friendship", "Self-Doubt", "Art", "Creativity", "Music", "Live Concert", "Coming of Age", "Mental Health", "Social Anxiety", "Belonging", "Community", "Artistic Growth", "Gallery Management", "Culture", "Hope", "New Beginnings", "Cascadia Bay", "Oregon"],
+        "de": ["Hollow Glow", "Luci", "Lara", "Liv", "Kathy Villars", "Konny", "Mimi", "Tris", "Enchanted Dreams", "Lake Adeline", "Kunstgalerie", "Café", "Freundschaft", "Selbstzweifel", "Kunst", "Kreativität", "Musik", "Livekonzert", "Coming of Age", "Psychische Gesundheit", "Soziale Ängste", "Zugehörigkeit", "Gemeinschaft", "Künstlerische Entwicklung", "Galeriebetrieb", "Kultur", "Hoffnung", "Neuanfang", "Cascadia Bay", "Oregon"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she draws closer than ever to her dream, finds the courage to let herself dream again, and—most of all—experiences the community she’s longed for.",
+        "de": "Begleite Luci ein kleines Stück an einen Ort, an dem sie ihrem Traum schon ganz nah ist, sich traut, ihn wieder zuzulassen, und doch vor allem eine Gemeinschaft erlebt, nach der sie sich so lange gesehnt hat."
+    },
+    "Characters": ["joshua", "konny", "kristine", "lara2", "liv", "luci", "mia", "mimi", "missesCole", "misterThornton", "tris"],
+    "Places": ["bitterroot", "enchantedDreams", "lucisHome"]
+}

@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1 - Chapter 6: Flight",
+        "de": "Lucis Suche - Akt 1 - Kapitel 6: Flucht"
+    },
+    "Keywords": {
+        "en": ["Cascadia Bay", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Escape", "Memories", "Loneliness", "Friendship", "Melancholy", "Self-Doubt", "Grief", "Coming of Age", "Drawing", "Comics", "Bitterroot Academy", "Cedar Street", "Past", "Identity", "Isolation", "Alcohol", "Loss", "Longing", "New Cascadia"],
+        "de": ["Cascadia Bay", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Flucht", "Erinnerungen", "Einsamkeit", "Freundschaft", "Melancholie", "Selbstzweifel", "Trauer", "Coming of Age", "Zeichnen", "Comics", "Bitterroot Academy", "Cedar Street", "Vergangenheit", "Identität", "Isolation", "Alkohol", "Verlust", "Sehnsucht", "New Cascadia"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and escape with her to the one place that is still capable of offering her comfort, even as it quietly falls into decay and carries little more than the echo of happier days.",
+        "de": "Begleite Luci ein kleines Stück und flieh mit ihr an den einen Ort, der ihr noch Trost zu spenden vermag, während er doch leise verfällt und nur noch das Echo von schöneren Zeiten trägt."
+    },
+    "Characters": ["dakota", "joshua", "lara", "luci", "sky"],
+    "Places": ["cascadiaBay", "larasOldHome", "lucisHome", "nerdCulture"]
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Principal Black",
+        "de": "Lucis Suche - Addendum - Direktor Black"
+    },
+    "Keywords": {
+        "en": ["Principal Black", "Bitterroot Academy", "Headmaster", "College", "Authority", "Dignity", "Awe", "Charisma", "Businessman", "Public Image", "Sense of Family", "Disappointment", "Idealism", "Gap Between Words and Actions", "Luci", "Memories", "Portland", "Cascadia Bay", "Commuter Life", "Leadership", "Educational Institution", "Reputation", "Power and Responsibility", "Humanity", "Coming of Age", "Nostalgia"],
+        "de": ["Direktor Black", "Bitterroot Academy", "Schulleiter", "College", "Autorität", "Würde", "Ehrfurcht", "Charisma", "Geschäftsmann", "Außenwirkung", "Familiengedanke", "Enttäuschung", "Idealismus", "Diskrepanz zwischen Worten und Taten", "Luci", "Erinnerungen", "Portland", "Cascadia Bay", "Pendlerleben", "Führungspersönlichkeit", "Bildungsinstitution", "Reputation", "Macht und Verantwortung", "Menschlichkeit", "Erwachsenwerden", "Nostalgie"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Principal Black and learn more about his role at Bitterroot, but also about the gap between its self-image, its public presentation, and the realities of everyday life within such institutions.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Direktor Black und erfahre vor allem etwas über seine Rolle an der Bitterroot, aber auch die Diskrepanz zwischen Selbstverständnis, Außendarstellung und Alltagsrealität solcher Einrichtungen."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Jonathan Black",
+            "description": "In his role as principal of the prestigious Bitterroot Academy, Mr. Black was undoubtedly an important man. To Luci, however, he was above all a symbol: the idea of something higher, brought to ruin by economic reality."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Jonathan Black",
+            "description": "In seiner Funktion als Direktor der renommierten Bitterroot Academy, war Mr. Black sicher ein wichtiger Mann. Für Luci war er vor allem ein Symbol. Die Idee von etwas Höherem, die an der ökonomischen Wirklichkeit zerbricht."
+        }
+    }
+}

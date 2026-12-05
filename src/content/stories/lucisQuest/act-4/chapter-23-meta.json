@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 23: Unlikely Allies",
+        "de": "Lucis Suche - Akt 4 - Kapitel 23: Unverhoffte Verbündete"
+    },
+    "Keywords": {
+        "en": ["Bitterroot Academy", "Cascadia Bay", "Luci", "Luci's Memories", "Valerie", "Tris", "Joshua", "Art History", "Photography", "College", "Studio Art", "Friendship", "Student Life", "Self-Doubt", "Art Theory", "Library", "Enchanted Dreams", "Mentorship", "New Beginnings", "Personal Growth"],
+        "de": ["Bitterroot Academy", "Cascadia Bay", "Luci", "Lucis Erinnerungen", "Valerie", "Tris", "Joshua", "Kunstwissenschaft", "Fotografie", "College", "Kunstpraxis", "Freundschaft", "Studienalltag", "Selbstzweifel", "Kunsttheorie", "Bibliothek", "Enchanted Dreams", "Mentoring", "Neuanfang", "Persönliche Entwicklung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness just how demanding everyday life at college can be for her, but also how hard she works to keep up, and how, in the end, she does not have to face it all alone.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie hart der Hochschulalltag für sie ist, aber auch, wie sehr sie sich bemüht und dass sie ihn am Ende nicht allein zu bewältigen hat."
+    },
+    "Characters": ["joshua", "kathy", "kristine", "lara2", "liv", "luci", "missWilliams", "tris", "valerie"],
+    "Places": ["bitterroot", "dormAtBitterroot", "chinook", "enchantedDreams"]
+}

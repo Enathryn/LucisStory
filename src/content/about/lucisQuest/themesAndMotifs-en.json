@@ -1,0 +1,43 @@
+{
+    "lang": "en",
+    "type": "About",
+    "identifier": "themesAndMotifs",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Themes and Motifs"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Alongside the journey itself, Luci’s story also touches on a wide range of personal and social themes, motifs, and questions. Some may be uncomfortable, seem inappropriate, or prove triggering; others may simply not be to everyone’s taste. I would therefore like to offer a brief overview here. It is not exhaustive, but should provide a useful guide."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "   •   Identity & Self-Acceptance<br>   •   Belonging<br>   •   Self-Discovery<br>   •   Search for Meaning<br>   •   Friendship & Love"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "   •   Mental Health & Loneliness<br>   •   Depression & Grief<br>   •   Loss<br>   •   Suicidal Ideation & Self-Harm<br>   •   Blood<br>   •   Death<br>   •   Eating Disorders<br>   •   Alcohol & Other Drugs"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "   •   Social Exclusion & Bullying<br>   •   Politics & Society<br>   •   Violence (Physical and Emotional)<br>   •   Misanthropy<br>   •   Nihilism<br>   •   Profanity"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "   •   Reality & Perception<br>   •   Alternate Realities<br>   •   Fantasy & Dreams"
+        }
+    ]
+}

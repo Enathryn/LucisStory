@@ -1,0 +1,27 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mia",
+        "de": "Lucis Suche - Addendum - Mia"
+    },
+    "Keywords": {
+        "en": ["Mia", "Supporting Character", "High School", "Cheerleading", "Cascadia", "Beauty", "Fashion-Conscious", "Insecurity", "Superficiality", "Popularity", "Tris", "Sophie", "Dependence", "Admiration", "People-Pleasing", "Friendship", "Social Hierarchy", "Reputation", "Young Adult Fiction", "Character Portrait", "Subjective Perception", "Narrated from Luci's Perspective"],
+        "de": ["Mia", "Nebenfigur", "High School", "Cheerleading", "Cascadia", "Schönheit", "Modebewusst", "Unsicherheit", "Oberflächlichkeit", "Beliebtheit", "Tris", "Sophie", "Abhängigkeit", "Bewunderung", "Anbiedern", "Freundschaft", "Soziale Hierarchie", "Ruf", "Jugendroman", "Charakterporträt", "Subjektive Wahrnehmung", "Erzählung aus Lucis Sicht"
+        ]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mia, and discover why she would much rather keep her distance from them.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mia und erfahre, warum sie viel lieber aber Abstand von ihnen nehmen würde."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Mia Softley",
+            "description": "Perhaps Mia was always just trying to conceal her own insecurities, losing herself in that strange kind of superficiality along the way. Perhaps her constant disdain for others was nothing more than an attempt to fight back against fears of her own. She certainly had another side to her. It was simply one that Luci was never allowed to see."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Mia Softley",
+            "description": "Vielleicht hat Mia stets nur versucht, ihre eigene Unsicherheit zu überspielen, während sie sich in dieser merkwürdigen Oberflächlichkeit verloren hat. Möglicherweise hat sie immer nur versucht, gegen ihre eigenen Ängste anzukommen, wenn sie zu anderen so furchtbar abfällig gewesen ist. Sicher hatte sie eine andere Seite. Diese hat Luci aber nie kennenlernen dürfen."
+        }
+    }
+}

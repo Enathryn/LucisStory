@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 10: Hard to Believe",
+        "de": "Lucis Suche - Akt 4 - Kapitel 10: Kaum zu glauben"
+    },
+    "Keywords": {
+        "en": ["Hard to Believe", "Luci", "Sky", "Dakota", "Ronin", "Tess", "Lara", "Kristine", "Kathy", "Black Attic", "Art", "Drawing", "Exhibition", "Seattle", "Timeless Arts Gallery", "Friendship", "Self-Discovery", "Memories", "Past", "Psychiatry", "Stanley Hall", "Bitterroot Academy", "College Studies", "Homelessness", "Hope", "Coming of Age", "Mental Health", "Artistic Journey", "Cascadia Bay", "New Beginnings"],
+        "de": ["Kaum zu glauben", "Luci", "Sky", "Dakota", "Ronin", "Tess", "Lara", "Kristine", "Kathy", "Black Attic", "Kunst", "Zeichnung", "Ausstellung", "Seattle", "Timeless Arts Gallery", "Freundschaft", "Selbstfindung", "Erinnerungen", "Vergangenheit", "Psychiatrie", "Stanley Hall", "Bitterroot", "Studium", "Obdachlosigkeit", "Hoffnung", "Coming of Age", "Mentale Gesundheit", "Künstlerischer Weg", "Cascadia Bay", "Neuanfang"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness her growing closer to Sky, while learning more about the things that once meant so much to her and have since been lost.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie sie Sky näherkommt und mehr erfährt über das, was ihr so wichtig war und doch verloren gegangen ist."
+    },
+    "Characters": ["ashley", "dakota", "esther", "kathy", "kristine", "lara2", "liv", "luci", "missesCole", "sky"],
+    "Places": ["bitterroot", "blackAttic", "enchantedDreams", "stanleyHall"]
+}

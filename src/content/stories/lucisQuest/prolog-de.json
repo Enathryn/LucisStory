@@ -1,0 +1,848 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "act": 0,
+    "chapter": 2,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Prolog: Schatten der Vergangenheit"
+        },
+        {
+            "styles": [
+                "establisher"
+            ],
+            "de": "Donnerstag, 05. Januar 2012 19:47<br>Cascadia Bay, 6 Cherry Hill Way, Zuhause von Lucis Eltern<br>Lucis Erinnerungen"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ein weiteres Mal glitt die kalte Klinge über meine Haut, während ich aus einem inneren Reflex heraus die Luft an- und die Augen geschlossen hielt. Nötig war das vor allem als Schmerzreaktion nie gewesen, denn auch wenn ich anfangs etwas unsicher und wahrscheinlich auch ängstlich gewesen war, hatte es doch nie wehgetan – nicht in der üblichen Weise zumindest. So war mein schwaches, nicht mehr als gehauchtes Stöhnen auch nur Ausdruck dieser unbeschreiblichen Leichtigkeit, die mich in mehreren Wellen durchlief. Es war, als würde sie die Finsternis, die das Innerste von mir ansonsten gänzlich auszufüllen schien, für einen winzigen Moment vertreiben. Als wäre da ein Flackern. Als würde etwas in mir erwachen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Eine kleine Weile verharrte ich so, bis ich mich gegen zusätzliche Schnitte entschied, die Rasierklinge neben mich legte und meine Augen vorsichtig wieder öffnete."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Schon immer hatte ich es sehr genossen, aus meinem Fenster zu schauen und diesen Ausschnitt der Welt, der so viel ausblendete, aus sicherer Entfernung hinter dem schützenden Glas zu beobachten. Noch etwas lieber hatte ich es aber geöffnet, im Schutz der Dunkelheit auf dem Fensterbrett sitzend und die Beine etwas baumeln lassend, so wie ich es auch an jenem Abend nach einem Tag tat, der mir einmal mehr nicht nur wie eine Bürde, sondern eher eine Bestrafung erschienen war. Draußen war die Sonne bereits untergegangen, sodass mich niemand sehen konnte, obwohl mein Zimmer im obersten Stockwerk des Hauses meiner Eltern an einigen eigentlich wirklich schönen, aber noch ihr karges, winterliches Kleid tragenden Bäume vorbei von der Straße aus einsehbar war. Letztlich wäre mir das in diesem Moment aber auch egal gewesen, so wie ich auch nicht wahrnahm, wie kalt es war. Vor ein paar Tagen hatte es sogar ein wenig geschneit, was bei uns, an der Küste von Oregon, nur ganz selten mal passiert, weshalb von den einzigartigen Flocken, die es trotzdem schafften, alles in beruhigender Gleichförmigkeit mit einem weißen Schleier zu überziehen, auch schnell nichts mehr geblieben war. Das hatte mich wirklich ein wenig traurig gestimmt, auch wenn ich den Schnee, vor allem aber das Geräusch, das er macht, wenn man auf ihm läuft, oder das Eis, zu dem er viel zu schnell wird, wenn die Menschen ihn achtlos niedertrampeln, nie so richtig gemocht hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "An schönen Tagen konnte ich dort, wo die Küste, wie sie es nach Westen hin in jenem Stadtteil recht eindrucksvoll tat, steil bis zum Meer abfiel, am Haus auf der anderen Straßenseite vorbei bis weit über den Ozean schauen und weil ich das schon als Kind so unheimlich gern getan hatte, weil ich mich noch nie gern nach draußen gewagt hatte, verband mich schon immer etwas, das ich nicht richtig greifen konnte, mit diesen endlosen Wassern, dem wundervollen Glitzern, das ihnen an schönen Tagen von der Sonne geschenkt wird, und vor allem dem atemberaubendem Schauspiel, wenn dieser merkwürdige Feuerball den Horizon in Flammen taucht und langsam in ihnen versink."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "An jenem Abend waren da jedoch nur ein wachender Mond und unzählige kleine Sterne, die alles in silbriges Licht und eine ganz eigene Schönheit tauchten, für die ich jedoch keine Augen hatte, denn diese wanderten langsam und ohne mein Zutun wieder nach unten und sahen dabei zu, wie sich kleine, ebenfalls leicht glitzernde Tropfen an der frischen Wunde bildeten, langsam immer größer wurden und dann schließlich eine feine rote Linie hinter sich herziehend über meinen Arm liefen. Einmal mehr stöhnte ich leicht auf, denn das schwache Kribbeln füllte mich gänzlich aus und war nicht nur der Beweis dafür, dass ich noch da war, dass ich noch lebte, sondern auch für die Hoffnung, dass es noch etwas anderes gab außer Leere und Schmerz und noch so viel mehr Leere und Schmerz. Es war ein Versprechen und eine langersehnte Umarmung."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Lange hatte ich mit mir gehadert und wollte stark sein, hatte ich doch – obwohl niemand von dem, was ich da tat, wusste – immer das Gefühl, etwas Falsches zu tun und von den anderen nicht verstanden zu werden. Nach den viel zu kurzen Ferien über die Weihnachtstage und den Jahreswechsel hatte mich der Alltag jedoch viel zu schnell eingeholt und schon am Montag hatte ich nur noch an das rettende Wochenende denken können. So ging das bereits eine ganze Weile und meist schaffte ich es und kam irgendwie damit klar, doch leider ließen mich die Menschen nicht nur an der High School, die ich damals schon zweieinhalb Jahre besuchte, immer wissen, dass mit mir etwas nicht stimmte. Dass ich nicht zu ihnen passte, nicht richtig war und sie mich nicht wollten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Wenig Augenblicke zuvor hatte ich mit meinen Eltern zu Abend essen müssen, obwohl ich eigentlich mal wieder keinen Appetit und schon gar keinen Hunger gehabt hatte. Trotzdem hatte ich mich dazu gezwungen, da ich nicht wollte, dass sie es mir einmal mehr vorhalten, denn das taten sie oft und unangenehm laut und nur selten, weil sie sich wirklich sorgten. Schon immer hatten sie nur vermeiden wollen, dass sie von anderen Menschen darauf angesprochen werden, dass man da vielleicht etwas machen müsse, weil ihre Tochter eben viel zu dünn ist oder sich merkwürdig benimmt. Gereicht hatte es aber nicht und wieder hatten sie mir vorgeworfen, mäkelig und nie zufrieden zu sein. Erneut hatten sie gemeint, ich solle es doch einfach sagen, wenn ich kein Teil dieser ansonsten so perfekten Familie mehr sein will, obwohl sie mir – soweit ich das erinnern kann – nie das Gefühl gegeben hatten, es wäre einmal anders gewesen. Sie hatten mir wieder einen Strick daraus gedreht, dass ich schon vor einer ganzen Weile aufgehört hatte, mit ihnen zu sprechen. Sie an meinem Leben teilhaben zu lassen. Das lag sicher auch daran, dass ich niemandem eine Last sein wollte. Vor allem konnte ich jedoch nicht vergessen, dass sie mir auch nicht zugehört hatten, als es noch anders gewesen war. Als da – vor kleinen Unendlichkeiten, wie mir damals schon schien – noch dieses junge Mädchen gewesen war, das versucht hatte, eine gute Tochter zu sein und ihnen keinen Kummer zu machen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Weiter liefen tränenartige Rinnsale aus den vier kleinen Schnitten über meinen Arm und schließlich auf das Handtuch, welches auf meinem Schoß lag. Die kurze Euphorie, das Gefühl von Wärme und Geborgenheit waren jedoch schon wieder von einem leichten Wind verweht worden. Einmal mehr war da nur diese schrecklich kalte Leere in mir, in die ich immer weiter zu fallen schien. Dieses Gefühl – oder die Abwesenheit eigentlicher Gefühle – kannte ich bereits, so war es wohl auch eher die Erkenntnis, ihm niemals zu entkommen, die mich kurz schmerzlich das Gesicht verziehen ließ, bevor ich noch einmal für einen Moment die Augen schloss und schwer seufzte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Schließlich sah ich wieder zum ungewöhnlich groß scheinenden Mond auf und verlor mich im endlosen Nichts zwischen den Sternen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich will das nicht mehr.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Meine Stimme war immer eine sehr zurückhaltende gewesen. In diesem Moment schien sie mir jedoch so leise, dass sie kaum gegen den sanften Wind und das gar nicht so ferne Rauschen des Meeres ankam. Vor allem aber benutzte ich sie nur noch so selten, dass sie mir fremd und eigenartig schwer schien, unterschied sie sich doch sehr von jener, mit der ich in meinen Gedanken sprach."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Warum kann es nicht einfach aufhören?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Mich überkam ein weiteres bekanntes Gefühl und mir war, als würde ich fallen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Warum ist es nur so? Warum… sieht es niemand?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich seufzte innerlich. Meine Worte waren nur noch ein fragiles Flüstern."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Da ist so viel Leid. So viele arme Menschen, die sich irgendwo dort draußen verstecken. Die ignoriert werden. Menschen wie… ich? Warum ist da niemand, der ihnen hilft? Der auf sie aufpasst?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich wünschte mich fort und zu den Sternen. Einfach weg. Doch nichts geschah. In diesen Momenten fühlte ich mich immer ganz besonders klein und allein."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und warum denke ich trotzdem nur an mich? Und an mein eigenes unbedeutendes Leid?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Klein und allein und unendlich undankbar."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich würde ihnen so gern etwas Trost spenden. Wenn ich doch nur welchen hätte. Aber ich habe ihn doch selbst nie gefunden.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Etwas in mir verkrampfte sich und Tränen füllten meine Augen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich ertrage es einfach nicht mehr. Ich will nicht mehr nur immer wieder durch diese Welt irren, in der ich doch immer fremd bleiben werde. Ich ertrage sie und die Menschen einfach nicht mehr. Ich ertrage… mich doch noch nicht mal selbst.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schluckte schwer, schloss erneut die Augen und senkte den Blick. Wie ich es in solchen Momenten oft tat, floh ich in eine andere Welt. Wie so oft floh ich zu ihr."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich würde so gern wissen, wie es dir geht. Ich hoffe so sehr, dass du in Seattle ein neues Zuhause gefunden hast. Dass du neue Freunde gefunden hast.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Es war damals dreieinhalb Jahre her, seit Lara mit ihren Eltern in die größte Stadt von Washington gezogen war. Und ganze zwei, seit ich das letzte Mal etwas von ihr gehört hatte. Wir hatten uns nie wieder sehen können und auch die – zumindest anfangs noch – vielen Briefe und gelegentlichen Telefonate, die wir geführt hatte, waren mir kein Ersatz gewesen. Tatsächlich hatte ich immer seltener von ihr gehört und von Anfang an das Gefühl gehabt, sie würde mir etwas verheimlichen oder von mir genervt sein. Sie war alles für mich gewesen – meine beste und einzige Freundin – und ich hatte immer angenommen, es wäre ihr ebenso gegangen. Dass wir uns vertrauen und alles erzählen würden, doch so vieles hatte sich geändert, als sie fortgegangen war."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dass es dir gut geht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Leicht zitternd wischte ich mir einige Tränen aus dem Gesicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es tut mir so leid. Ich weiß, ich sollte nicht so sein. Ich sollte mich für dich freuen, aber ich will doch eigentlich nur, dass du wieder zu mir zurückkommst. Dass wir wieder zusammen sein können. Dass du mich wieder in den Arm nimmst. An die Hand. Mir die Welt zeigst. Deine Welt. Dass du die meine wieder in Ordnung bringst und mir die Angst nimmst. Dass es wieder so wird, wie es früher gewesen ist.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Schnell musste ich jedoch einsehen, dass da immer mehr Tränen waren und ich nicht gegen sie ankommen würde. So sah ich nur flehend über das nahe und doch so ferne, leicht glitzernde Wasser."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich wäre so gern bei dir. Ich wäre so gern mit dir gekommen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Hoffnungslos senkte ich wieder den Blick."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich wäre so gern jemand anderes. Ich wäre so gern woanders. Ich wäre so gern einfach ganz weit weg.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich sackte in mich zusammen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Einfach nicht mehr da.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "So fühlte ich mich schon lange. Eigentlich war es, solange ich mich erinnern konnte, nie anders gewesen. Dass ich mich selbst in meinem Zimmer, wo ich mich so viele Male vor der Welt und dem Leben versteckt hatte, nicht mehr sicher fühlte, war jedoch noch relativ neu. Ich glaube aber, dass es bereits begonnen hatte, als mir bewusst wurde, dass Lara sich nicht mehr bei mir melden würde. Das meine Nachrichten und Briefe nur noch ins Leere gingen. Ganz unerwartet war es aber auch nicht gekommen, denn schon eine ganze Weile zuvor hatte ich mich nicht mehr wohl oder auch nur zu Hause in ihm gefühlt, obwohl es mir selbst dann noch eine Zuflucht gewesen ist, als mir schon war, als würde ich in dem großen Haus nur noch geduldet werden. Und das auch oft nur zähneknirschend. Vor allem seit Lara in den nördlichen von Oregons Nachbarstaaten verschwunden war, war es mir immer schwerer gefallen, es zu verlassen, weshalb ich sehr viel Zeit dort verbracht hatte. Leider war es mir nie erlaubt worden, es so einzurichten, wie ich es mir gewünscht hatte. Immer wieder waren meine Poster und die vielen Kunstdrucke abgenommen und weggeschmissen worden, weil sie in den Augen meiner Eltern nur verdorben, abartig und morbide gewesen seien. Weil sie die Welt und vor allem mich oft genauso traurig, kalt und grau gezeigt hatten, wie mir beides schon immer erschienen war."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Damals besaß ich nicht viel mehr als ein kleines einfaches Bett, das auch der einzige Ort war, an – oder in – dem ich mich weiterhin sicher und geborgen fühlte. Das war auch der Fall, weil es mit der wohl kuscheligsten Bettwäsche in einem dunklen, aber warmen rot daherkam. Die farbenfrohe Tapete mochte ich hingegen genauso wenig wie die hellen Möbel – die zwei Schränke und meinen Schreibtisch – und auch die weißen Gardinen vor den Fenstern, die ich nie hatte abnehmen oder wenigstens tauschen dürfen, schienen mir meist eher wie die Gitter meines ganz eigenen Gefängnisses."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Als sich die Tür zu meinem Zimmer dann ohne Ankündigung öffnete, hatte ich deshalb auch eher das Gefühl, von einem Wärter beobachtet zu werden, der in der Tür stehen blieb, nachdem er das Licht angemacht hatte. An den stillen Anklagen und Vorwürfen in diesem einen Seufzen erkannte ich jedoch meine Mutter und fühlte sogleich ihren kalten Blick in meinem Rücken, der mich mehr und mehr durchbohrte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sofort war da eine innerliche Anspannung und unwillkürlich versuchte ich, das Handtuch etwas mehr über meinen Arm zu legen, doch schon stand sie hinter mir, obwohl – so war es mir vorgekommen – keine Zeit vergangen und da auch keine Schritte gewesen waren. Ich wurde unruhig. Bis dahin hatte es kaum jemand gewusst. Bis dahin hatte ich vor den Menschen geheim halten können, dass ich mich selbst schnitt, wenn mir mal wieder alles zu viel gewesen war. Das ist mir sicher auch deshalb so gut gelungen, weil ich nie richtige Freunde gehabt und auch im Sommer immer dünne, aber langärmlige Pullis oder Strickjacken getragen hatte. Meine Eltern hingegen hatte schon nicht mehr wirklich auf mich geachtet, als ich es das erste Mal getan hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Eine kleine Ewigkeit stand meine Mutter nur schweigend hinter mir, obwohl sie kaum mehr hätte sagen können. Dass das aber doch der Fall war, bewies sie schließlich selbst. „Dein Vater und ich haben noch vergessen, dir etwas zu sagen.“ Schon immer waren mir ihre Worte hart und leicht schneidend erschienen. „Morgen Abend kommen Gäste zu einem Geschäftsessen. Wir hoffen also, dass du weißt, wie du dich zu benehmen hast.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Erneut verging eine kleine Weile, in der ich mich nur noch etwas kleiner machte und hoffte, dass sie einfach wieder gehen würde. Dass sie mich wieder allein lassen würde, obwohl ich doch gar nicht allein sein wollte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Als sie bemerkte, dass ich nicht reagieren würde, kam sie jedoch auch den letzten Schritt auf mich zu und fügte etwas nachdrücklicher hinzu: „Hatten wir nicht besprochen, dass du antworten sollst, wenn wir mit dir reden, Lucienne Delilah?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schluckte schwer, wollte einfach nur weglaufen oder aus dem Fenster fallen und versuchte doch wirklich, zu tun, was sie von mir erwartete. Wie so oft zuvor strengte ich mich so sehr an, wollte etwas sagen, schaffte es aber einfach nicht. Schließlich spürte ich, wie sie meine Schulter packte und mich zu sich drehte, bevor ich zögerte, dann aber doch verweint und flehend zu ihr aufsah."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kurz schaute sie genervt an mir vorbei. „Warum kannst du dich nicht endlich etwas zusammenreißen und…“ Dann stockte sie, als sie die eigentlich recht unscheinbaren Schnitte und das verschmierte Blut bemerkte, denn das Handtuch war durch die Bewegung etwas verrutscht. Daraufhin schien sie kurz überfordert und erschrocken, als sie es zögerlich ganz von meinem Arm entfernte. Kurz – nachdem sie auch die vielen älteren, schon verheilten Narben gesehen hatte – schien sie dann wie erstarrt, bevor sie einen Schritt zurücktat und sich einen Moment von mir abwandte. Schließlich sah sie fast etwas finster wieder zu mir. „Warum musst du uns das immer wieder antun? Sind wir nicht immer für dich da gewesen? Wir bemühen uns so sehr, um dir alles zu geben. Um dir alles zu ermöglichen, aber…“ Sie seufzte und schüttelte leicht den Kopf. „Aber am Ende wirst du uns doch nur immer wieder enttäuschen. Warum ist das so?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich senkte den Blick. Schon unzählige Male hatte ich mir dieselben Fragen gestellt, aber nie eine Antwort gefunden."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Letztlich war es ihr aber auch nie darum gegangen. „Womit haben wir das nur verdient?“ Sie nickte fast etwas angewidert zu meinem Arm. „Wie lange machst du das schon? Wie lange versteckst du das schon vor uns?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "[t]Ich habe es nie versteckt[/t], dachte ich, biss mir aber noch rechtzeitig auf meine Zunge. Ich traute mich nicht mehr, sie anzusehen, suchte nach den richtigen Worten, fand sie jedoch nicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kurz sah sie daraufhin noch auf mich herab, bevor sie sich mit einem schweren Seufzen wegdrehte und zur Tür zurückkehrte. In ihr blieb sie jedoch noch einmal stehen. „Mach dich sauber und komm dann zu uns nach unten.“ Ihre Stimme klang dumpf, weshalb ich davon ausgehe, dass sie sich nicht mehr zu mir umgedreht hatte. „Wir haben dir noch etwas zu sagen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Und dann war sie verschwunden, nachdem sie die Tür geschlossen hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Wie so oft blieb ich zurück und verlor mich einmal mehr, diesmal jedoch in diesem erstickenden Gefühl von Einsamkeit. Tatsächlich war ich in den Jahren zuvor oft allein gewesen. Eigentlich war es gar nicht mehr anders gewesen, denn selbst in der Schule oder an anderen Orten, immer wenn ich von Menschen umgeben war, hatte ich mich nicht anders gefühlt. Genaugenommen fühlte ich mich in solchen Situationen oft nur umso weiter von allen anderen entfernt. Und mit meinen Eltern ging es mir da schon immer ähnlich."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Eine kleine Weile saß ich nur so da, weinte leise Tränen und wusste nicht weiter. Meine Gedanken waren ein wirres Meer aus Fragen, Vorwürfen und einem flehenden Bitten. Am liebsten – wie ich es so oft einfach gern getan hätte – wäre ich einfach weggelaufen, doch hatte ich viel mehr Angst vor der Welt und den Menschen da draußen, vor einem Leben auf der Straße, als vor dem, was mich unten erwarten würde. Gleichzeitig hielt ich es aber auch nicht mehr aus, dass sich meine Eltern mir gegenüber immer so kalt und abweisend zeigten. Schon lange hatte ich das Gefühl, nur noch ein Spielball zu sein und nichts richtig machen zu können. Oft tat ich einfach, was man von mir erwartete, doch scheinbar war mir auch das nie gelungen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Mich einmal mehr ergebend sah ich schließlich durch einen leichten Schleier auf meinen Arm hinab und tupfte ihn mit dem Handtuch etwas sauber. Bis zu diesem Zeitpunkt hatte ich es immer per Hand gewaschen und dann versteckt, weil es irgendwann nicht mehr ganz sauber geworden war. Wie es damit weitergehen würde, war eine der vielen Fragen, auf die ich mich gar nicht richtig konzentrieren konnte. Schließlich drehte ich mich gänzlich um und glitt ein wenig unbeholfen vom Fensterbrett. Nachdem ich auch die Rasierklinge gesäubert und dann wieder versteckt hatte, ging ich, ohne auf all die Gedanken zu achten und wie automatisch, auf recht wackeligen Beinen ins Bad, das gleich gegenüber von meinem Zimmer lag. Da unten ein größeres für meine Eltern vorhanden war, hatte ich es meist für mich allein. Es war recht klein und besaß keine Fenster, doch eine eigene Dusche, in der ich oft mehr Zeit verbrachte, als ich das wahrscheinlich gesollt hätte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Nachdem ich meinen Arm vorsichtig, aber bereits durchaus sehr gekonnt gesäubert und abgetrocknet hatte, verharrte ich einige Momente und sah in den über dem Waschbecken angebrachten Spiegel. Es dauerte etwas, bis ich ganz leicht lächelte, denn es war wieder da, das zwar etwas kränklich und blass wirkende Mädchen, das mir immer so leidgetan hatte, das mich jedoch auch stets aus unheimlich lieben und vor allem hoffnungsvollen grünen Augen ansah. Ich freute mich immer, wenn sie auf der anderen Seite auf mich wartete, denn ein Teil von mir fürchtete, dass sie es irgendwann nicht mehr tun würde. Dass ihr etwas passieren würde. Insgeheim wusste ich jedoch, dass sie sich in diesem Falle etwas angetan haben würde. Doch daran wollte ich nicht denken. Schließlich war sie ja noch da und solange das so blieb, wollte ich mich daran und an ihr festhalten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Eigentlich war sie wohl ein ganz normales Mädchen, mit verspielten Sommersprossen unter den Augen und über der Nase, die nur leicht rötlich schimmerten, sich aber doch deutlich von ihrer fast schneeweißen Haut abhoben. Es war ganz offensichtlich besorgniserregend dünn, was mir jedoch immer nur auffiel, wenn ich die etwas verloren wirkende Gestalt mit den langen, meist ein wenig ins Gesicht hängenden schwarzen Haaren ansah. Sie schien oft schon fast zerbrechlich und immer so unheimlich traurig. Einzig die Narben und frischen Wunden sowie ihre Kleider erinnerten mich immer ein wenig an mich selbst. Es kleidete sich meist in den Farben der Nacht mit vielen Rüschen, Schleifen und feiner, oft von Blumen inspirierter Spitze. Außerdem schien sie dunkelviolette Akzente genauso sehr zu mögen, wie ich das tat. Schmuck trug es nur wenig. Da waren einige unauffällige Ohrringe aus Silber, die ihr linkes Ohr zierten, und hin und wieder lagen filigrane, miteinander verbundene Ketten unterschiedlicher Farbe und Machart, die an einen Wasserfall erinnerten, um ihren Hals. All das fiel kaum auf. Nur dieser ganz besondere Ring in einem dreckigen Gold an ihrem linken Zeigefinger, stach deutlich hervor. An jenem Tag trug sie ihn jedoch nicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Eine kleine Weile sahen wir uns nur an. Nie hatten wir viele Worte gesprochen, denn irgendwie hatten wir uns von Anfang an auch ohne verstanden. Deshalb wusste sie wohl auch, wie es mir ging und in ihrem Blick lag Mitgefühl, während sie kaum wahrnehmbar, aber unheimlich aufmunternd und nur wenig zerbrechlich lächelte. Es fiel ihr nicht leicht, weshalb es mich umso mehr bewegte. Ich selbst scheiterte jedoch dabei, ihr meine Dankbarkeit auf gleiche Weise zu zeigen, weshalb ich mich einmal mehr auf meine Gedanken beschränkte. [t]Danke. Ich hoffe, dass ich irgendwann auch einmal für dich da sein kann.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Weiterhin sah sie mich nur ruhig an und nachdem ich noch einmal tief durchgeatmet und all meinen Mut zusammengenommen hatte, ließ ich sie wieder allein. Bevor ich nach unten gehen wollte, verschwand ich noch einmal in meinem Zimmer, wo ich mir einen Verband anlegte, was inzwischen auch mit nur einer wirklich zu gebrauchenden Hand ganz gut funktionierte. Danach zog ich mir noch einen dicken Pulli aus weicher, gestrickter Wolle über, denn obwohl es bei uns zu Hause und besonders unten, wenn der Kamin lief, gar nicht kalt war, hofft ich doch, dass er mir helfen würde. Dass er mich schützen würde, vor was auch immer da kommen sollte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Als ich schließlich wieder an der Tür stand, löschte ich das Licht, das meine Mutter gedankenlos angelassen hatte, und genoss für einige Momente die Ruhe. Ich wollte nicht. Ich wollte nicht zu ihnen nach unten und ich wollte mir nicht einmal mehr anhören, dass ich nicht die Tochter war, die sie sich erträumt hatten. Einmal mehr dachte ich deswegen daran, einfach wegzulaufen, doch war mir immer klar gewesen, dass ich die Welt da draußen alleine nicht überleben würde. Auch wenn es also immer nur ein Gedanke blieb, floh ich lieber einige Momente in diesen, als mich in der echten Welt zu verlieren. Ich wusste aber wie so oft, dass mir nichts anderes übrigblieb, und trat deshalb wenig später auf den Flur."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Nur ganz langsam stieg ich die Treppen hinab. In der ersten Etage lagen die Zimmer meiner Eltern oder die Orte, an denen sie schliefen und arbeiteten. Darunter gab es noch ein Gästezimmer, und einen großen Wohn- und Essbereich, der in eine nicht weniger eindrucksvolle Küche überging. Wir hatten ein wirklich schönes Haus, das vor allem zeigte, dass es uns – was das Finanzielle betraf – deutlich besser ging als wahrscheinlich fünfundneunzig Prozent der Menschen in Cascadia Bay und bestimmt auch dem Rest des Landes. Und dass meine Eltern schon immer großen Wert darauf gelegt hatten, dass die Menschen es mitbekamen. Wie viel das brachte, konnte ich nicht sagen, denn zumindest in Oceanside, dem Stadtteil, in dem wir lebten, war unser Haus nur eines von vielen. Eigentlich gab es aber nur vergleichsweise wenige von ihnen, denn obwohl Oceanside fast so groß wie das Neubaugebiet im Süden der Stadt war, lebte dort doch nur ein Bruchteil der Menschen, die sich deshalb nicht nur an Ruhe, sondern auch ihren weitläufigen Gärten erfreuen konnten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Unten angekommen empfing mich klassische Musik, die mein Vater schon immer sehr gemocht hatte, obwohl es mir nie vorgekommen war, als würde er etwas von ihr verstehen. Ich hielt den Kopf gesenkt, kannte den Weg jedoch gut genug, weshalb ich mich auch gleich fühlte, als würde ich vor einen Richter oder eine Jury treten. Zumindest stellte ich es mir so vor, denn ich war nie mit dem Gesetzt in Konflikt geraten. Naja, zumindest hatte man mich und Lara damals nie erwischt und wirklich böse sind wir auch nie gewesen. Nicht wirklich jedenfalls."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Auch als ich schließlich vor ihnen stand und sie ihr offenbar sehr wichtiges Gespräch unterbrochen hatten, schaute ich sie nicht an. Ich wusste schließlich ganz genau, wie sie mich ansahen, während meine Arme schlaff an mir herabhingen, sich meine Hände vor mir trafen und meine Finger einander zunehmend nervös betasteten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Die folgenden Augenblicke des Schweigens waren schwer und unangenehm und schienen mir gar nicht enden zu wollen. Auch die Musik und das leise Prasseln des Kaminfeuers halfen nicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Würdest du dich bitte setzen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Die Stimme meines Vaters zeigte die gewohnte Härte und machte mehr als klar, dass sie nicht mal erahnen konnte, wie man Freundlichkeit transportiert. Das tat sie generell nämlich nur selten, aber schon gar nicht, wenn er mit mir sprach, obwohl er hin und wieder sogar die nötigen Worte benutzte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Trotzdem – vielleicht aber auch gerade deswegen – und ohne darüber nachzudenken, tat ich, wie mir aufgetragen worden war, und setzte mich auf die Couch, denn die beiden saßen in den beiden teuren, unheimlich klobigen und unansehnlichen, aber zugegebenermaßen auch sehr bequemen Sesseln. Weiter hielt ich den Blick gesenkt, während nun auch meine Augen vergeblich nach etwas Halt suchten, sich aber auch immer darauf bedacht zeigten, den ihren auszuweichen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Erneut verwehten einige Momente. Erneut hatte ich das Gefühl, zu fallen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Schau uns bitte auch an.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich wollte nicht, hob aber trotzdem den Kopf, nachdem ich kurz krampfhaft die Augen geschlossen hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Mein Vater sah mich ausdruckslos aus grünen Augen an, die den meinen, so sagte man mir oft, wohl nicht sehr unähnlich waren, während er eines dieser dicken, kristallartigen Gläser mit einem dunklen, aber bernsteinfarben schimmernden Scotch in seiner Hand hielt. Sein dunkelbraunes Haar, das er an den Seiten eher kurz, ansonsten nach hinten gekämmt, aber mit einem leichten Scheitel trug, wurde genau dort, wo er versuchte, es zu verschleiern, schon deutlich grau. Tatsächlich waren meine Eltern schon verhältnismäßig alt, als sie mich bekommen hatten, was auch daran lag, dass sich vor allem mein Vater eher um seine Karriere kümmern wollte. Offenbar hatte er da vieles richtig gemacht, denn er war ein sehr erfolgreicher Anwalt, der mit seiner Firma vor allem größere Unternehmen vertrat, wenn sie gegen staatliche Vorschriften – oft Umweltauflagen – verstoßen hatten oder diese zu umgehen suchten. Ich glaube, er gefiel sich sehr in seiner Rolle, denn auch daheim trug er meistens diese eher formelle, aber immer auch betont sportliche Kleidung."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Meine Mutter war ihm gar nicht so unähnlich. Auch sie hatte offenbar sehr erfolgreich ein College besucht, auch wenn ich oft am Rande mitbekommen habe, dass ihr schon damals anderes deutlich wichtiger gewesen ist. Ich glaube, sie hat sich oft und wohl nicht immer in erlaubter Weise helfen lassen. Sie war nämlich damals bereits lieber ausgegangen und hatte sich gern mit teuren Kleidern gezeigt. Irgendwann in dieser Zeit muss sie auch meinen Vater kennengelernt haben. Daraufhin hat sie sich als Designerin probiert und auch eine kleine Weile versucht, in der Musik- oder Filmbranche etwas zu erreichen. Gelungen war es ihr nicht, obwohl sie allen äußerlichen Standards zu entsprechen schien und immer wieder kleine Engagements hatte. Sie war schlank, recht groß und hatte wirklich schöne blaue Augen sowie langes rotes Haar, das sie glatt, nach unten hin leicht ausgefranst und mit einem Pony trug. Dazu kleidete sie sich – ebenfalls auch zu Hause – stets modisch, immer ausgefallen und sehr figurbetont, wobei sie meist darauf achtete, dass sie jünger wirkte, als sie es – inzwischen – eigentlich war. Zudem hatte sie auch stets eine Schwäche für teuren Schmuck aller Art."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Während sie mich fast etwas eindringlich ansahen, schaffte ich es nicht, ihnen länger als ein paar flüchtige Momente in die Augen zu blicken. Sie müssen gesehen haben, wie unangenehm mir das alles war, wie ich sah, dass da irgendetwas nicht stimmte, doch scheinbar war es ihnen egal. Vielleicht merkten sie es aber auch gar nicht, denn letztlich habe ich nie den Eindruck gehabt, sie würden mich verstehen. Meist waren sie ganz eindeutig kaum gewillt, sich auch nur ein bisschen in mich hineinzuversetzen. Es ging immer nur um sie, eine Familie, zu der ich nicht zu gehören schien, und vor allem die Arbeit meines Vaters."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Deine Mutter hat mir erzählt, was oben passiert ist.“ Er nahm noch einen Schluck und stellte den Scotch dann auf einen kleinen Tisch, der neben seinem Sessel stand. Weil sie ihn daraufhin kurz nur ungehalten ansah, sie hatte es nämlich nie gemocht, so genannt zu werden, verzichtete er im weiteren Verlauf wieder darauf. „Veronica und ich sind der Meinung, dass du vielleicht versuchen solltest, dich mit Worten auszudrücken, wenn du etwas zu sagen hast.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Obwohl die Zeit stillzustehen schien, vergingen einige Momente."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Jetzt wäre ein guter Zeitpunkt“, warf meine Mutter schließlich ein. Auch ich nannte sie damals nicht so, da sie oft sehr böse geworden war, doch an dieser Stelle finde ich es deutlich einfacher. Außerdem war da ja auch nie mehr als dieses seltsame Wort gewesen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Als ich noch kleiner gewesen bin, habe ich es tatsächlich hin und wieder versucht. Es war schwer gewesen, da ich schon bemerkt hatte, dass da merkwürdige, oft sehr dunkle und meist so schrecklich traurige Gedanken gewesen sind, die ich nicht hätte haben sollen, doch es war mir sehr schwergefallen, sie passend zu beschreiben. Vielleicht haben sie mich auch deshalb nie verstanden. Merkwürdigerweise war es Mary und Frank, den Eltern von Lara, immer viel besser gelungen. Helfen hatten auch sie mir leider nicht können, obwohl ich immer den Eindruck gehabt hatte, dass sie es gern getan hätten, und sie trotzdem immer für mich da gewesen sind. Wahrscheinlich habe ich damals auch deshalb so viel Zeit mit ihnen verbracht. Und vielleicht haben meine Eltern sie auch deshalb und nicht nur wegen diesem offenbar unerträglichen sozialen Gefälle nie gemocht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Weil ich mir nicht anders zu helfen wusste, weil mir einfach nichts mehr einfiel, sah ich nur zu meinen Händen hinab, die weiterhin deutlich zeigten, wie aufgewühlt, unsicher und vielleicht auch ängstlich ich gewesen bin."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Mein Vater atmete schließlich einmal sehr bedacht und vielleicht auch berechnend durch, bevor er sich aufsetzte und dann etwas nach vorn und zu mir lehnte. „Was sollen wir nur mit dir machen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich verstand nicht, was er mir damit sagen wollte. Tatsächlich hatte ich bereits früh gelernt, dass es in solchen Fällen aber auch nicht um das ging, was ich dazu zu sagen hatte. Auch deshalb hatte ich es irgendwann gelassen, ihm zu antworten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Solltest du nicht langsam alt genug sein, um dir auch hin und wieder mal Gedanken zu machen?“ Offenbar hatte sich das geändert. „Darüber, was für Folgen dein Handeln auch für die Menschen um dich herum hat?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Etwas in mir zog sich zusammen, als ich kurz die Augen schloss. [t]Was habt ihr je darüber gewusst, was ich mir für Gedanken mache? Wann hat es euch je interessiert?[/t] Ich seufzte innerlich. [t]Wenn ich doch nur aufhören könnte, mir so viele… Wenn es doch nur aufhören würde.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Vergeblich wartete er einige Momente auf eine Antwort, dann ließ er sich betont resignierend wieder nach hinten fallen. „Das haben wir vermutet.“ Er sah kurz zu meiner Mutter, die sich sehr getroffen zeigte. „Aber eigentlich ist es auch ganz einfach.“ Er sah wieder zu mir und gestikulierte auf diese bekannte, sehr kalkulierte Weise mit der rechten Hand. „Wir sind mit unserem Latein am Ende.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und du wirst uns sicher nicht widersprechen, wenn wir dir sagen, dass wir in den letzten Jahren wirklich alles versucht haben, um es dir recht zu machen“, ergänzte meine Mutter."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie hatte recht. Ich würde nicht widersprechen, auch wenn ich mich an nichts dergleichen erinnern konnte. Noch nie hatte ich Widerworte gegeben."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Außerdem ließen sie mir auch gar nicht die Zeit."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Mein Vater nickte kaum merklich. „Doch wir wissen nicht mehr weiter. Offensichtlich fehlt dir etwas. Doch was ist es? Wir haben dir jeden Wunsch erfüllt, dir ein Leben in Wohlstand geschenkt und dir die ganze Welt gezeigt. Wir haben dir ermöglicht, auf die besten Schulen zu gehen und sind mit dir bei den renommiertesten Ärzten der Westküste gewesen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Er übertrieb maßlos, auch wenn wir tatsächlich einige teils ferne Länder besucht hatten. Doch war es mir dort nie erlaubt worden, mir das anzuschauen, was mich wirklich interessiert hat. Immer waren da viel zu viele und so merkwürdig aufgesetzte Menschen gewesen, weshalb ich mich auch an keinen dieser Trips gern erinnere."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Darüber hinaus waren es nicht mal die besten Schulen in Oregon gewesen, auch wenn die Chinook High tatsächlich auch über Cascadia Bay hinaus einen guten Ruf besaß. Leider sagt dieser nichts darüber aus, wie die Menschen dort miteinander umgehen. Es war einzig ein Hinweis darauf, dass die vielen Gemeinheiten, die Anfeindungen und Ausgrenzungen in einer verborgenen, noch etwas perfideren Weise daherkamen. Anfeindungen, Ausgrenzungen und Gemeinheiten, die ich schon immer und überall erfahren hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Und die Ärzte? Tatsächlich hatte mich meine Eltern schon relativ früh auf energisches Anraten einer Lehrerin meiner Grundschule – an die ich mich leider nicht mehr genau erinnere – zu einer Psychologin geschickt. Das war am Anfang etwas seltsam, doch schnell hatte ich mich auf die Treffen mit Ashley – Ms. Finley – sehr gefreut, auch wenn das vielleicht das falsche Wort ist. Dass ich in den Jahren darauf jedoch so vielen Ärzten und Therapeuten – anfangs noch ausführlich und bereitwillig, dann aber zunehmend einsilbiger – von meinen Gedanken und Gefühlen hatte erzählen müssen, war nur der Tatsache geschuldet gewesen, dass meine Eltern mit ihren Vorgehensweisen und Ansichten oft nicht zufrieden gewesen waren. Dass sie es nicht gemocht hatten, wenn auch sie Teil der Gespräche oder möglicher Ursachen für meine Probleme gewesen waren. In diesem Fall waren sie dann einfach mit mir weitergezogen, bis sie jemanden gefunden hatten, der mir ein Medikament verschrieb. Geholfen hatten sie nie – auch weil ich sie aufgrund ihrer Nebenwirkungen oft nicht richtig genommen habe, doch dazu erstmal nicht mehr."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Damals gelang es mir jedoch noch nicht, das alles so zu sehen, deshalb schwieg ich einmal mehr."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Wir waren immer für dich da.“ Rückblickend denke ich, dass er – meine Mutter aber sicher genauso – wirklich daran geglaubt hat. „Wir haben all deine Eskapaden geduldet und zum Teil auch gedeckt. Doch du lässt uns gar keine andere Wahl, als dass wir davon ausgehen müssen, dass du dir gar nicht helfen lassen willst.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Das kam mir merkwürdig bekannt vor. Etwas in mir schrie ihn an, doch die Worte, die ich benutzte, machten mich so fassungslos, dass ich mich nicht rühren konnte. So oder so hätte ich mich aber selbst in diesen Moment nicht getraut, aufzubegehren."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Einmal mehr lösten sich einige Moment in einem unendlichen Nichts auf."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Meine Mutter seufzte genervt. „Würdest du bitte etwas dazu sagen? Und schau uns an, wenn wir mit dir reden.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schluckte und zwang mich dazu, den Kopf zu heben, während mir zwei verlorene Tränen über die Wange liefen. Ich weiß nicht warum, aber schon immer – zumindest bei den meisten Menschen – hatte ich große Probleme damit, sie direkt an- und vor allem ihnen in die Augen zu schauen. „Es…“ Meine Stimme zitterte und schien zerbrechlich wie feines Glas. „Es tut mir leid.“ Ich hasste mich dafür, doch etwas Besseres war mir nicht eingefallen. Mehr traute ich mich einfach nicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Die beiden sahen sich an und nickten dann, bevor mein Vater wieder das Wort ergriff. „Glaube nicht, dass das Folgende eine Reaktion auf dieses neuerliche sehr fragwürdige Verhalten deinerseits ist, doch wir halten es für besser, wenn du die nächsten beiden Tage nutzt, um deine Sachen zusammenzupacken.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich konnte ihm nicht folgen, war mir aber auch nicht sicher, ob ich das wollte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ungerührt fuhr er fort. „Denke an alles das, was du in deiner neuen Wohnung brauchen wirst.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "So wenig wie ich verstand, was er da sagt, konnte ich greifen, was es für mich bedeuten würde. Erneut versank ich im Chaos meiner Gedanken."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Hast du das verstanden?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kaum merklich und eher automatisch nickte ich."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Gut.“ Mit dieser unnatürlichen Freundlichkeit lächelte meine Mutter mich an. „Das wäre dann alles.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Noch eine kleine Weile zögerte ich, obwohl ich den Hinweis gleich verstanden hatte. Deshalb stand ich wenig später etwas unbeholfen auf und ging auf einmal mehr ziemlich wackeligen Beinen der Treppe entgegen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und halte bis dahin deine Arme bedeckt, wenn du rausgehst“, fügte sie noch hinzu."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich war bei Weitem zu schwach, um mich zu wehren oder aufzubegehren, auch wenn ein Teil von mir es gern gewollt hätte und ich zumindest unterbewusst schon ziemlich genau verstand, was da passierte. Damals ging es mir aber auch körperlich schon lange nicht mehr gut, was wohl hauptsächlich daran lag, dass ich bereits eine ganze Weile nicht mehr richtig aß, was meinen Eltern aber nie – zumindest in letzter Konsequenz nicht – aufgefallen war. Vielleicht ist es ihnen aber auch nur egal gewesen. In den Augen meiner Mutter war dünn zu sein nämlich das einzige, was ich jemals richtig gemacht hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Dennoch blieb ich in diesem Moment noch einmal stehen und drehte mich vorsichtig um. Es gab viel, das ich gern gesagt hätte, doch am Ende schaffte ich es nur zu einem zerbrechlichen „Warum?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Die beiden stockten und sahen sich kurz an, bevor meine Mutter sich wieder an mich wandte. „Weil wir nicht wollen, dass die Nachbarn sehen, was du da… tust? Wir wollen nicht, dass sie reden.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nein.“ Ich schluckte. „Warum… muss es immer so sein?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kurz sah meine Mutter mich vernichtend an. „Ja, das haben wir uns auch schon so oft gefragt.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Und weil sie deutlich machte, dass sie nichts mehr dazu sagen würde, begab ich mich zu den Stufen und stieg sie hinauf."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Von unten hörte ich sie jedoch noch flüstern: „Es ist einfach nicht gerecht. Es sind immer die Falschen, die…“ Doch den Rest verschluckte sie."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Während ich nach oben ging, hörte ich sie noch über mich reden, doch verstand ich nicht, was sie sagten, oder nahm es nur noch am Rande wahr. Als ich die Tür zu meinem Zimmer schließlich hinter mir geschlossen hatte, wäre ich am liebsten einfach an ihr zu Boden gerutscht, doch sofort ärgerte ich mich nur einmal mehr über mich selbst und ging zum Fenster, das ich besser schon zuvor geschlossen hätte. Daraufhin stand ich dann nur etwas verloren in meinem angenehm dunklen Zimmer, hielt meine Arme eng um mich geschlungen und zitterte so sehr, weil es plötzlich unfassbar kalt war, dass ich befürchtete, zu zerbrechen. Mir war bewusst, dass es das auch zuvor schon gewesen sein musste, als ich noch auf dem Fensterbrett gesessen hatte, doch so wie da auch kein Schmerz war, wenn ich mich schnitt, hatte ich die Kälte gar nicht gespürt."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Wirklich kümmern konnte ich mich um sie jedoch auch nicht, denn während ich dort stand und weinte, zerfielen in mir die kläglichen Reste meiner eigenen Welt. Einer Welt, deren Fundament, seit sie knapp sechzehn Jahre zuvor entstanden war, immer mehr Risse bekommen hatte. Die ein Abbild meiner Selbst war und daher zeigte, wie ich Stück für Stück an der Welt und den Menschen zerbrach. Daneben waren es aber auch Veränderungen – gute wie schlechte – mit denen ich nur sehr schwer umgehen konnte. Und in diesem Moment wusste ich, dass in einer viel zu nahen Zukunft nichts mehr sein würde, wie es zuvor gewesen war. Einmal mehr würde sich alles ändern und ich hatte unheimliche Angst davor, dieses Mal endgültig daran kaputtzugehen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "In meinen sich überschlagenden Gedanken suchte ich nach einem Ausweg, obwohl ich wusste, dass es ihn nie gegeben hatte. Ich wollte nur noch weg, wusste jedoch, dass kein Ort existierte, an dem es mir besser gehen würde. Ich wollte nur, dass es aufhört, wusste jedoch, dass es nur immer noch schlimmer werden würde. Dass nie etwas besser werden würde. Ich wollte einfach sterben, doch auch davor fürchtete ich mich zu sehr."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Nachdem ich mir ein letztes Mal mit dem Ärmel meines Pullis die Tränen aus den Augen gewischt hatte, zog ich ihn und dann auch noch meine Hose aus und verkroch mich in meinem Bett, wo ich mich ganz klein machte und mir die Decke bis weit über den Kopf zog. Leise wimmerte ich in mich hinein, während ich in dieser unendlichen Traurigkeit ertrank, die meine kleine Welt schon immer als nicht enden wollender Regen heimgesucht hatte. Die mich überall hin begleitete."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "In diesem Moment war ich möglicherweise aber auch ein kleines bisschen ärgerlich, was nur in ganz wenigen Augenblicken meines Lebens passiert war, denn meist machte mich das, was die Menschen sich selbst, den anderen und der Welt antaten, nur unendlich betroffen und sprachlos. Damals jedoch konnte ich nicht anders, als sie stumm zu verfluchen. Weil ich ihnen jedoch trotzdem nicht wehtun wollte, weil ich mich nicht richtig traute, blieb ich selbst in meinen Gedanken eher flehend als anklagend und verzichtete weitestgehend auf allzu böse Worte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Obwohl ich gegen all das nicht ankam und wusste, dass es keinen Ausweg geben würde, floh ich doch zumindest in meinen Gedanken an jenen Ort, wo ich immer etwas Trost fand und mich – auch wenn ich meist wusste, dass ich mir nur etwas vormachte – nicht ganz so schrecklich allein fühlte. Ich floh zu ihr. Leider begleiteten mich all die Gedanken wie ein aufdringlicher Schatten und so erinnerte ich nicht mehr die schönen Momente mit ihr, sondern nur noch das unausweichliche Ende, das mich offenbar immer erwartete. Die Einsamkeit, die niemals vergehen würde."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schniefte noch einmal und öffnete die Augen. Um mich herum unter der Decke war es völlig finster und doch waren da unzählige kleine und verspielt tanzende Lichter, die immer wieder neue Formen annahmen. Kurz sah ich ihnen nur zu, dann schluckte ich schwer."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Warum hast du mich einfach alleingelassen? Was habe ich dir getan, dass du dich einfach nicht mehr bei mir meldest?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Die tanzenden Lichter, die sich fast wie ein Nebel verhielten, formten ihr Gesicht. Es wurde von langem Haar eingerahmt, das sich seidig und fließend in einem beruhigenden Wind zu bewegen schien, und obwohl da keine Farben waren, sah ich ihre immer aufgeweckten Augen, die sich nie für eine hatten entscheiden können."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Eigentlich freute ich mich immer sehr, wenn wir uns auf die eine oder andere Weise trafen. In diesem Moment machte es mich jedoch nur noch trauriger. „Was habe ich falsch gemacht? Wir wollten doch immer füreinander da sein. Wir wollten doch immer die besten Freundinnen bleiben.“ Etwas in mir verkrampfte sich. „Warum hast du mich einfach vergessen? Warum hast du mich hier zurückgelassen?“ Flehend sah ich das merkwürdige Lichterspiel an. „Warum kommst du nicht, um mich mitzunehmen? Um zu retten?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ihr Abbild verging und bildete sich neu. Sie war mir noch etwas näher, blieb jedoch unerreichbar."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich begann erneut zu weinen. „Warum hast du mich nicht mehr lieb, Lara? Warum ist da niemand, der mich jemals wirklich lieb gehabt hat? Warum… bin ich ganz allein.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie schien etwas zu sagen, was ich jedoch nicht verstand, dann lächelte sie leicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Obwohl ich wusste, was sie mir mitteilen wollte, hatte ich es nie geschafft, ihr zu glauben. Nie hatte es einen Grund gegeben, anzunehmen, dass irgendwann wieder alles gut werden würde. So war auch in diesem Moment alles, was mir blieb, mehr und mehr in den dunklen Abgrund zu stürzen, der mich bereits eine ganze Weile immer mehr auszufüllen schien."
+        },
+        {
+            "styles": [
+                "establisher"
+            ],
+            "de": "Außerhalb der Zeit<br>Zwischen den Realitäten<br>Lucis Erinnerungen"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Eine unnatürliche Stille hatte sich über die Stadt und, soweit ich das beurteilen konnte, auch die ganze Welt gelegt. Eine Stille, die nur von einem geisterhaften Wind gebrochen wurde, der an den Trümmern vorbei und durch die Ruinen zog. Diese Stille und dieser Wind waren alles, was übrig geblieben war von der Welt, die ich kannte. Um mich herum schien ein fürchterlicher Krieg alles verwüstet zu haben. Vielleicht hatte es aber auch ein Erdbeben gegeben oder einen verheerenden Sturm. Alle Gebäude waren mehr oder weniger eingestürzt, überall stiegen kleinere und größere Rauchsäulen auf, während sich auf den Straßen, die vielerorts aufgebrochen waren, Trümmer genauso wie die Wracks von Autos oder Trucks, Bussen und sogar Zügen, unter denen erstere zermalmt worden waren, wenn sie sich nicht ineinander verkeilt hatten, hoch auftürmten. Auch einige große Schiffe waren vom offenen Ozean herangebracht und weit ins Landesinnere getrieben worden. Welche Macht dazu im Stande sein mochte, hätte ich mir nicht einmal vorstellen können, wenn ich nicht so große Angst gehabt und mich getraut hätte, darüber nachzudenken. Alles war von einer dicken Staubsicht bedeckt und die einzigen Spuren, die ich in ihr finden konnte, hatte ich selbst hinterlassen, während ich in einer unnatürlichen und furchtbar trockenen Hitze über all die Trümmer hinweggestiegen und geklettert war."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ohne Zweifel befand ich mich in Cascadia. In der Stadt, in der ich geboren und aufgewachsen war. Links von mir ragten die Überreste der Festhalle auf, rechts hing noch das große Schild des Cascadia Bay Police Department an einer fast vollständig zerstörten Fassade und weiter vorn, wo einst der Stadtpark gelegen hatte, klaffte nur noch ein bodenloses Loch. Noch einmal wandte ich mich um und zu den Ruinen des Gerichtsgebäudes, wo ein großer schwarzer Rabe von einem langen Stahlstab, wie sie für den Stahlbetonbau verwendet wurden, auf mich herabsah. Er besaß einen deutlich nach unten gebogenen Schnabel und seine schwarzen Augen schienen mich zu durchdringen. Trotzdem, wohl weil er das einzige andere Lebewesen weit und breit zu sein schien, hatte ich den Eindruck, er sei mir gewogen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich verabschiedete mich jedoch von ihm, bevor er sein schwarzes Gefieder, das leicht blauviolett leuchtete, lockerte und mit einem lauten, scharfen „Kraa“ die Stille um uns herum zerriss. Daraufhin flog er davon und ich kletterte wieder von dem Bus herunter, denn ich hatte genug gesehen. Es war die Wirklichkeit. Es war mein Cascadia Bay. Und dann auch wieder nicht… Denn hinter und neben den bekannten Bauten standen riesige Türme, Wolkenkratzer in den unterschiedlichsten Formen. Auch sie waren teilweise ein- oder umgestürzt oder schienen einfach in der Mitte gebrochen zu sein. Sie gehörten nicht dorthin, doch das realisierte ich ebenso wenig wie den unnatürlichen und blutroten Himmel über mir."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich hatte keine Zeit, um mir darüber Gedanken zu machen, denn ich durfte sie nicht verlieren. Immer wieder tauchte sie kurz in den Schatten auf, saß auf den Trümmern oder lehnte mit einer Leichtigkeit, die in dieser versehrten Welt seltsam skurril wirkte, an einem der Autowracks, doch immer dann, wenn ich sie fast erreicht hatte, schien sie einfach zu verschwinden, wenn ich kurz nicht hinsah oder blinzelte. Und deshalb musste ich mich noch mehr beeilen, denn schon lange war ich auf der Suche nach ihr und nie war ich ihr so nah gewesen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "So kämpfte ich mich mühsam über Schutt und Trümmer und an all der Zerstörung vorbei, bis zu dem Gebäude an der Ecke zur Salem Avenue, wo sie gerade noch auf den Stufen einer Treppe gesessen hatte, die irgendjemand oder irgendetwas aus irgendeinem Haus gerissen haben musste. Als ich sie erreicht hatte, war sie jedoch fort. Ich war zu spät. Abermals. Und dennoch… ich gab nicht auf. Nie hätte ich sie aufgegeben. Ich erklomm die Stufen und sah die Main Street hinunter, die ich kaum wiedererkannte, doch im schwachen rötlichen Licht sah ich die verwüstete Straße dorthin führen, wo einst der Hafen gewesen war, nun jedoch eine Verwerfung eine hohe Wand geschaffen hatte, die sicherlich ein- oder zweihundert Meter hoch zu sein schien."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Es war schwer. Ich hatte kaum mehr Kraft. Sie führte mich bereits so lange durch dieses Niemandsland, dass meine Beine schmerzten und mir immer öfter schwindelte. Doch das alles konnte mich nicht aufhalten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Während ich das Gefühl hatte, als würde sich die Erde unter mir immer wieder bewegen, folgte ich ihr. Immer weiter folgte ich der Straße, bis vor zu dem, was vom Oregon Coast Highway noch übrig war, bis dorthin, wo sich die Erde hoch auftürmte, Wasser aus freiliegenden Rohren lief und dicke Kabel, aus denen Funken stoben, im Nichts endeten. Genau dort ragte das Stardust Building auf, das einzige Hochhaus, das es in Cascadia gegeben hatte. In meinem Cascadia. Seine Glasfassade war fast gänzlich gesplittert und an vielen Stellen war nur noch das Stahlbetonskelett übrig geblieben. Dort hatte sie zuletzt auf dem Dach eines Polizeiwagens gesessen, der wie alle anderen schien, als hätte er dort schon eine halbe Ewigkeit vor sich hin gerostet. Er stand direkt vor dem Eingang in das hohe Gebäude, das mit all dem Stahl und Beton einst überhaupt nicht nach Cascadia gepasst hatte, sich nun jedoch unauffällig in das Bild der Verwüstung fügte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich sah auf, doch musste ich mich schließlich an dem Wagen festhalten, da sich alles um mich zu drehen begann. Meine Kräfte verließen mich immer mehr und immer schneller. Doch das war nicht wichtig. Sie war hineingegangen. Ich hatte es nicht gesehen und da waren keine Spuren, doch ich wusste es. Ich spürte es. Also ging ich ihr hinterher. Ein anderes Auto schien durch die Fassade geschleudert worden zu sein. Ich stieg über Trümmer hinweg, die fast die gesamte Lobby ausfüllten und daher rührten, dass die Stockwerke darüber teilweise eingestürzt waren. Auch meine Hände, die von Kratzern und kleinen Schnitten übersäet waren, begannen unerträglich zu schmerzen und zitterten bei jeder Bewegung, doch ich musste weiter, denn da stand sie, oben, neben den Aufzügen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Also kletterte ich über die scharfkantigen Trümmer in eines der oberen Stockwerke, während um mich immer wieder Betonbrocken einschlugen oder Teile der Trümmerberge nachgaben. Schließlich hatte ich sie aber erreicht, die Stelle, die sie mir zuletzt gewiesen hatte. Die Aufzüge waren abgestürzt, doch das Treppenhaus daneben, das den Kern des Gebäudes bildete, schien weitestgehend in Ordnung zu sein. Ich wusste nicht warum, doch dort musste ich hinauf. Deshalb begann ich, die Stufen zu erklimmen. Eine nach der anderen, jede einzelne der mir endlos erscheinenden Stufen. Immer mehr zitterten meine Beine. Vielleicht war es aber auch das Haus, das unter dem Schrecken erbebte, der über diesen Ort hinwegzuziehen schien."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ewig war ich unterwegs gewesen und hatte doch nicht das Gefühl gehabt, auch nur ein Stück vorangekommen zu sein. Dennoch und nach mehreren Pausen, in denen ich nach ein wenig Atem hatte suchen müssen, stolperte ich schließlich durch einen Durchgang, der auf das große, flache Dach führte. Überall klafften Löcher, doch nun hatte ich es fast geschafft, denn keine dreißig Meter vor mir stand sie am bröckelnden Rand und sah in eine weite Ferne. Vorsichtig ging ich an den kleinen Abgründen vorbei, stets auf meine Schritte achten, um nicht zu fallen. Als ich dann plötzlich am Rand stand, sich weit unter mir die von der Verwerfung gespaltene Straße auftat, war sie verschwunden und dann doch… auch wieder nicht. Denn ich stand genau dort, wo sie eben noch verweilte und sah nun mit großen Augen, mit Fassungslosigkeit und Entsetzen in dieselbe weite Ferne."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "In alle Richtungen um mich herum stand der Horizont in Flammen und tauchte den Himmel in ein düsteres Rot, während die Welt überall auseinanderzubrechen schien. Selbst der Ozean schien gleichermaßen zu kochen und zu brennen. Von der Stadt war nicht viel übrig geblieben und auch die Bitterroot Academy, die mehr als einhundert Jahre in den Bergen über Cascadia gethront hatte, war in einem der riesigen Gräben verschwunden, die sich wie Wunden quer durch das riesige Gebirge zogen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Über mir gab es einen Lichtblitz und ein greller Feuerball jagte grollend und einen langen, dunklen Schweif hinter sich herziehend über mich hinweg, verschwand hinter den zerfurchten Hängen der Oregon Coast Range und ließ ein entsetzliches Inferno losbrechen, als er irgendwo dort, wo ich Portland vermutete, einschlug. Teile der Berge wurden von der Druckwelle weggesprengt und selbst in dieser großen Entfernung zu ihnen musste ich mich mit all meinen Kräften gegen diese Gewalt stemmen. Brennende Trümmer regneten vom Himmel und steckten nach und nach auch die Teile der Stadt in Brand, die bisher von den Feuern verschont geblieben waren, die bereits den Rest der Welt verschlungen hatten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Eines dieser Trümmerstücke, das wohl einst zu einer Brücke gehört haben musste und wie ein großer Teil ihrer Fahrbahn wirkte, schlug wenig später in die unteren Stockwerke des Stardust Buildings ein. Das Zittern des Gebäudes riss mich von meinen Beinen, doch konnte ich mich gerade noch festhalten, bevor ich durch eines der Löcher gefallen wäre. Das rettete mich jedoch nur kurz, denn für das Gebäude, das schon vorher stark beschädigt gewesen war, war dieser Einschlag endgültig zu viel. Erst langsam, dann aber immer schneller, gab es nach und stürzte ein. Ich suchte nach Halt, den ich jedoch nicht fand, und immer schneller raste ich dem Boden entgegen. Ihm und dem ohrenbetäubenden Lärm, der durch die sich verformenden und brechenden Stahl- und Betonelemente entstand, die tief unter mir durch das einstürzende Gebäude zermalmt wurden. Es gab nichts mehr, was ich tun konnte, deshalb schloss ich meine Augen, machte mich einmal mehr ganz klein und plötzlich war alles vorbei."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Als ich meine Augen wieder öffnete, kauerte ich am Strand – an unserem Strand – unweit der Klippe, auf der der Leuchtturm thronte, und alles wirkte wie immer. Eine wohlig warme Sonne schien hoch von einem blauen Himmel, während ein sanfter Wind den lieblichen Gesang munterer Vögel zu mir trug. Ich zwang mich auf die Beine, kaum noch in der Lage, aufrecht zu stehen, und schleppte mich in Richtung der kleinen Wellen, die sich immer wieder tapfer an den Strand kämpften, nur um sich jedes Mal erneut zurückziehen zu müssen. Dorthin, wo sie stand, zum Horizont sah und auf mich wartet. Wo sie auf mich wartete, weil sie mich brauchte, denn tief in mir wusste ich, dass etwas mit ihr nicht stimmte. Die dort aber gleichwohl wartete, weil <u>ich</u> sie brauchte. Weil wir es uns versprochen hatten. Deshalb würde mich nichts aufhalten. Nur deshalb würde ich mich wieder und immer wieder durch jede Hölle und jeden Alptraum kämpfen, nur um am Ende bei ihr sein zu können."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Fast hatte ich sie erreicht, als eine verschwommene, nur aus flüchtigen schwarzen Schatten gemachte Gestalt in einer beängstigenden Ruhe an mir vorbeischritt und sich in einem einzigen Moment neben sie stellte, ihr ganz beiläufig eine Waffe an den Kopf hielt und abdrückte. Unwillkürlich sank ich auf meine Knie, als die Kugel langsam auf der anderen Seite austrat, bevor dort ein baumartiges, merkwürdig verästeltes Gebilde aus ihm erwuchs. Noch bevor ich es wirklich realisiert hatte, wurde ein Teil ihres Kopfes nur noch einen grässlichen Krater hinterlassend davongeschleudert. Ich schrie einen tonlosen Schrei, als sich meine Welt erneut rot färbte und noch im selben Moment krachend in tausend Scherben zersprang."
+        }
+    ]
+}

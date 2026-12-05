@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 14: Staying True to Your Principles",
+        "de": "Lucis Suche - Akt 4 - Kapitel 14: Prinzipientreue"
+    },
+    "Keywords": {
+        "en": ["Principled Conviction", "Luci", "Lucienne Tynion", "Kristine Thornton", "Friendship", "Farewell", "Cascadia City Outreach", "CCO", "Social Work", "Street Outreach", "Bitterroot Academy", "Scholarship", "College", "New Beginnings", "Integrity", "Ideals", "Principles", "Corruption", "Politics", "Mayoral Election", "Mr. Thornton", "Family Conflict", "Joshua Thornton", "Truth", "Responsibility", "Courage", "Personal Growth", "Residence Hall", "Trust", "Sky", "Dakota", "Ronin", "Hope", "Growing Up", "Life Journey", "Self-Confidence"],
+        "de": ["Prinzipientreue", "Luci", "Lucienne Tynion", "Kristine Thornton", "Freundschaft", "Abschied", "Cascadia City Outreach", "CCO", "Sozialarbeit", "Streetwork", "Bitterroot Academy", "Stipendium", "College", "Neuanfang", "Integrität", "Ideale", "Prinzipien", "Korruption", "Politik", "Bürgermeisterwahl", "Mr. Thornton", "Familienkonflikt", "Joshua Thornton", "Wahrheit", "Verantwortung", "Mut", "Persönliche Entwicklung", "Wohnheim", "Vertrauen", "Sky", "Dakota", "Ronin", "Hoffnung", "Erwachsenwerden", "Lebensweg", "Selbstvertrauen"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she rises above herself, says her goodbyes with Kristine, and yet discovers that she has never been closer to her.",
+        "de": "Begleite Luci ein kleines Stück, während sie über sich hinauswächst, mit Kristine Abschied nimmt und ihr doch nie näher sein durfte."
+    },
+    "Characters": ["dakota", "joshua", "kristine", "liv", "luci", "mimi", "missWilliams", "missesCole", "misterThornton", "sky", "tris"],
+    "Places": ["bitterroot", "dormAtBitterroot", "cascadiaBay", "cco", "enchantedDreams"]
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mrs. Collins",
+        "de": "Lucis Suche - Addendum - Mrs. Collins"
+    },
+    "Keywords": {
+        "en": ["Mrs. Collins", "Psychotherapist", "Salem Academy for Psychotherapy", "Cold Treatment", "Emotional Detachment", "Condescension", "Lack of Compassion", "Patient Experience", "Fears and Concerns", "Emotional Harm", "Self-Doubt", "Self-Assertion", "Courage", "Liberation", "Confrontation", "Difficult Past", "Toxic Authority", "Mental Health", "Compassion", "Personal Growth"],
+        "de": ["Mrs. Collins", "Psychotherapeutin", "Salem Academy for Psychotherapy", "kalte Behandlung", "Gefühllosigkeit", "Herablassung", "fehlendes Mitgefühl", "Patientenerfahrung", "Ängste und Sorgen", "emotionale Verletzung", "Selbstzweifel", "Selbstbehauptung", "Mut", "Befreiung", "Konfrontation", "schwierige Vergangenheit", "toxische Autorität", "psychische Gesundheit", "Mitgefühl", "persönliches Wachstum"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on the psychotherapist Mrs. Collins, and discover why she would rather forget her altogether.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zur Psychotherapeutin Mrs. Collins und erfahre, warum sie sie eigentlich lieber nur vergessen will."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Leslie Collins",
+            "description": "Mrs. Collins showed Luci, at the very least, that there are some things one cannot simply learn, whether in psychotherapy or, perhaps, in any profession centered around working with people. She taught her that it is entirely possible to do everything right on a professional level and still cause profound harm to the person sitting across from you. Since she also appeared to be involved in research and teaching, one can only hope that her strengths proved more valuable there and led to better outcomes."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Leslie Collins",
+            "description": "Mrs. Collins hat zumindest Luci gezeigt, dass man in manchen Berufen, zum Beispiel in der Psychotherapie, aber wohl generell, wenn man mit Menschen arbeitet, nicht alles Lernen kann. Sie hat ihr gezeigt, dass man fachlich alles richtig machen und seinem Gegenüber doch sehr schaden kann. Da sie offenbar aber auch in Forschung und Lehre aktiv gewesen ist, bleibt zu hoffen, dass ihre Qualitäten dort zu einem brauchbareren Ergebnis führen."
+        }
+    }
+}

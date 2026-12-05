@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Lara",
+        "de": "Lucis Suche - Addendum - Lara"
+    },
+    "Keywords": {
+        "en": ["Lara", "Best Friend", "Childhood Friendship", "Luci", "Cascadia Bay", "Inseparable", "Trust", "Security", "Family", "Togetherness", "Childhood", "Adventures", "Hiking", "Nature", "Playing Pirates", "School Years", "First Meeting", "Admiration", "Inspiration", "Loss", "Moving Away", "Seattle", "Pen Friendship", "Separation", "Longing", "Memories", "Hope", "Secrets", "Mysterious Letter", "Reunion"],
+        "de": ["Lara", "beste Freundin", "Kindheitsfreundschaft", "Luci", "Cascadia Bay", "unzertrennlich", "Vertrauen", "Geborgenheit", "Familie", "Zusammenhalt", "Kindheit", "Abenteuer", "Wandern", "Natur", "Piraten spielen", "Schulzeit", "erste Begegnung", "Bewunderung", "Inspiration", "Verlust", "Wegzug", "Seattle", "Brieffreundschaft", "Trennung", "Sehnsucht", "Erinnerungen", "Hoffnung", "Geheimnisse", "mysteriöser Brief", "Wiedersehen"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Lara, who had been like a sister to her since earliest childhood, even though it would take her many years to truly understand what Lara meant to her.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Lara, die ihr seit frühster Kindheit wie eine Schwester gewesen ist, obwohl sie erst viel später begreifen sollte, was sie wirklich an ihr hatte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Larissa Maxine Lilienthal",
+            "description": "Raised as an only child in a poor yet deeply warm and loving family, Lara had always been content with what she had. Though she could hardly have been more different from Luci, the two became inseparable after they met. Not only was Lara a source of strength during their shared adventures, but she also saw something in Luci long before Luci herself ever could."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Larissa Maxine Lilienthal",
+            "description": "Aufgewachsen als Einzelkind in einer armen, aber sehr warmherzigen und liebevollen Familie, war Lara immer zufrieden mit dem, was sie hatte. Obwohl Luci ihr wohl unähnlicher nicht sein könnte, waren die beiden doch unzertrennlich, nachdem sie sich begegnet waren, denn nicht nur konnte sie stark für sie sein auf ihren gemeinsamen Abenteuern, sie hat schnell mehr in Luci gesehen, als sie selbst das je gekonnt hätte."
+        }
+    }
+}

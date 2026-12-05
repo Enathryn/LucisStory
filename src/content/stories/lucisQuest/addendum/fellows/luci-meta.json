@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Luci",
+        "de": "Lucis Suche - Addendum - Luci"
+    },
+    "Keywords": {
+        "en": ["Luci", "Lucienne Delilah Tynion", "Protagonist", "Self-Introduction", "Character Profile", "Coming of Age", "Outsider", "Introverted", "Shyness", "Loneliness", "Self-Doubt", "Depression", "Anxiety", "Social Anxiety", "Mental Health", "Identity", "Self-Reflection", "Family Conflicts", "Emotional Neglect", "Family Background", "Childhood", "Youth", "Friendship", "Lara", "Loss", "Longing", "Sense of Belonging", "Sadness", "Melancholy", "Nerd", "Fantasy", "Science Fiction", "Video Games", "World of Warcraft", "Music", "Gothic Metal", "Creativity", "Drawing", "Nature", "Forests", "Cascadia Bay", "Bullying", "Isolation", "Alcohol Abuse", "Self-Harm", "Search for Belonging", "Personal Growth", "Inner Demons", "Empathy", "Friendship and Loss"],
+        "de": ["Luci", "Lucienne Delilah Tynion", "Hauptfigur", "Selbstvorstellung", "Charakterprofil", "Coming-of-Age", "Außenseiterin", "Introvertiert", "Schüchternheit", "Einsamkeit", "Selbstzweifel", "Depression", "Ängste", "Soziale Phobie", "Psychische Gesundheit", "Identität", "Selbstreflexion", "Familienkonflikte", "Emotionale Vernachlässigung", "Elternhaus", "Kindheit", "Jugend", "Freundschaft", "Lara", "Verlust", "Sehnsucht", "Geborgenheit", "Traurigkeit", "Melancholie", "Nerd", "Fantasy", "Science-Fiction", "Videospiele", "World of Warcraft", "Musik", "Gothic Metal", "Kreativität", "Zeichnen", "Natur", "Wälder", "Cascadia Bay", "Mobbing", "Isolation", "Alkoholmissbrauch", "Selbstverletzung", "Suche nach Zugehörigkeit", "Persönliche Entwicklung", "Innere Dämonen", "Empathie", "Freundschaft und Verlust"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on herself, and how she tries not only to understand who she is, but above all to help you understand it as well, and how a turbulent past has shaped her into the person she is today.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu sich selbst und wie sie versucht, sich, vor allem aber dir zu vermitteln, wer sie ist und wie eine sehr bewegte Vergangenheit sie gerade so hat werden lassen."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Lucienne Delilah Tynion",
+            "description": "After a difficult childhood and adolescence in a wealthy yet emotionally distant family, where Lara was the only light in her life, Luci came dangerously close to breaking when Lara suddenly had to leave for Seattle. Ever since, she has felt like an outsider, struggling constantly with severe mental health challenges, self-doubt, and social isolation. Though she chose her own, at times questionable, way of coping with it all, and although she was never able to see it herself, she never gave up. In spite of everything, she remained true to who she was, proving that one does not have to embrace the darkness lurking within."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Lucienne Delilah Tynion",
+            "description": "Nach einer schwierigen Kindheit und Jugend in einer wohlhabenden, aber emotional kalten Familie, in der ihr einzig Lara ein Licht war, sodass sie fast daran zerbrochen wäre, als sie plötzlich nach Seattle hatte gehen müssen, fühlt sich Luci als Außenseiterin und kämpft permanent mit starken psychischen Problemen, Selbstzweifeln und sozialer Isolation. Obwohl sie einen eigenen, manchmal etwas bedenklichen Weg gewählt hat, um damit umzugehen, obwohl sie es nie so sehen konnte, hat sie nie aufgegeben. Trotz allem ist sie sich selbst treu geblieben, währen sie zeigt, dass man sich die Dunkelheit, die in einem lauert, nicht zu eigen machen muss."
+        }
+    }
+}

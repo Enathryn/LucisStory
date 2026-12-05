@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 12: Lost Friends",
+        "de": "Lucis Suche - Akt 4 - Kapitel 12: Verlorene Freunde"
+    },
+    "Keywords": {
+        "en": ["Lost Friends", "Luci", "Kathy", "Lara", "Ashley", "Nessie", "Bitterroot Academy", "Timeless Arts Gallery", "Seattle", "Friendship", "Nightmare", "Memories", "Self-Doubt", "Mental Health", "Therapy", "Coming of Age", "Hope", "Loss", "Home", "Art", "Application", "Plans for the Future", "Robin Williams", "Good Will Hunting", "What Dreams May Come", "Shakespeare", "Bitterroot", "Support", "The Next Chapter of Life", "Cascadia Bay", "Between Realities"],
+        "de": ["Verlorene Freunde", "Luci", "Kathy", "Lara", "Ashley", "Nessie", "Bitterroot Academy", "Timeless Arts Gallery", "Seattle", "Freundschaft", "Albtraum", "Erinnerungen", "Selbstzweifel", "Mentale Gesundheit", "Therapie", "Coming of Age", "Hoffnung", "Verlust", "Heimat", "Kunst", "Bewerbung", "Zukunftspläne", "Robin Williams", "Good Will Hunting", "What Dreams May Come", "Shakespeare", "Bitterroot", "Unterstützung", "Nächster Lebensabschnitt", "Cascadia Bay", "Zwischen den Realitäten"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while as she journeys from a suffocating nightmare into a place of carefree comfort, before finally finding the courage to follow an old dream.",
+        "de": "Begleite Luci ein kleines Stück von einem bedrückenden Alptraum bis zu unbeschwerter Geborgenheit, bevor sie den Mut aufbringt, einem alten Traum zu folgen."
+    },
+    "Characters": ["ashley", "esther", "kathy", "kristine", "luci", "missWilliams", "nessie"],
+    "Places": ["dormAtBitterroot", "lucisHome"]
+}

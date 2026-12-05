@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mrs. Kryll",
+        "de": "Lucis Suche - Addendum - Mrs. Kryll"
+    },
+    "Keywords": {
+        "en": ["Mrs. Kryll", "Bitterroot Academy", "Dean of Studies", "Art Studies", "Photography", "Art", "Artistic Education", "College Education", "Higher Education", "Orientation Program", "Ideals", "Self-Discovery", "Creativity", "Critical Thinking", "Conformity", "Performance Pressure", "Academic System", "Professors", "Lecturers", "Personal Growth", "Insight", "Initiative", "Educational Reality", "Coming of Age", "Life Experience", "Reflection", "Memories", "Understanding of Art", "Conflict Between Ideals and Reality", "Personal Journey"],
+        "de": ["Mrs. Kryll", "Bitterroot Academy", "Studiendekanin", "Kunstwissenschaft", "Fotografie", "Kunst", "Künstlerische Ausbildung", "Studium", "Hochschule", "Einführungsveranstaltung", "Ideale", "Selbstfindung", "Kreativität", "Kritisches Denken", "Konformität", "Leistungsdruck", "Akademisches System", "Professoren", "Dozenten", "Persönliche Entwicklung", "Erkenntnis", "Eigeninitiative", "Bildungsrealität", "Erwachsenwerden", "Lebenserfahrung", "Reflexion", "Erinnerungen", "Kunstverständnis", "Widerspruch zwischen Ideal und Realität", "Persönlicher Weg"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s conflicted thoughts on Mrs. Kryll, the dean of studies for the Faculty of the Science of Art at Bitterroot Academy.",
+        "de": "Tauche tiefer ein in Lucis zwiespältigen Gedanken zu Mrs. Kryll, der Studiendekanin der kunstwissenschaftlichen Fakultät an der Bitterroot Academy."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Beverly Kryll",
+            "description": "Although Mrs. Kryll always made a point of presenting herself as approachable in her role as dean of studies for the Faculty of the Science of Art at Bitterroot Academy, she was, above all else, a cog in the institutional machine. To Luci, and likely to many others, she therefore embodied both the ideal of a higher education centered on self-discovery and personal growth, and its darker sides: relentless performance pressure, systemic inequities, and a system of higher learning that is, first and foremost, a profit-driven enterprise."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Beverly Kryll",
+            "description": "Obwohl Mrs. Kryll sich in ihrer Rolle als Studiendekanin der kunstwissenschaftlichen Fakultät an der Bitterroot Academy stets beton nahbar gab, war sie doch vor allem ein Zahnrädchen im institutionellen Betrieb. Für Luci, und sicher auch viele andere, verkörperte sie daher gleichzeitig das Ideal eines Studiums, in dem Selbstfindung und persönliches Wachstum im Vordergrund stehen sollten, aber auch die Schattenseiten wie Leistungsdruck, systemische Ungleichbehandlung und eine höhere Bildung, die vor allem eine gewinnorientierte Unternehmung ist."
+        }
+    }
+}

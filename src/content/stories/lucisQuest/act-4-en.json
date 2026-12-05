@@ -1,0 +1,19 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "act": 4,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Act 4: Emptiness"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Which chapter from the fourth act would you like to read?"
+        }
+    ]
+}

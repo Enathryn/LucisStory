@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 5: Overzealousness and Distraction",
+        "de": "Lucis Suche - Akt 4 - Kapitel 5: Übereifer und Zerstreuung"
+    },
+    "Keywords": {
+        "en": ["Overeagerness and Distraction", "Luci", "Kathy", "Liv", "Ashley", "Kristine", "Lara", "Fiona", "Eugene", "University of Oregon", "Jordan Schnitzer Museum of Art", "Hult Center for the Performing Arts", "Willamette River", "Art", "Comics", "Batman", "Exhibition", "Pop Culture", "Friendship", "Self-Discovery", "Exam Anxiety", "Bitterroot Academy", "Enchanted Dreams", "Coming of Age", "Creativity", "Mentorship", "Memories", "Loss", "Hope", "Faith", "Personal Growth"],
+        "de": ["Übereifer und Zerstreuung", "Luci", "Kathy", "Liv", "Ashley", "Kristine", "Lara", "Fiona", "Eugene", "University of Oregon", "Jordan Schnitzer Museum of Art", "Hult Center for Performing Arts", "Willamette River", "Kunst", "Comics", "Batman", "Ausstellung", "Popkultur", "Freundschaft", "Selbstfindung", "Prüfungsangst", "Bitterroot Academy", "Enchanted Dreams", "Coming of Age", "Kreativität", "Mentorenschaft", "Erinnerungen", "Verlust", "Hoffnung", "Glaube", "Persönliche Entwicklung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Kathy for a little while into an unfamiliar yet promising world, one where there is not only so much to discover and learn, but where everything seems just a little lighter.",
+        "de": "Begleite Luci und Kathy ein kleines Stück in eine unbekannte und doch verheißungsvolle Welt, in der es nicht nur viel zu entdecken oder erfahren gibt, sondern alles ein wenig leichter scheint."
+    },
+    "Characters": ["ashley", "dakota", "kathy", "kristine", "lara2", "liv", "luci", "mimi", "missWilkerson", "sky"],
+    "Places": ["bitterroot", "enchantedDreams"]
+}

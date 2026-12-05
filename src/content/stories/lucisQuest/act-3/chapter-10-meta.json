@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 10: A Rude Awakening",
+        "de": "Lucis Suche - Akt 3 - Kapitel 10: Böses Erwachen"
+    },
+    "Keywords": {
+        "en": ["Rude Awakening", "Luci", "Lucienne Tynion", "Lara", "Esther", "Tessie", "Greg", "Stanley Hall Asylum", "Psychiatry", "Mental Health", "Involuntary Commitment", "Depression", "Dissociation", "Loss of Control", "Trauma", "Friendship", "Fear", "Despair", "Isolation", "Hospitalization", "Self-Discovery", "Memories", "Art", "Drawing", "Hope", "Coming of Age", "Cascadia Bay"],
+        "de": ["Böses Erwachen", "Luci", "Lucienne Tynion", "Lara", "Esther", "Tessie", "Greg", "Stanley Hall Asylum", "Psychiatrie", "Psychische Gesundheit", "Zwangseinweisung", "Depression", "Dissoziation", "Verlust der Kontrolle", "Trauma", "Freundschaft", "Angst", "Verzweiflung", "Isolation", "Klinikaufenthalt", "Selbstfindung", "Erinnerungen", "Kunst", "Zeichnen", "Hoffnung", "Coming of Age", "Cascadia Bay"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness her awaken from one nightmare only to find herself trapped within another. This time, however, she does not have to face it alone.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie sie aus einem Alptraum erwacht, nur um neuerlich in einem gefangen zu sein, obwohl sie sich diesem dann nicht mehr allein stellen muss."
+    },
+    "Characters": ["esther", "greg", "kathy", "kristine", "lara2", "luci"],
+    "Places": ["bitterroot", "chinook", "stanleyHall"]
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Cascadia City Outreach",
+        "de": "Lucis Suche - Addendum - Cascadia City Outreach"
+    },
+    "Keywords": {
+        "en": ["Cascadia City Outreach", "CCO", "Social Work", "Street Outreach", "Nonprofit Organization", "Cascadia", "Oregon Community Alliance", "OCA", "Poverty Reduction", "Homelessness", "Substance Abuse", "Mental Illness", "Family Support", "Counseling", "Solidarity", "Social Change", "Funding Challenges", "Volunteer Work", "Professional Social Work", "Wishram Park", "Warehouse", "Donations", "Relief Supplies", "Hygiene Products", "Sleeping Bags", "Support Network", "Kristine", "Mentor", "Humanity", "Moral Compass", "Providing Help", "Responsibility", "Social Inequality", "Exclusion", "Compassion", "Personal Memory", "Luci", "Community Engagement", "Trust", "Hope"],
+        "de": ["Cascadia City Outreach", "CCO", "Sozialarbeit", "Straßensozialarbeit", "Gemeinnütziger Verein", "Cascadia", "Oregon Community Alliance", "OCA", "Armutsbekämpfung", "Obdachlosigkeit", "Suchtprobleme", "Psychische krankungen", "Familienhilfe", "Beratung", "Solidarität", "Gesellschaftlicher Wandel", "Finanzierungsprobleme", "Ehrenamt", "Professionelle Sozialarbeit", "Wishram Park", "Lagerhalle", "Spenden", "Hilfsgüter", "Hygieneartikel", "Schlafsäcke", "Unterstützungsnetzwerk", "Kristine", "Mentorin", "Menschlichkeit", "Moralischer Kompass", "Hilfeleistung", "Verantwortung", "Soziale Ungleichheit", "Ausgrenzung", "Mitgefühl", "Persönliche Erinnerung", "Luci", "Engagement", "Vertrauen", "Hoffnung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on the CCO and discover not only more about this slightly surreal place, but also the everyday suffering that so often goes unnoticed, as well as the selfless dedication of those who strive to help.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zum CCO und erfahre dadurch nicht nur mehr über diesen ein wenig surrealen Ort, sondern auch alltägliches und dadurch oft unsichtbares Leid, aber ebenso aufopferungsvolle Hilfe."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "Cascadia City Outreach",
+            "description": "Cascadia City Outreach (CCO) is a non-profit organization, though one that depends on a profit-driven parent association, dedicated to supporting young people through street outreach programs. In recent years, however, social and especially economic changes have led its committed volunteers to extend their efforts far beyond that original mission. To the best of their abilities, they now also care for all those who have nowhere else to turn, offering support, and a place of refuge to people who might otherwise be left without either."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Cascadia City Outreach",
+            "description": "Cascadia City Outreach (CCO) ist ein gemeinnütziger, jedoch von einer gewinnorientierten Dachgesellschaft abhängiger Verein, der sich über Straßensozialarbeit um junge Menschen kümmert. Durch die gesellschaftlichen, vor allem aber auch wirtschaftlichen Veränderungen der jüngeren Vergangenheit, kümmern sich engagierte Helfer, soweit es ihnen möglich ist, mittlerweile jedoch auch um alle anderen Menschen, die ansonsten keinen Ort haben, an dem sie Obdach oder Unterstützung finden. "
+        }
+    }
+}

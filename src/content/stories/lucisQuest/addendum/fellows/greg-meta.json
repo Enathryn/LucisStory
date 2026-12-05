@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Greg",
+        "de": "Lucis Suche - Addendum - Greg"
+    },
+    "Keywords": {
+        "en": ["Greg", "Nurse", "Stanley Hall Asylum", "Clinic", "Psychiatry", "Patients", "Luci", "Compassion", "Humanity", "Kindness", "Consideration", "Gratitude", "Trust", "Hope", "Support", "Human Warmth", "Exceptional Person", "Recovery", "Isolation", "Being Taken Seriously", "Empathy", "Life in a Psychiatric Hospital", "Positive Memory", "Difficult Circumstances", "Ray of Hope"],
+        "de": ["Greg", "Pfleger", "Stanley Hall Asylum", "Klinik", "Psychiatrie", "Patienten", "Luci", "Mitgefühl", "Menschlichkeit", "Freundlichkeit", "Rücksicht", "Dankbarkeit", "Vertrauen", "Hoffnung", "Unterstützung", "Menschliche Wärme", "Ausnahmeperson", "Genesung", "Isolation", "Ernstgenommen werden", "Empathie", "Klinikalltag", "Positive Erinnerung", "Schwierige Umstände", "Lichtblick"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Greg, who showed her that even within a system built on coercion and cold detachment, it is still possible to act with compassion and humanity.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Greg, der ihr gezeigt hat, dass man selbst in einem System des Zwanges und der Kälte noch mitfühlend und menschlich agieren kann."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Greg Jeanty",
+            "description": "As an orderly at Stanley Hall Asylum, Greg may not have held the most prestigious position within the institution, yet he likely showed not only Luci, that he and his often remarkably dedicated and compassionate colleagues accomplished far more than a passing observer might ever notice."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Greg Jeanty",
+            "description": "Als Pfleger im Stanley Hall Asylum scheint Greg dort nicht die bedeutungsvollste Position bekleidet zu haben, doch hat er wahrscheinlich nicht nur Luci schnell gezeigt, dass er und seine oft sehr aufopferungs- und verständnisvollen Kollegen und Kolleginnen doch weit mehr leisten, als dem flüchtigen Beobachter ins Auge fallen mag."
+        }
+    }
+}

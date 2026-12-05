@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1 - Chapter 5: Displacement Activity",
+        "de": "Lucis Suche - Akt 1 - Kapitel 5: Übersprungshandlung"
+    },
+    "Keywords": {
+        "en": ["Cascadia Bay", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Chinook High School", "Nightmare", "Friendship", "Bullying", "School", "Memories", "Suspension", "Art Class", "Ms. Williams", "Tris Conrad", "Coming of Age", "Isolation", "Self-Doubt"],
+        "de": ["Cascadia Bay", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Chinook High School", "Albtraum", "Freundschaft", "Mobbing", "Schule", "Erinnerungen", "Suspension", "Kunstkurs", "Ms. Williams", "Tris Conrad", "Coming of Age", "Isolation", "Selbstzweifel"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness the one time she finds the courage to stand up for herself, only to wish in the end that she had silently endured the insults and harassment once more instead.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie sie nur ein einziges Mal den Mut aufbringt, für sich einzustehen, die Beleidigungen und Schikanen am Ende aber lieber einmal mehr stumm ertragen hätte."
+    },
+    "Characters": ["principalBoyd", "kathy", "lara", "luci", "mia", "missWilliams", "missesAvena", "missesCole", "sophie", "tris"],
+    "Places": ["cascadiaBay", "chinook", "larasOldHome", "lucisHome"]
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Luci's Mother",
+        "de": "Lucis Suche - Addendum - Lucis Mutter"
+    },
+    "Keywords": {
+        "en": ["Luci's Mother", "Veronica", "Mother-Daughter Relationship", "Emotional Distance", "Neglect", "Self-Discovery", "Self-Fulfillment", "Family Conflict", "Only Child", "Childhood", "Boise", "Idaho", "Poverty", "Social Mobility", "Beauty", "Vanity", "Status Symbols", "Fashion", "Superficiality", "Opportunism", "University of California, Berkeley", "Wealth", "Broken Dreams", "Actress", "Singer", "Alienation", "Grandparents", "Cutting Off Contact", "Lack of Closeness", "Longing for a Mother's Love", "Understanding", "Forgiveness", "Search for Identity", "Family Drama", "Character Portrait"],
+        "de": ["Lucis Mutter", "Veronica", "Mutter-Tochter-Beziehung", "emotionale Distanz", "Vernachlässigung", "Selbstfindung", "Selbsterfüllung", "Familienkonflikt", "Einzelkind", "Kindheit", "Boise", "Idaho", "Armut", "sozialer Aufstieg", "Schönheit", "Eitelkeit", "Statussymbole", "Mode", "Oberflächlichkeit", "Opportunismus", "Universität Berkeley", "Reichtum", "gescheiterte Träume", "Schauspielerin", "Sängerin", "Entfremdung", "Großeltern", "Kontaktabbruch", "fehlende Nähe", "Kindheitssehnsucht", "Verständnis", "Vergebung", "Identitätssuche", "Familiendrama", "Charakterporträt"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on her mother and discover why, until the very end, she never thought badly of her, even though she was only rarely able to meet Luci’s emotional needs.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu ihrer Mutter und erfahre, warum sie bis zuletzt nicht schlecht von ihr gedacht hat, obwohl sie Lucis Bedürfnissen nur selten gerecht werden konnte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Veronica Tynion",
+            "description": "Veronica, Luci’s mother, is a tragic reminder that people can be broken not only by dreams that remain out of reach, but also by those that come true. That even the greatest happiness can give way to bitterness and emotional coldness. In the end, she was always searching, always driven by something beyond her grasp. As a result, she too often overlooked what was standing right beside her and looking up to her: her only daughter, who never wanted anything more than her love."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Veronica Tynion",
+            "description": "Veronica, Lucis Mutter, zeigt in bedauerlicher Weise, dass es möglich ist, sowohl an Träumen, die einem verwehrt bleiben, als auch an solchen, die sich erfüllen, zu zerbrechen. Dass manchmal selbst das größte Glück nur Bitterkeit und Kälte bringen kann. Am Ende war sie immer auf der Suche und immer getrieben, sodass sie das, was oft direkt neben ihr stand und zu ihr aufsah, ihre einzige Tochter, die nie mehr als ihre Liebe wollte, viel zu oft übersehen hat."
+        }
+    }
+}

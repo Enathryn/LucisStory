@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 14: At the Mercy of Others",
+        "de": "Lucis Suche - Akt 3 - Kapitel 14: Fremdbestimmt"
+    },
+    "Keywords": {
+        "en": ["Controlled by Others", "Luci", "Lucienne", "Lara", "Esther", "Tess", "Kathy", "Dr. Talbot", "Stanley Hall", "Cascadia Bay", "Psychiatry", "Psychiatric Hospital", "Forensic Psychiatry", "Friendship", "Trust", "Isolation", "Helplessness", "Self-Determination", "Loss of Autonomy", "Involuntary Treatment", "Medication", "Mental Health", "Depression", "Eating Disorder", "Eating Disorder Support Group", "Trauma", "Loss", "Loneliness", "Dissociation", "Anxiety", "Despair", "Memories", "Inner Voices", "Reality and Perception", "Life in a Psychiatric Hospital", "Hope", "Humanity", "Coming of Age", "Emotional Healing", "Self-Discovery"],
+        "de": ["Fremdbestimmt", "Luci", "Lucienne", "Lara", "Esther", "Tess", "Kathy", "Dr. Talbot", "Stanley Hall", "Cascadia Bay", "Psychiatrie", "Psychiatrische Klinik", "Forensik", "Freundschaft", "Vertrauen", "Isolation", "Hilflosigkeit", "Selbstbestimmung", "Fremdbestimmung", "Zwangsbehandlung", "Medikation", "Psychische Gesundheit", "Depression", "Essstörung", "Essgruppe", "Trauma", "Verlust", "Einsamkeit", "Dissoziation", "Angst", "Verzweiflung", "Erinnerungen", "Innere Stimmen", "Realität und Wahrnehmung", "Klinikalltag", "Hoffnung", "Menschlichkeit", "Coming of Age", "Emotionale Heilung", "Selbstfindung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while on a path that holds nothing but new depths of despair for her, as even the last remnants of her self-determination are taken away.",
+        "de": "Begleite Luci ein kleines Stück ihres Weges, der nur neuerliche Abgründe für sie bereithält, während ihr auch noch das letzte bisschen Selbstbestimmtheit genommen wird."
+    },
+    "Characters": ["esther", "jack", "kathy", "lara2", "liv", "luci", "missesTalbot"],
+    "Places": ["stanleyHall"]
+}

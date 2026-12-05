@@ -1,0 +1,43 @@
+{
+    "lang": "en",
+    "type": "About",
+    "identifier": "lucisOrigin",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "How Luci’s Story Came to Be"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "When I tried writing again ten years ago, my first project was an original fantasy novel. I had envisioned it as a trilogy, but set it aside after a part and a half and began something new with everything I had learned."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "For the next six years, I told a very long story (or fanfiction) set in the Life is Strange universe. It was the very story I would have liked to experience myself. More than anything, though, it became a way for me to live with my loneliness. Writing it down—and, in doing so, telling it to myself—made me feel as though I could stay close to the two of them, Max and Chloe. It gave me so much. Far more than I could have imagined at the beginning."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "When I finally finished the thirteenth book—and, with it, the fifth part of this story—it left a void in me that I could not fill. Though, after all those years, I had meant to turn my attention elsewhere, I missed writing and this—strange as it may seem—form of companionship terribly. So I began to flesh out Luci’s story, which had already taken shape, in miniature, as a story within Max and Chloe’s own. I also drew on elements from my earlier works (some may have noticed echoes of another, much smaller coastal town in Oregon—and perhaps of its inhabitants, too)."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "As with Max and Chloe, I had meant this to be a short project. Before long, though, I realized I was once again creating something much larger—and by larger I simply mean something more extensive, or something that quickly came to hold far greater meaning for me."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Though I find it deeply regrettable that this has become something one must point out, I want to mention here that Luci’s story was created entirely without the use of generative AI."
+        }    
+    ]
+}

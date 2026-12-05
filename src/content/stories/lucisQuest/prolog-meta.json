@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Prologue: Shadows of the Past",
+        "de": "Lucis Suche - Prolog: Schatten der Vergangenheit"
+    },
+    "Keywords": {
+        "en": ["Luci", "Lucienne Delilah Tynion", "Lara", "Cascadia Bay", "Oregon", "Loneliness", "Friendship", "Loss", "Adolescence", "Mental Health", "Self-Discovery", "Family Conflict", "Memories", "Dream Sequences", "Depression", "Hope", "Seattle", "Coming-of-Age"],
+        "de": ["Luci", "Lucienne Delilah Tynion", "Lara", "Cascadia Bay", "Oregon", "Einsamkeit", "Freundschaft", "Verlust", "Jugend", "Psychische Belastung", "Selbstfindung", "Familienkonflikte", "Erinnerungen", "Traumsequenz", "Depression", "Hoffnung", "Seattle", "Coming of Age"]
+    },
+    "SiteDescription": {
+        "en": "Go back with Luci two years in time and experience one of the most defining days of her young life, learning of familial coldness and an all-consuming longing.",
+        "de": "Gehe mit Luci zwei Jahre zurück und erlebe einen der prägendsten Tage in ihrem jungen Leben, erfahre von familiärer Kälte und einer alleseinnehmenden Sehnsucht."
+    },
+    "Characters": ["lara", "luci", "lucisFather", "lucisMother", "mary", "frank"],
+    "Places": ["cascadiaBay", "lighthouse", "lucisParentsHouse"]
+}

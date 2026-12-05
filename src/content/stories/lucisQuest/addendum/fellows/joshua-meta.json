@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Joshua",
+        "de": "Lucis Suche - Addendum - Joshua"
+    },
+    "Keywords": {
+        "en": ["Joshua Thornton", "Neighbor", "High School", "Cascadia Bay", "Thornton Family", "Wealth", "Privilege", "Arrogance", "Aggression", "Manipulation", "Abuse of Power", "Family Influence", "Outsider", "Pity", "Prejudice", "Misunderstanding", "The Past", "Character Development", "Responsibility", "Psychological Burden", "Identity", "Dual Personality", "Art", "Empathy", "Lost Potential", "Social Criticism", "Fate", "Hidden Truth", "Free Will", "Tragic Figure"],
+        "de": ["Joshua Thornton", "Nachbar", "High School", "Cascadia Bay", "Thornton-Familie", "Reichtum", "Privilegien", "Arroganz", "Aggressivität", "Manipulation", "Machtmissbrauch", "Familieneinfluss", "Außenseiter", "Mitleid", "Vorurteile", "Missverständnis", "Vergangenheit", "Charakterentwicklung", "Verantwortung", "Psychische Belastung", "Identität", "Doppelte Persönlichkeit", "Kunst", "Empathie", "Verlorenes Potenzial", "Gesellschaftskritik", "Schicksal", "Verborgene Wahrheit", "Freier Wille", "Tragische Figur"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Joshua and discover why he so often made things unnecessarily difficult for her and those around him, yet why she could never quite bring herself to think badly of him.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Joshua und erfahren, warum er es ihr und anderen oft unnötig schwer gemacht hat, sie aber trotzdem nie schlecht über ihn denken wollte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Joshua Reginald Thornton",
+            "description": "While Joshua could easily and rather exhaustively be described as the spoiled, arrogant, and self-centered heir of an extraordinarily wealthy and influential family, he was, in truth, much more than that. In the end, he was chiefly a victim of his narcissistic and domineering father, a man he had gradually come to resemble more and more in his relentless search for recognition and purpose."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Joshua Reginald Thornton",
+            "description": "Obwohl man Joshua sicher als verwöhnten, eingebildeten und selbstsüchtigen Spross einer sehr wohlhabenden und einflussreichen Familie erschöpfend beschreiben könnte, ist er doch weit mehr und am Ende nur das Opfer seines narzisstischen und gebieterischen Vaters, dem er auf der Suche nach Anerkennung und Bedeutung immer ähnlicher geworden war."
+        }
+    }
+}

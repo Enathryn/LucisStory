@@ -1,0 +1,257 @@
+#storyInfoLink {
+    cursor: pointer;
+}
+
+#storyInfoLink:not(.inactive) {
+    color: var(--darkBlue);
+    cursor: pointer;
+}
+
+.dark #storyInfoLink:not(.inactive) {
+    color: var(--lightBlue);
+}
+
+.text, .establisher {
+    font-family: 'Garamond';
+    color: var(--normalText);
+    hyphens: auto;
+}
+
+.establisher {
+    text-align: right;
+}
+
+.actHeading, .chapterHeading, .titleHeading {
+    font-family: 'LucisHandwriting';
+    text-align: center;
+    color: var(--greenHighlighting);
+}
+
+.actHeading, .titleHeading {
+    font-size: var(--vLargeFontSize);
+}
+
+.chapterHeading {
+    font-size: var(--largeFontSize);
+}
+
+.titleHeading {
+    margin-bottom: 0;
+    padding: 0;
+}
+
+.titleSubHeading {
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 15%;
+    font-family: 'Garamond';
+    color: black;
+}
+
+.dark .titleSubHeading {
+    color: white;
+}
+
+.thought {
+    font-style: italic;
+}
+
+.speech, .thought, .mailHeadInfo {
+    color: black;
+}
+
+.dark .speech, .dark .thought, .dark .mailHeadInfo {
+    color: white;
+}
+
+.letter, .diaryEntry, .article {
+    margin-block: 6px;
+    text-align: left;
+    color: var(--normalText);
+}
+
+.article {
+    text-align: justify;
+    hyphens: auto;
+    font-family: 'Domine';
+    font-size: 85%;
+    line-height: 125%;
+}
+
+
+/* MAILS */
+
+.mailOwn, .mailReceived {
+    margin-block: 0;
+}
+
+p.mailOwn:not(:has(+ p.mailOwn)), p.mailReceived:not(:has(+ p.mailReceived)) {
+  margin-bottom: 30px;
+}
+
+.mailHeadOwn, .mailHeadReceived, .mailOwn, .mailReceived {
+    font-family: 'CascadiaCode';
+    color: var(--normalText);
+    font-size: 85%;
+}
+
+.mailHeadOwn, .mailOwn, .mailReceived {
+    text-align: left;
+}
+
+.mailHeadReceived {
+    text-align: right;
+}
+
+/* .mailOwn + .mailHeadReceived, .mailOwn{
+    margin-bottom: 50px;
+} */
+
+/* MESSAGES */
+
+.messageHeadOwn, .messageOwn, .messageHeadReceived, .messageReceived {
+    hyphens: none;
+}
+
+.messageHeadOwn, .messageHeadReceived {
+    text-decoration: underline;
+    font-size: 90%;
+}
+
+.messageHeadOwn {
+    color: var(--greenHighlighting);
+}
+
+.messageHeadOwn, .messageOwn {
+    display: inline-block;
+    text-align: left;
+    margin-right: 15%;
+}
+
+.messageHeadReceived {
+    color: var(--turquoise);
+}
+
+p:has(.messageHeadReceived),
+p:has(.messageReceived) {
+    text-align: right;
+}
+
+.messageHeadReceived, .messageReceived {
+    display:inline-block;
+    text-align: right;
+    margin-left: 15%;
+}
+
+/* HANDWRITING */
+
+.handwritingLuci {
+    font-family: 'LucisHandwriting';
+    font-size: 170%;
+    line-height: 90%;
+    hyphens: none;
+}
+
+.handwritingLara {
+    font-family: 'LarasHandwriting';
+    font-size: 175%;
+    line-height: 90%;
+    hyphens: none;
+}
+
+.handwritingLucisGrandparents {
+    font-family: 'LucisGrandparentsHandwriting';
+    font-size: 175%;
+    line-height: 100%;
+    word-spacing: 2%;
+    hyphens: none;
+}
+
+.handwritingFantasy {
+    font-family: 'FantasyHandwriting';
+    font-size: 150%;
+    line-height: 100%;
+    hyphens: none;
+}
+
+.handwritingKathy {
+    font-family: 'KathyHandwriting';
+    font-size: 115%;
+    line-height: 100%;
+    /* word-spacing: 2%; */
+    hyphens: none;
+}
+
+.handwritingJenna {
+    font-family: 'JennaHandwriting';
+    font-size: 150%;
+    line-height: 90%;
+    /* word-spacing: 2%; */
+    hyphens: none;
+}
+
+.handwritingEmily {
+    font-family: 'EmilyHandwriting';
+    font-size: 110%;
+    line-height: 110%;
+    word-spacing: 5%;
+    hyphens: none;
+}
+
+.handwritingYearBook {
+    font-family: 'YearBookHandwriting';
+    font-size: 150%;
+    line-height: 100%;
+    word-spacing: 2%;
+    hyphens: none;
+}
+
+.handwritingThornton {
+    font-family: 'ThorntonHandwriting';
+    font-size: 185%;
+    line-height: 100%;
+    hyphens: none;
+}
+
+.noHandwriting{
+    font-family: 'Garamond';
+    color: var(--normalText);
+    hyphens: auto;
+    font-size: 100%;
+    line-height: normal;
+    word-spacing: normal;
+}
+
+
+
+.highlighted {
+    background-color: var(--greenHighlighting) !important;
+    padding: 5px;
+    color: black;
+}
+
+/* IMAGES */
+
+.chapterImage {
+    width: auto;
+    height: auto;
+    display: block;
+}
+
+.bitterrootDormLayoutImg {
+    cursor: pointer;
+    content: url("/assets/images/layout/bitterrootDormBrightSmall-en.jpg");
+}
+
+.dark .bitterrootDormLayoutImg {
+    content: url("/assets/images/layout/bitterrootDormDarkSmall-en.jpg");
+}
+
+.bitterrootMainLayoutImg {
+    cursor: pointer;
+    content: url("/assets/images/layout/bitterrootMainBuildingBrightSmall-en.jpg");
+}
+
+.dark .bitterrootMainLayoutImg {
+    content: url("/assets/images/layout/bitterrootMainBuildingDarkSmall-en.jpg");
+}

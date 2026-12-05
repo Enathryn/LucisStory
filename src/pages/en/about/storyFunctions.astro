@@ -1,0 +1,38 @@
+---
+
+import ChapterReader from "../../../components/contentReader.astro";
+import PageInfo from "../../../components/pageInfo.astro";
+import Data from "../../../content/about/storyFunctions-en.json";
+import MetaData from "../../../content/about/storyFunctions-meta.json";
+import { navPathRootEn } from "../../../scripts/navigationRoot";
+import { countWords } from "../../../scripts/wordCount.ts"; 
+
+const language = "en";
+const filePath = new URL("../../../content/about/storyFunctions-en.json", import.meta.url);
+const computedWordCount = countWords(Data.Data, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+
+---
+
+<ChapterReader 
+  contentID="about_storyFunctions"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn + " > Project Background > Useful features"}
+  language={language}
+  paragraphs={Data.Data}
+  kind="about"
+>
+
+<p class="pageBottomLink backLink"><a href="/en/about/" lang={language}>
+  Back to the overview.
+</a></p>
+
+<script>
+    import "../../../scripts/functionHandler.js";
+</script>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={0}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

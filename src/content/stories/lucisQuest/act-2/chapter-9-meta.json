@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 9: Fragile Hope",
+        "de": "Lucis Suche - Akt 2 - Kapitel 9: Zerbrechliche Hoffnung"
+    },
+    "Keywords": {
+        "en": ["Fragile Hope", "Luci", "Lucienne Delilah Tynion", "Lara", "Kathy Villars", "Kristine", "Cascadia City Outreach", "CCO", "Cascadia Bay", "Hope", "Existential Anxiety", "Mental Health", "Panic Attack", "Friendship", "Support", "Social Services", "SNAP", "Housing Stability", "Self-Doubt", "Trauma", "Cyberbullying", "Bullying", "Tris", "Chinook High School", "New Beginnings", "Homelessness", "Commitment", "Volunteer Work", "Music", "Acoustic Guitar", "Black Attic", "Coming of Age", "Vulnerability"],
+        "de": ["Zerbrechliche Hoffnung", "Luci", "Lucienne Delilah Tynion", "Lara", "Kathy Villars", "Kristine", "Cascadia City Outreach", "CCO", "Cascadia Bay", "Hoffnung", "Existenzängste", "psychische Gesundheit", "Panikattacke", "Freundschaft", "Unterstützung", "soziale Hilfe", "SNAP", "Wohnungssicherung", "Selbstzweifel", "Trauma", "Cybermobbing", "Mobbing", "Tris", "Chinook High School", "Neuanfang", "Obdachlosigkeit", "Engagement", "Ehrenamt", "Musik", "Akustikgitarre", "Black Attic", "Coming of Age", "Verletzlichkeit"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness how great happiness finds its way into her life, only to be swept away again all too quickly by the thoughtlessness and hurtful actions of others.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie ihr ein großes Glück zu teil wird, aber auch, wie schnell es durch die Unbedachtheit und die verletzende Tat anderer wieder zu Nichte gemacht wird."
+    },
+    "Characters": ["kathy", "kristine", "lara2", "luci", "mia", "sophie", "tris"],
+    "Places": ["cascadiaBay", "cco", "lighthouse", "lucisParentsHouse", "lucisHome"]
+}

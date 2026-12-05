@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 18: In Full View",
+        "de": "Lucis Suche - Akt 4 - Kapitel 18: Vor aller Augen"
+    },
+    "Keywords": {
+        "en": ["In the Spotlight", "Lucienne Tynion", "Luci", "Comic Exhibition", "Enchanted Dreams", "Lake Adeline", "Art", "Comics", "Graphic Novels", "Exhibition Opening", "Art Education", "Social Commentary", "Pop Culture", "Batman", "In the Shadow of the Bat", "Kathy Villars", "Liv", "Kristine Thornton", "Mimi", "Ms. Williams", "Timothy", "Tasha", "Sky", "Dakota", "Valerie", "Bitterroot Academy", "Art History", "Art Studies", "Beginning College", "Friendship", "Togetherness", "Self-Doubt", "Anxiety Disorder", "Public Exposure", "Responsibility", "Courage", "Self-Worth", "Politics", "Corruption", "Freedom of the Press", "Cascadia Beacon", "Richard Thornton", "Manipulation", "Media", "Police", "Injustice", "Loss of Control", "Overwhelm", "Therapy", "Hope", "Melancholy", "Artistic Identity", "Growing Up"],
+        "de": ["Vor aller Augen", "Lucienne Tynion", "Luci", "Comic-Ausstellung", "Enchanted Dreams", "Lake Adeline", "Kunst", "Comics", "Graphic Novels", "Ausstellungseröffnung", "Kunstvermittlung", "Gesellschaftskritik", "Popkultur", "Batman", "Im Schatten der Fledermaus", "Kathy Villars", "Liv", "Kristine Thornton", "Mimi", "Ms. Williams", "Timothy", "Tasha", "Sky", "Dakota", "Valerie", "Bitterroot Academy", "Kunstgeschichte", "Kunstwissenschaft", "Studienbeginn", "Freundschaft", "Zusammenhalt", "Selbstzweifel", "Angststörung", "Öffentlichkeit", "Verantwortung", "Mut", "Selbstwert", "Politik", "Korruption", "Pressefreiheit", "Cascadia Beacon", "Richard Thornton", "Manipulation", "Medien", "Polizei", "Ungerechtigkeit", "Verlust der Kontrolle", "Überforderung", "Therapie", "Hoffnung", "Melancholie", "Künstlerische Identität", "Erwachsenwerden"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while on what should have been her big day, that meant to reward all her hard work, only for it to culminate instead in a horrifying darkness.",
+        "de": "Begleite Luci ein kleines Stück an ihrem großen Tag, der die Früchte all ihrer Anstrengungen bereithalten sollte, am Ende aber nur eine grässliche Dunkelheit bringt."
+    },
+    "Characters": ["chandra", "dakota", "frank", "kathy", "konny", "kristine", "liv", "luci", "mary", "mimi", "missWilliams", "misterThornton", "sky", "timothy", "valerie"],
+    "Places": ["bitterroot", "enchantedDreams"]
+}

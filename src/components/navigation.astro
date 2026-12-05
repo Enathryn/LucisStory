@@ -1,0 +1,525 @@
+---
+
+import { getStoryTitle } from "../scripts/headingGatherer.ts";
+import { getStoryHeading } from "../scripts/headingGatherer.ts";
+import { getAddendumHeading } from "../scripts/headingGatherer.ts";
+import { getAboutHeading } from "../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../scripts/headingGatherer.ts";
+
+const {lang} = Astro.props;
+
+---
+
+<nav id="nav-menu">
+    <ul>
+        <li class="has-children"><span id={`/${lang}/stories/`}>{getOtherHeading("LucisStory", lang)}</span>
+            <ul>
+                <li class="has-children"><span id={`/${lang}/stories/lucisQuest/`}>{getStoryTitle("LucisQuest", lang)}</span>
+                    <ul>
+
+                        <li><span><a href={`/${lang}/stories/lucisQuest/foreword/`} lang={lang}>
+                            {getStoryHeading("LucisQuest", 0, 1, lang)}
+                        </a></span></li>
+                        <li><span><a href={`/${lang}/stories/lucisQuest/prolog/`} lang={lang}>
+                            {getStoryHeading("LucisQuest", 0, 2, lang)}
+                        </a></span></li>
+
+                        <li class="has-children"><span id={`/${lang}/stories/lucisQuest/act-1/`}>{getStoryHeading("LucisQuest", 1, -1, lang)}</span>
+                            <ul>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-1/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 1, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-2/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 2, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-3/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 3, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-4/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 4, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-5/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 5, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-6/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 6, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-7/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 7, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-8/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 8, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-9/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 9, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-1/chapter-10/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 1, 10, lang)}
+                                </a></span></li>
+                            </ul>
+                        </li>
+                        <li class="has-children"><span id={`/${lang}/stories/lucisQuest/act-2/`}>{getStoryHeading("LucisQuest", 2, -1, lang)}</span>
+                            <ul>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-1/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 1, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-2/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 2, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-3/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 3, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-4/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 4, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-5/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 5, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-6/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 6, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-7/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 7, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-8/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 8, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-9/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 9, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-10/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 10, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-11/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 11, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-12/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 12, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-13/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 13, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-14/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 14, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-2/chapter-15/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 2, 15, lang)}
+                                </a></span></li>
+                            </ul>
+                        </li>
+                        <li class="has-children"><span id={`/${lang}/stories/lucisQuest/act-3/`}>{getStoryHeading("LucisQuest", 3, -1, lang)}</span>
+                            <ul>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-1/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 1, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-2/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 2, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-3/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 3, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-4/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 4, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-5/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 5, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-6/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 6, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-7/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 7, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-8/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 8, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-9/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 9, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-10/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 10, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-11/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 11, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-12/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 12, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-13/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 13, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-14/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 14, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-15/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 15, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-16/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 16, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-17/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 17, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-18/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 18, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-19/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 19, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-20/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 20, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-21/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 21, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-22/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 22, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-3/chapter-23/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 3, 23, lang)}
+                                </a></span></li>
+                            </ul>
+                        </li>
+                        <li class="has-children"><span id={`/${lang}/stories/lucisQuest/act-4/`}>{getStoryHeading("LucisQuest", 4, -1, lang)}</span>
+                            <ul>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-1/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 1, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-2/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 2, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-3/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 3, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-4/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 4, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-5/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 5, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-6/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 6, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-7/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 7, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-8/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 8, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-9/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 9, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-10/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 10, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-11/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 11, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-12/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 12, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-13/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 13, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-14/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 14, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-15/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 15, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-16/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 16, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-17/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 17, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-18/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 18, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-19/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 19, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-20/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 20, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-21/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 21, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-22/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 22, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-23/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 23, lang)}
+                                </a></span></li>
+                                <li><span><a href={`/${lang}/stories/lucisQuest/act-4/chapter-24/`} lang={lang}>
+                                    {getStoryHeading("LucisQuest", 4, 24, lang)}
+                                </a></span></li>
+                            </ul>
+                        </li>
+
+                        <li class="has-children"><span id={`/${lang}/stories/lucisQuest/addendum/`}>
+                            {getOtherHeading("Addendum", lang)}
+                        </span>
+                            <ul>
+                                <li class="has-children"><span id={`/${lang}/stories/lucisQuest/addendum/fellows/`}>
+                                    {getOtherHeading("LucisFellows", lang)}
+                                </span>
+                                    <ul>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/ashley/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "ashley", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/chandra/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "chandra", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/dakota/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "dakota", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/esther/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "esther", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/fiona/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "fiona", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/frank/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "frank", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/greg/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "greg", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/jack/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "jack", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/jasmin/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "jasmin", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/joshua/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "joshua", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/kathy/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "kathy", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/konny/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "konny", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/kristine/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "kristine", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/lara/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "lara", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/lara2/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "lara2", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/liv/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "liv", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/luci/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "luci", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/lucisFather/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "lucisFather", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/lucisGrandparents/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "lucisGrandparents", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/lucisMother/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "lucisMother", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/mary/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "mary", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/mia/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "mia", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/mimi/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "mimi", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missesAvena/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missesAvena", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missesCole/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missesCole", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missesCollins/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missesCollins", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missesEstevez/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missesEstevez", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missesGarcia/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missesGarcia", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missesKryll/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missesKryll", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missesTalbot/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missesTalbot", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missLao/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missLao", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missWilkerson/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missWilkerson", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/missWilliams/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "missWilliams", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/misterBenson/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "misterBenson", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/misterMortensen/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "misterMortensen", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/misterPotts/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "misterPotts", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/misterThornton/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "misterThornton", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/nessie/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "nessie", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/principalBlack/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "principalBlack", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/principalBoyd/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "principalBoyd", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/rick/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "rick", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/shelby/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "shelby", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/sky/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "sky", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/sophie/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "sophie", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/timothy/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "timothy", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/tris/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "tris", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/valerie/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "valerie", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/fellows/victoria/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Fellow", "victoria", lang)}
+                                        </a></span></li>
+                                    </ul>
+                                </li>
+                                <li class="has-children"><span id={`/${lang}/stories/lucisQuest/addendum/locations/`}>
+                                    {getOtherHeading("LucisPlaces", lang)}
+                                </span>
+                                    <ul>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/ashleysPlace/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "ashleysPlace", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/bitterroot/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "bitterroot", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/dormAtBitterroot/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "dormAtBitterroot", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/blackAttic/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "blackAttic", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/cascadiaBay/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "cascadiaBay", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/cco/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "cco", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/chinook/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "chinook", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/enchantedDreams/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "enchantedDreams", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/harbor/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "harbor", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/kathysHome/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "kathysHome", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/larasOldHome/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "larasOldHome", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/lighthouse/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "lighthouse", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/lucisParentsHouse/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "lucisParentsHouse", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/lucisHome/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "lucisHome", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/nerdCulture/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "nerdCulture", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/rvPark/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "rvPark", lang)}
+                                        </a></span></li>
+                                        <li><span><a href={`/${lang}/stories/lucisQuest/addendum/locations/stanleyHall/`} lang={lang}>
+                                            {getAddendumHeading("LucisQuest", "Location", "stanleyHall", lang)}
+                                        </a></span></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+
+        <li class="has-children"><span id={`/${lang}/about/`}>{getOtherHeading("ProjectBackground", lang)}</span>
+            <ul>
+                <li class="has-children"><span id={`/${lang}/about/lucisQuest/`}>{getStoryTitle("LucisQuest", lang)}</span>
+                    <ul>
+                        <li><span><a href={`/${lang}/about/lucisQuest/lucisOrigin/`} lang={lang}>
+                            {getAboutHeading("lucisOrigin", lang)}
+                        </a></span></li>
+                        <li><span><a href={`/${lang}/about/lucisQuest/whatHerStoryIs/`} lang={lang}>
+                            {getAboutHeading("whatHerStoryIs", lang)}
+                        </a></span></li>
+                        <li><span><a href={`/${lang}/about/lucisQuest/myIntention/`} lang={lang}>
+                            {getAboutHeading("myIntention", lang)}
+                        </a></span></li>
+                        <li><span><a href={`/${lang}/about/lucisQuest/themesAndMotifs/`} lang={lang}>
+                            {getAboutHeading("themesAndMotifs", lang)}
+                        </a></span></li>
+                        <li><span><a href={`/${lang}/about/lucisQuest/willThereBeASequel/`} lang={lang}>
+                            {getAboutHeading("willThereBeASequel", lang)}
+                        </a></span></li>
+                    </ul>
+                </li>
+                <li><span><a href={`/${lang}/about/whyFree/`} lang={lang}>
+                    {getAboutHeading("whyFree", lang)}
+                </a></span></li>
+                <li><span><a href={`/${lang}/about/aboutMe/`} lang={lang}>
+                    {getAboutHeading("aboutMe", lang)}
+                </a></span></li>
+		        <li><span><a href={`/${lang}/about/englishTranslation/`} lang={lang}>
+                    {getAboutHeading("englishTranslation", lang)}
+                </a></span></li>
+                <li><span><a href={`/${lang}/about/storyFunctions/`} lang={lang}>
+                    {getAboutHeading("storyFunctions", lang)}
+                </a></span></li>
+                <li><span><a href={`/${lang}/about/usageRights/`} lang={lang}>
+                    {getAboutHeading("usageRights", lang)}
+                </a></span></li>
+            </ul>
+        </li>
+
+        <li><span><a href={`/${lang}/contact/`} lang={lang}>{getOtherHeading("Contact", lang)}</a></span></li>
+
+    </ul>
+</nav>
+
+
+<script>
+    import "../scripts/navigation.js";
+</script>

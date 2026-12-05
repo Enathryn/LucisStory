@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Fiona",
+        "de": "Lucis Suche - Addendum - Fiona"
+    },
+    "Keywords": {
+        "en": ["Fiona", "Sister", "Siblings", "Memory", "Longing", "Missed Encounter", "Suffering", "Transience", "Faith", "Doubt", "God", "Comfort", "Grief", "Connection", "Hope", "Happiness", "Compassion", "Fate", "Finding Each Other Again", "Thoughtfulness", "Emotional Closeness", "Farewell"],
+        "de": ["Fiona", "Schwester", "Geschwister", "Erinnerung", "Sehnsucht", "Verpasste Begegnung", "Leid", "Vergänglichkeit", "Glaube", "Zweifel", "Gott", "Trost", "Trauer", "Verbundenheit", "Hoffnung", "Glück", "Mitgefühl", "Schicksal", "Wiederfinden", "Nachdenklichkeit", "Emotionale Nähe", "Abschied"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Fiona and discover the profound bond the two share, despite never having had the chance to know one another.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Fiona und erfahre von der tiefen Verbindung, die die beiden teilen, obwohl sie sich nie haben kennenlernen dürfen."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Fiona Tynion",
+            "description": "Although Luci never had the chance to meet Fiona, although her older yet little sister died far too young for her to retain any memory of her, she has nevertheless come to feel a quiet closeness whenever she visits Fiona’s modest grave, a place that always seems a little lonely and a little sad, yet somehow brings her comfort."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Fiona Tynion",
+            "description": "Obwohl sie Fiona nie bewusst begegnen durfte, obwohl ihre ältere und doch kleine Schwester viel zu früh gestorben ist, als dass Luci sie erinnern könnte, fühlt sie sich ihr mittlerweile doch immer beruhigend nah, wenn sie sie an ihrem unscheinbaren, stets etwas einsam und traurig wirkenden Grab besucht."
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "lang": "en",
+    "type": "About",
+    "identifier": "myIntention",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "My Intention"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "When I wrote the final paragraph of Luci’s story, I felt it had fulfilled its purpose for me entirely. The story—and Luci herself—had given me, for a few years, the chance to be part of something. While I was writing, I wished for nothing more."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Though I’m sure I’d been moving toward this idea unconsciously from the beginning, I wrestled with it for a long time. In the end, I chose to make Luci’s story available to the public, knowing it would not be to everyone’s taste. I hope some may find something akin to what I found in it—that, as they read, it might be for them what it was for me while writing it. A friend to those who could use one just now—or perhaps simply a distraction. I would like to give them something to hold on to. Something that might be a light for them."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Ultimately, I also hope Luci’s story may come to mean something more as others find meaning in it."
+        }
+    ]
+}

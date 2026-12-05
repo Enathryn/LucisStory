@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 5: A Little Confidence",
+        "de": "Lucis Suche - Akt 3 - Kapitel 5: Ein bisschen Zutrauen"
+    },
+    "Keywords": {
+        "en": ["A Little Bit of Confidence", "Luci", "Lara", "Kathy Villars", "Liv", "Kristine", "Lake Adeline", "Enchanted Dreams", "Job Interview", "New Beginnings", "Self-Confidence", "Mental Health", "Anxiety Disorder", "Social Insecurity", "Friendship", "Hope", "Art", "Culture", "Creativity", "Photography", "Roleplaying Games", "Coming of Age", "Self-Discovery", "Change", "Work", "Responsibility", "Cascadia Bay", "Oregon", "Lake Adeline"],
+        "de": ["Ein bisschen Zutrauen", "Luci", "Lara", "Kathy Villars", "Liv", "Kristine", "Lake Adeline", "Enchanted Dreams", "Vorstellungsgespräch", "Neuanfang", "Selbstvertrauen", "Psychische Gesundheit", "Angststörung", "Soziale Unsicherheit", "Freundschaft", "Hoffnung", "Kunst", "Kultur", "Kreativität", "Fotografie", "Rollenspiel", "Coming of Age", "Selbstfindung", "Veränderung", "Arbeit", "Verantwortung", "Cascadia Bay", "Oregon", "Lake Adeline"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and discover that, all too often, she is her own greatest obstacle, but also that there may yet be a place for her in the world in which she so often loses herself.",
+        "de": "Begleite Luci ein kleines Stück und erfahre, dass sie sich viel zu oft nur selbst im Weg steht, aber ebenso, dass es in der Welt, in der sie oft verloren geht, möglicherweise doch ein Platz für sie gibt."
+    },
+    "Characters": ["jack", "kathy", "kristine", "lara2", "liv", "luci"],
+    "Places": ["bitterroot", "cascadiaBay", "chinook", "enchantedDreams", "nerdCulture"]
+}

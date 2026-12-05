@@ -1,0 +1,61 @@
+{
+    "lang": "en",
+    "type": "About",
+    "identifier": "storyFunctions",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Useful Features"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Below is a brief overview of useful features that may not be immediately obvious."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Luci’s supplementary thoughts on people and places are readily accessible through the navigation menu. Many can also be opened directly from the story: click on the names as they appear in regular paragraphs. Luci’s notes then appear in a separate window, so you can read them without leaving the journey itself."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "<a class=\"storyLinkOption\">Turn on highlighting for these names.</a>"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "<br>"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "In the story, you can highlight a regular paragraph with a click (except for the links mentioned above). Your highlights are saved, so they can serve as bookmarks. If a highlighted paragraph in the current chapter lies outside the visible area, use the corresponding button (at the upper right or at the bottom) to jump to it. You can highlight several paragraphs in each chapter, across as many chapters as you like. Highlights are shared across languages."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "<br>"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Since some readers may find the handwritten passages difficult to read, they can be displayed in the main font by holding down the Shift key while the mouse pointer is over the relevant paragraph."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "<a class=\"handwritingOption\">Disable display of handwriting fonts completely.</a>"
+        }
+    ]
+}

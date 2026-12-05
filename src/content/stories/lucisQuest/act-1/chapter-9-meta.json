@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 1 - Chapter 9: Ghosts",
+        "de": "Lucis Suche - Akt 1 - Kapitel 9: Geister"
+    },
+    "Keywords": {
+        "en": ["Ghosts", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Tris Conrad", "Cascadia Bay", "Chinook High School", "Dream", "Nightmare", "Memories", "Friendship", "Loss", "Reunion", "Coming of Age", "Identity", "Bullying", "Expulsion", "Hope", "Reality", "Between Realities", "Self-Doubt", "New Beginnings", "Psychological Fantasy", "Inner Demons"],
+        "de": ["Geister", "Luci", "Lucienne Delilah", "Lara", "Kathy", "Tris Conrad", "Cascadia Bay", "Chinook High School", "Traum", "Albtraum", "Erinnerungen", "Freundschaft", "Verlust", "Wiedersehen", "Coming of Age", "Identität", "Mobbing", "Schulverweis", "Hoffnung", "Realität", "Zwischen den Realitäten", "Selbstzweifel", "Neuanfang", "Psychologische Fantasy", "Innere Dämonen"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness how, once again, others make decisions on her behalf and take everything from her, but also how the unexpected sometimes arrives at exactly the right moment.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie einmal mehr andere über sie entscheiden und man ihr alles nimmt, aber auch, dass unverhofft manchmal genau im richtigen Moment kommt."
+    },
+    "Characters": ["principalBoyd", "frank", "kathy", "lara", "luci", "mia", "missWilliams", "missesAvena", "missesCole", "misterMortensen", "misterPotts", "sophie"],
+    "Places": ["cascadiaBay", "chinook", "lucisHome"]
+}

@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 18: New Perspectives",
+        "de": "Lucis Suche - Akt 3 - Kapitel 18: Neue Perspektiven"
+    },
+    "Keywords": {
+        "en": ["New Perspectives", "Luci", "Lucienne Tynion", "Kristine", "Lara", "Ashley", "Cascadia Bay", "Cascadia City Outreach", "CCO", "Homelessness", "Social Work", "Community Outreach", "Poverty", "Support Services", "Food Distribution", "Harm Reduction", "Mental Health", "Self-Doubt", "Healing", "New Beginnings", "Education", "GED", "High School Equivalency Diploma", "Future", "Friendship", "Responsibility", "Social Commentary", "Rain", "Hope", "Trust", "A Change of Perspective", "Community College", "Bitterroot Academy", "Enchanted Dreams", "Personal Growth"],
+        "de": ["Neue Perspektiven", "Luci", "Lucienne Tynion", "Kristine", "Lara", "Ashley", "Cascadia Bay", "Cascadia City Outreach", "CCO", "Obdachlosigkeit", "Sozialarbeit", "Gemeinwesenarbeit", "Armut", "Hilfsangebote", "Essensausgabe", "Harm Reduction", "Mentale Gesundheit", "Selbstzweifel", "Heilung", "Neuanfang", "Bildung", "GED", "Schulabschluss", "Zukunft", "Freundschaft", "Verantwortung", "Gesellschaftskritik", "Regen", "Hoffnung", "Vertrauen", "Perspektivwechsel", "Community College", "Bitterroot Academy", "Enchanted Dreams", "Persönliche Entwicklung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Kristine for a little while through the streets of Cascadia Bay as they try to be there for those in need, while also being a source of strength and support for one another.",
+        "de": "Begleite Luci und Kristine ein kleines Stück auf den Straßen von Cascadia Bay, während sie versuchen, für die hilfsbedürftigen Menschen da zu sein, sich aber auch gegenseitig eine Stütze sind."
+    },
+    "Characters": ["kristine", "lara2", "liv", "luci", "missWilliams", "misterThornton"],
+    "Places": ["cascadiaBay", "cco", "stanleyHall"]
+}

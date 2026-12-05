@@ -1,0 +1,30 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Addendum"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Hier findest du Aufzeichnungen zu Menschen und anderen Wesen, aber auch Orten, die für Luci oder ihre Geschichte von Bedeutung sind – weshalb sie es ja möglicherweise auch für dich sein mögen. Sie entstammen ihren Gedanken oder Tagebüchern und sollen dir helfen, sie etwas besser kennenzulernen und zu verstehen."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Da sie teilweise Ereignisse in der Geschichte vorwegnehmen, möchten wir dir empfehlen, sie erst dann zu lesen, wenn Luci den jeweiligen Menschen auf ihrer Reise wirklich kennengelernt oder sie sie an den beschriebenen Ort geführt hat."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Was möchtest du dir anschauen?"
+        }
+    ]
+}

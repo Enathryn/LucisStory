@@ -1,0 +1,19 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "act": 2,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Akt 2: Hoffnung"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Welches Kapitel aus dem zweiten Akt möchtest du lesen?"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Lara (Addendum)",
+        "de": "Lucis Suche - Addendum - Lara (Nachtrag)"
+    },
+    "Keywords": {
+        "en": ["Lara", "Addendum", "Reunion", "Best Friend", "Childhood Friendship", "Change", "Coming of Age", "Rebel", "Skater", "Punk Aesthetic", "Freedom", "The Past", "Road Trip", "Nomadic Lifestyle", "Burdens", "Trauma", "Secrets", "Loss of Faith", "Cynicism", "Pessimism", "Self-Protection", "Distrust", "Conflicts with Authority", "Protective Instinct", "Loyalty", "Longing", "Hope", "Change and Continuity", "Healing", "Friendship", "New Beginning", "Inner Wounds"],
+        "de": ["Lara", "Nachtrag", "Wiedersehen", "beste Freundin", "Kindheitsfreundschaft", "Veränderung", "Erwachsenwerden", "Rebellin", "Skaterin", "Punk-Ästhetik", "Freiheit", "Vergangenheit", "Roadtrip", "Nomadenleben", "Belastungen", "Trauma", "Geheimnisse", "Verlust des Glaubens", "Zynismus", "Pessimismus", "Selbstschutz", "Misstrauen", "Autoritätskonflikte", "Beschützerinstinkt", "Loyalität", "Sehnsucht", "Hoffnung", "Veränderung und Konstanz", "Heilung", "Freundschaft", "Neuanfang", "Innere Wunden"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Lara, who had been like a sister to her since earliest childhood, even though it would take her many years to truly understand what Lara meant to her.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Lara, die ihr seit frühster Kindheit wie eine Schwester gewesen ist, obwohl sie erst viel später begreifen sollte, was sie wirklich an ihr hatte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Larissa Maxine Lilienthal",
+            "description": "Though Lara has changed profoundly after countless hardships and a long, arduous journey, and despite the lasting impact of the years she was forced to spend apart from Luci, who had always meant far more to her than she could ever have realized, she remains, above all in Luci’s eyes, the same strong and carefree adventurer she once was. While many cannot or will not understand it, the cynicism and darkness she so often seems to embody are nothing more than a protective shell."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Larissa Maxine Lilienthal",
+            "description": "Obwohl Lara sich nach vielen schweren Schicksalsschlägen und einer beschwerlichen Reise sehr verändert hat, aber auch die lange Zeit, die sie von einer Luci hatte getrennt verbringen müssen, die immer mehr für sie gewesen ist, als sie ahnen konnte, nicht spurlos an ihr vorüberging, ist sie vor allem für Luci noch immer die starke, unbekümmerte Abenteurerin. Auch wenn viele es nicht verstehen können oder wollen, ist doch nur ein schützender Panzer, was sie oft so zynisch und dunkel scheinen lässt."
+        }
+    }
+}

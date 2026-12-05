@@ -1,0 +1,1310 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "act": 4,
+    "chapter": 11,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Kapitel 11: Im Wandel"
+        },
+        {
+            "styles": [
+                "establisher"
+            ],
+            "de": "Dienstag, 22. Juli 2014 10:42<br>Cascadia Bay, 35 Peckinpah Road, Finley PsyD<br>Lucis Erinnerungen"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Warum erzählst du mir dann nicht, wie dein Alltag gerade so aussieht?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Rückblickend bin ich wirklich beeindruckt, wie ruhig und vor allem geduldig Ashley immer geblieben ist, denn an manchen Tagen war es sicher keine Freude, wenn man mich um sich hatte. Zumindest aber war es bestimmt sehr anstrengend. Damals war so ein Tag. Wir saßen schon eine ganze Weile zusammen und ich hatte mich so einsilbig und vielleicht auch leicht quengelnd gegeben wie schon lange nicht mehr. Meist wusste ich gar nicht, warum das so war. Manchmal fiel es mir noch nicht einmal auf."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Hm…“ In jenem Fall merkte ich es jedoch und es gefiel mir nicht, sodass ich mich noch einmal etwas mehr bemühte. „Ich bin oft mit Kristine unterwegs. Wann immer ich kann, würde ich sagen. Oder wann immer sie meine Hilfe braucht. Das werde ich wahrscheinlich aber nicht mehr lang machen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie schien überrascht oder ein wenig betrübt. „Warum ist das so?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Weil sie nicht mehr lange für den CCO arbeiten wird.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Du könntest dich ja aber sicher trotzdem weiter in seinem Namen engagieren, oder?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich verzog etwas ärgerlich das Gesicht. „Ich glaube nicht, dass ich das möchte.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie musterte mich freundlich. „Möchtest du mir das etwas näher erklären?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich will einfach nicht für oder mit Menschen arbeiten, die nicht zu schätzen wissen, was Kristine in den letzten Jahren geleistet hat. Denen es gar nicht mehr darum geht, den Menschen zu helfen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Oh. Wie kommt das?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich weiß nicht. Aber offenbar arbeitet die Führung der Dachgesellschaft jetzt für ihren Vater und der will den CCO nur für seine eigenen Zwecke einsetzten.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dann ist es ja ganz gut, dass sie aufhört, nicht?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich zuckte nur mit den Schultern."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dir wird es fehlen, mit ihr unterwegs zu sein?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich wiederholte die knappe Geste."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Werdet ihr in Kontakt bleiben?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich bemerkte, dass ich es ihr und mir schon wieder unnötig schwer machte, und versuchte, mich noch einmal etwas mehr anzustrengen. „Ich würde es mir wünschen, aber… ich weiß nicht, ob ich es schaffe.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Warum befürchtest du das?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Weil es bisher immer so gewesen ist. Weil ich keine Erfahrung darin habe, Freundschaften zu führen oder zu erhalten. Es hat halt nie gut funktioniert.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dennoch hast du kürzlich ja vieles geschafft, das dir zuvor noch schwergefallen wäre, oder?“ Ihre Begabung, alles immer so vorsichtig, fast schon beschönigend auszudrücken, beeindruckte mich auch damals bereits."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das ist etwas anders.“ Nein, ich war wirklich unausstehlich. „Aber ich habe mir vorgenommen, es zu probieren.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und das ist ein guter Anfang. Hast du auch schon darüber nachgedacht, ob du dich woanders engagieren möchtest?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Schon. Ich habe da aber noch keine Idee und weiß nicht, ob ich die Zeit dafür finde. Ansonsten bin ich viel am Lake Adeline. Liv hat mir die Möglichkeit gegeben, eine eigene Ausstellung zu planen und ich versuche gerade, alles umzusetzen und zu organisieren.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie schien beindruckt. „Sie scheint großes Vertrauen in dich und vor allem dein… künstlerisches Gespür zu haben.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ja.“ Ich schluckte. [t]Wer weiß wie lange noch.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und du kümmerst dich darum, während du dort deiner eigentlichen Arbeit nachgehst?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich deutete ein Nicken an. „Aber es fühlt sich nur selten nach Arbeit an. Ich glaube jedenfalls, dass Kathys Arbeit deutlich anstrengender ist.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Sie arbeitet im Einzelhandel, nicht?“ Nach meinem neuerlichen Nicken ergänzte sie: „Da sind sicher viele Menschen, die vor allem körperlich sehr viel härter arbeiten als andere. Die sehr triste und repetitive Arbeiten verrichten müssen. Ich übe ja selbst eine Tätigkeit aus, die vergleichsweise wenig anstrengend ist. Dafür sind da andere Aspekte, die mich fordern. Es bedeutet so oder so keinesfalls, dass du nicht trotzdem etwas leistest und auch ein wenig Ruhe verdienst.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich zuckte einmal mehr mit den Schultern."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Was machst du denn gerade so in deiner Freizeit?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nichts?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das glaube ich nicht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Aber… es ist so. Ich meine, ich zeichne zwischendurch immer mal wieder etwas, weil das ja überall und auch dann noch ganz gut geht, wenn da nur wenig Zeit ist. Abends versuche ich immer ein wenig zu lesen. Ansonsten… Ich habe aber schon lang nichts mehr gespielt. An meinem Computer, meine ich.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Gibt es dafür einen Grund?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es hat mir irgendwann keinen Spaß mehr gemacht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Vielleicht würde es das ja wieder, wenn du es noch einmal probierst.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das glaube ich nicht.“ Weil sie mich nur erwartungsvoll ansah, fügte ich noch hinzu: „Es liegt nicht an mir, glaube ich. Also vielleicht schon, aber ich finde in den meisten Spielen einfach nicht mehr, was ich immer in ihnen gesucht habe.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und das war?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich überlegte. „Eine andere Welt. Eine, in der ich mich verstecken kann.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Vielleicht willst du dich gar nicht mehr verstecken? Was etwas Gutes wäre, findest du nicht?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ist das nicht etwas zu verallgemeinernd?“, entgegnete ich möglicherweise ein wenig zu schnippisch. „Ich glaube, hin und wieder würde ich mich gern verstecken. Warum auch nicht? Ist es nicht nur ein Problem, wenn man es nicht mehr bewusst macht? Wenn man Dingen aus dem Weg geht, denen man nicht aus dem Weg gehen sollte?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das sollte man sicher differenzieren.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ja… Und ich würde gern wieder etwas mehr spielen. Ich würde mich gern an den Spielen erfreuen. Ich meine, vielleicht sind sie ja noch so wie immer und ich habe selbst dieses letzte bisschen Freude verloren, aber… Es ist einfach schade, weil ich das Gefühl habe, dass den Spielen mehr und mehr der Zauber fehlt, weil sie nur noch als Produkte gedacht sind und nicht mehr als kleine oder große Kunstwerke.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es ist mittlerweile eine Industrie, nicht wahr? Mir ist, als hätte ich das mal gelesen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ist es. Aber warum macht das immer alles kaputt? Warum wählen alle Geld über… alles andere?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich schätze, es ist das System, in dem wir uns alle bewegen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Aber niemand ist doch gezwungen, sein kleines Entwicklerstudio an einen großen geldgierigen Publisher zu verkaufen. Warum machen sie es, wenn es das, was sie erschaffen, doch so viel schlechter macht?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich fürchte, das kann ich dir nicht sagen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nein. Ich glaube, das kann niemand.“ Für einige Momente versank ich in meinen Gedanken. „Vielleicht ist es aber auch egal. Schon eine kleine Weile habe ich das Gefühl, nicht mehr genug Zeit zu haben. Um einen Hund aus dem Tierheim auszuführen oder einfach… etwas zu träumen. Ich weiß nur gar nicht, ob ich das früher wirklich öfters gemacht habe, denn da war ja kaum mehr etwas, das mir Freude gemacht hat und… Träume sind da auch keine mehr gewesen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nun, wenn du das Gefühl hast, nicht genug Zeit für dich zu haben, solltest du sie dir vielleicht nehmen. Und wenn deine alten Hobbys dich nicht mehr begeistern, wird es vielleicht Zeit, etwas Neues auszuprobieren. Menschen verändern sich. Hobbys ebenfalls.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich verzog das Gesicht. [t]Tun sie nicht. Noch nie haben sich Menschen geändert.[/t] Doch das behielt ich lieber für mich. „Ich wüsste aber gar nicht, was ich gern machen würde. Außerdem… kann ich mir doch gar nicht so viel Zeit nehmen, wie ich gern würde. Wahrscheinlich sollte ich eher noch mehr arbeiten, wenn ich keine Unterstützung für die Miete mehr bekomme.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das kann sicher sehr einnehmend sein, aber auch dann solltest du immer dafür sorgen, dass du dir Auszeiten gönnst. Es müssen ja nicht immer große sein. Viele kleine können auch sehr guttuend wirken.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Dazu wusste ich nichts zu sagen, deswegen zuckte ich nur erneut mit den Schultern, als ich eine kleine Weile nach den richtigen Worten gesucht hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Wie laufen deine schulischen Bemühungen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Oh…“ Groß sah ich sie an. „Hatte ich das noch gar nicht erzählt? Ich habe bestanden.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Meinen Glückwunsch, Luci. Wie fühlt es sich an?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich zögerte. „Gut, schätze ich. Ich habe gestern das Diplom im Community College abgeholt. Bis dahin habe ich es gar nicht geglaubt. Es war schon…“ Doch das bekam ich einfach nicht zu fassen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Du kannst auf jeden Fall sehr stolz auf dich sein. Weißt du denn schon, was du damit anstellen möchtest? Oder wünschst du dir erstmals Abstand von Schule und alldem?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich haderte mit mir und meinen Hoffnungen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Was bedrückt dich?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich schreckte aus meinen Gedanken auf. „Nichts. Nicht wirklich. Ich weiß nur nicht… Es ist tatsächlich möglich, dass ich doch an die Bitterroot gehen kann. Sogar noch diesen Sommer.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Wie kommt das?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich habe durch Zufall – mehr oder weniger – meine alte Tutorin von der High School getroffen und sie hat gesagt, sie würde sich darum kümmern. Eigentlich hat sie gefragt, ob ich das wollen würde. Dass sie sich kümmert, meine ich. Aber ich war unsicher, weil ich nicht weiß, ob ich es wirklich schaffen kann oder was mich erwartet und so. Es ist nur… Ich glaube, dass sie weiß, wie sehr ich es mir immer gewünscht habe. Ich glaube, sie will mir nur… gut zureden.“ Ich verzog das Gesicht, denn das war nicht wirklich, was ich hatte ausdrücken wollen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Wie ist es für dich, deinem Traum so nah zu sein?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Meine Augen gingen suchend umher. „Schön. Ich freue mich darüber, denke ich. Irgendwie kann ich aber nur schwer etwas daraus ziehen. Es ist, als würde etwas fehlen. Jemand. Jemand, der sich mit mir freut.“ Ich seufzte. „Ich weiß, dass Kathy sich freut und Kristine und du bestimmt auch, aber… das ist nicht das gleiche. Das ist nicht, was ich meine.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es ist nur natürlich, dass du deine Freude mit jemandem teilen willst und dir Zuspruch wünschst. Das funktioniert aber nicht, wenn du dich nicht zuerst für dich selbst freust. Wenn du nicht stolz auf dich bist.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Etwas flehend sah ich sie an. „Aber wie soll das gehen?“ Wir waren schon so oft an diesem Punkt gewesen, aber ich verstand es nicht. Ich wusste einfach nicht, wie ich es anstellen sollte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Auch dieses Mal blieb sie jedoch ganz ruhig. „Du könntest dir bewusst machen, was du erreicht hast. Dafür eignet sich ein Erfolgsbuch oder eine Art Zeitstrahl. Schaffe dir etwas, mit dem du visualisieren kannst, was du bisher erreicht hast, sodass du besser in der Lage bist, es zu reflektieren. Rituale, mit denen du deine Leistungen feierst, können auch helfen. Du könntest dir zum Beispiel etwas gönnen. Eine Praline oder ein entspannendes Schaumbad. Wichtig ist auch, dass du dich nicht mit denen vergleichst, denen alles offenbar einfacher gelingt. Besser aber auch nicht mit denen, die größere Schwierigkeiten haben.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich will ehrlich sein, ich glaubte damals nicht daran, dass das etwas bewirken würde. Sicher gibt es für jeden dieser Ansätze Menschen, bei denen sie helfen. So wie alle Eltern ihre Kinder ermutigen, Präsident oder Astronaut zu werden. Einige werden es. Die meisten aber nicht. Auch heute bin ich noch skeptisch. Auch heute glaube ich, dass da mehr sein sollte. Dass man den Menschen vor allem in einer Therapie nicht mit diesen wohlklingenden, doch aber auch leeren Phrasen kommen sollte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Damals konnte ich das aber noch nicht so fein aufzeigen. „Dann soll ich mich gar nicht vergleichen mit irgendjemandem.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das muss nicht zwingend etwas Schlechtes sein. Du darfst dich nur nicht klein machen. Suche dir realistische Vorbilder oder Ziele, die du nicht zwingend erreichen möchtest, die dir aber eine Inspiration sind.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich seufzte und hätte gern gesagt, dass ich keine Ahnung habe, wie ich das bewerkstelligen soll. Das brachte ich aber nicht zustande. „Ich werde es versuchen.“ Insgeheim glaubte ich auch nicht daran, dass es mir irgendwann einmal wirklich besser gehen würde. Dass ich meine Ängste und Selbstzweifel würde überwinden können. Dass ich der Dunkelheit irgendwann wirklich entkommen und nicht mehr alles immer so kalt und grau sein würde."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Während ich aber nie viel Hoffnung für mich gehabt hatte, während ich mir selbst nie wirklich wichtig gewesen war, fiel es mir immer sehr schwer, das Leid anderer zu ertragen. Zusehen zu müssen, wenn es ihnen nicht gut ging oder sie sich gestritten haben. Um mich von mir abzulenken, flüchtete ich in meine Gedanken, dachte dann aber an mein Erlebnis vom Hafen und daran, wie sehr sich auch drumherum alles änderte. „Da ist aber noch etwas.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ein bisschen Zeit hätten wir noch.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Hm.“ Nachdem ich kurz versucht hatte, zu überprüfen, ob das wirklich stimmt, aber schnell einsehen musste, dass mir Zeit oft einfach nicht greifbar schien, sah ich sie wieder an. „Es ist nur… Seit einer kleinen Weile mache ich mir immer größere Sorgen darum, in welche Richtung sich die Stadt und die Menschen… in welche Richtung sie sich entwickeln. Wie sich alles verändert. Aber es verändert sich nicht zum Guten, oder?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Was genau lässt dich nicht los?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Da ist so viel. So viele Menschen, die so viel haben, während andere immer mehr kämpfen müssen. Es ist aber vor allem…“ Und das machte mir wirklich Angst. „Ich habe das Gefühl, dass überall nur noch die Unwahrheit erzählt wird. In der Werbung, aber vor allem auch von den vielen Menschen, die Einfluss auf die Politik oder die Meinungen der anderen nehmen möchten. Selbst in der Schule sagen einige Lehrer nicht die Wahrheit. Ich hatte eine Biologielehrerin an der Junior High, die gesagt hat, dass die Evolution nur ein Mythos ist. Nur ein fehlgeleiteter Versuch, Gottes Wirken zu erklären. Und sie hat es immer wieder gesagt, obwohl in den Lehrbüchern etwas ganz anderes stand. Sie hat immer nur gesagt, dass da Beweise sind und andere fehlen. Zum Beispiel ein Stück in der Entwicklungskette vom Affen zu uns Menschen. Ich habe damals gar nicht so darauf geachtet, aber es hat mich nicht losgelassen und ich habe mich vor einiger Zeit schon etwas damit beschäftigt.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ashley hörte mir interessiert zu."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Zum Beispiel hat Charles Darwin nie gesagt, dass wir von Affen abstammen. Jedenfalls nicht von denen, die heute leben. Aber so hat sie es dargestellt. Er meinte nur, dass sie gemeinsame Vorfahren hatten und sich dann parallel entwickelt haben, weshalb es gar keine lückenlose Kette aus Fossilien geben kann. Das geht schon nicht, weil es die nie gibt, weil die immer lückenhaft sind, weil einfach so spezielle Bedingungen gegeben sein müssen, damit überhaupt Fossilien entstehen. Aber es gibt doch genug zu all den Übergangsformen. Dass alles lässt sich ganz leicht herausfinden, aber trotzdem wird immer wieder behauptet, es sei nicht so.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„In der Regel geht es diesen Menschen darum, etwas Größeres zu beweisen. Oft geht es um die eigene Bedeutung oder ihren Glauben.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Aber selbst die katholische Kirche spricht doch von der Vereinbarkeit von Schöpfungsglaube und Evolution. Auch davon habe ich gelesen. Sie sagen nur, dass die Geistseele, die Gott den Menschen geschenkt hat, einen Unterschied macht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es sind auch eher bestimmte Strömungen zum Beispiel in der evangelischen Kirche, die die Worte der Bibel sehr wörtlich nehmen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ja. Aber es ist überall. Selbst auf YouTube. Oder gerade dort. Die meisten Titel der Videos sind mindestens übertrieben oder irreführend, aber da sind immer wieder auch solche, die einfach unwahr sind. Da ist zum Beispiel jemand aus New York City, obwohl ich gar nicht weiß, ob er von dort kommt, aber er veröffentlicht ständig diese immer gleichen Videos über die Stadt, in denen er sie und die dortige Regierung und bestimmte Menschen schlecht macht. Er sagt immer wieder, dass die U-Bahnen wegen all der obdachlosen Menschen und der Kriminalität an vielen Bahnhöfen gar nicht mehr halten, dabei hat sich New York in den letzten Jahrzehnten doch immer mehr zum Besseren gewandelt. Trotzdem behauptet er, dass auch viele Geschäfte gar nicht mehr öffnen, aber das stimmt nicht. Und er benutzt immer diese manipulierten Vorschaubilder und spricht von sozialem Verfall und dass die Regierung der Stadt, aber auch Obama, nur noch Migranten aus Mexico oder Drogenabhängige unterstützt. Dass sie gar nicht mehr für die normalen Menschen da sind.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das ist tatsächlich besorgniserregend, weil die Funktionsweise der sozialen Medien Effekte noch verstärkt, die sich auch in den alten Medien – etwa in Zeitungsartikeln – finden lassen. Gerade schockierende Inhalte, die Angst, Wut oder vor allem Empörung auslösen, generieren viel Aufmerksamkeit. Während man sich aber weitestgehend darauf verlassen konnte, dass die meisten Verlage Korrektive besitzen, die Artikel vor Veröffentlichung prüfen, fehlt das in den sozialen Medien, wo jeder seine Meinung veröffentlichen kann.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Aber das tun sie doch nicht, oder?“ Weil sie mir nicht folgen konnte, versuchte ich es noch einmal anders. „Sie sagen nicht ihre Meinung. Wenn etwas nicht stimmt, dann ist es auch keine Meinung, oder?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Das ist sicher eine Sache der Definition. Grundsätzlich gibt es da jedoch einen Unterschied zwischen Meinung und Tatsachenbehauptung. Sobald etwas überprüfbar ist – die Erde sei eine Scheibe – lässt sich eine falsche Behauptung dazu rechtlich und auch philosophisch nicht unter dem Deckmantel der Meinungsfreiheit verstecken, auch wenn es da sicher eine gewisse Unschärfe gibt. Diese Behauptungen sind für die Produzenten von – wie es heute heißt – Fakenews jedoch oft genauso Teil ihrer selbst. Ihrer eigenen Wahrheit. Wenn sie etwa ein geringes Selbstwertempfinden besitzen, können sie daraus eine falsche Bestätigung ziehen. Aus dem Glauben, etwas zu durchschauen, was allen anderen entgeht. Nicht selten haben sie aber auch narzisstische oder antisoziale Persönlichkeitszüge.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich verstehe nur nicht, warum sie das tun. Ich habe auch kaum Selbstbewusstsein oder so, aber ich erzähle doch auch nicht solche Dinge.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Weil es am Ende nicht nur eine Ursache gibt, sondern bestimmte Umstände zusammenkommen müssen. Oft geht es darum, Misstrauen zu säen und das Vertrauen in bestimmte Institutionen – vor allem die Demokratie und den Rechtsstaat – zu erschüttern.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Aber warum?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Weil sie unzufrieden sind oder sich abgehängt fühlen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich seufzte. „Ich verstehe nur nicht, wie man so sein kann. Selbst dann.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nun, auch wenn es kaum möglich ist, Aussagen zu Einzelpersonen zu treffen, gibt es doch verbreitete Merkmal, die solch ein Verhalten begünstigen. Die Produzenten sind sozial oft in isolierte Gruppen eingebunden, in denen sie Bestätigung und Zugehörigkeit suchen – und durch solches Handeln auch oft finden. Zudem sind sowohl Empfänger als auch Produzenten oft für kognitive Verzerrungen anfällig. Wir kennen heute den Consistency Bias, nach dem Menschen Informationen, die die eigene Meinung bestätigen, als glaubwürdiger bewerten, oder den Illusory Truth Effect, nach dem wiederholte Aussagen glaubwürdiger erscheinen. Leider geht es auch oft einfach darum, zu zerstören, Spaltung zu fördern oder dem politischen Gegner sowie Menschen mit anderen Werten zu schaden.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Irgendwie wusste ich das alles, leider machte es das nicht einfacher. „Ich weiß nur nicht, wie ich damit umgehen soll. Ich habe irgendwie Angst, dass gerade diese Menschen irgendwann entscheiden können, wie die Menschen zusammenleben werden.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dass du dich davor fürchtest und dich manchmal machtlos fühlst, ist ganz normal. Du musst jedoch versuchen, zu akzeptieren, dass du auf bestimmte Aspekte des Lebens keinen Einfluss hast. Dafür kannst du dein direktes Umfeld sehr wohl mitgestalten und selbst entscheiden, wie du handelst. Es ist wichtig, dass du dir deiner Selbstwirksamkeit bewusst bist, denn schon kleine Beiträge – zum Beispiel Gespräche mit Freunden oder dein Engagement für soziale und gesellschaftliche Verbesserung – machen einen Unterschied.“ Sie lächelte aufmunternd. „Vor allem darfst du aber dein Vertrauen und die Hoffnung nicht verlieren, auch wenn es manchmal schwer ist. Die Geschichte zeigt nämlich ganz klar, dass Demokratien und Gesellschaften Krisen überstehen können. Außerdem bist du nicht allein. Da sind viele Menschen, die sich für die Wahrheit und eine offene Gesellschaft einsetzen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und es wird am Ende wirklich etwas bedeuten?“ Doch ich wollte es gar nicht wissen, weshalb ich nur leicht den Kopf schüttelte und kurz aus dem Fenster sah, wo all die Pflanzen und Bäume oder die kleinen Tropfen auf ihren Blättern und Blüten nach einem kleinen Regenschauer verspielt glitzerten. „Alles verändert sich. Obwohl es mir scheint, als bleibe alles gleich.“ Ich sah wieder zu Ashley. „Was kann das bedeuten?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dass <u>du</u> es bist, die sich verändert? Wie stehst du dazu?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Obwohl ich es ganz genau wusste, dachte ich einen Augenblick darüber nach. „Ich mag es nicht.“ Dann wich ich aber doch lieber aus. „Könnte es nicht sein, dass mir nur etwas mehr auffällt, wie die Welt schon immer gewesen ist? Auch wenn das irgendwie nicht ist, was ich sagen wollte. Ich weiß nicht, ob es passt, aber neulich habe ich eine Dokumentation über Sucht und vor allem die Menschen gesehen, die sie besiegt haben. Die meisten haben erzählt, wie viel besser es ihnen nun geht und dass sie sich wünschen, ihnen hätte schon vorher jemand gesagt, dass das nüchterne Leben so viel schöner und interessanter und intensiver ist. Aber so einfach ist es doch nicht, oder?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„In der Regel leider nicht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nein. Da war aber auch einer, der erzählt hat, dass es ihm ohne den Alkohol deutlich schlechter geht als vorher, weil er ja nicht grundlos getrunken hat und nun noch viel deutlicher erlebt, was ihm so zu schaffen macht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ist das etwas, das du nachempfinden kannst?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich zögerte. „Schon, denke ich. Ich habe schon eine ganze Weile nicht mehr richtig getrunken und auch schon lange nicht mehr geritzt, aber irgendwie… würde ich gern, weil es mir immer geholfen hat.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Wann hast du das letzte Mal getrunken, um dir oder etwas anderem zu entkommen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Gedanklich ging ich etwas zurück. „Ich weiß gar nicht. Es ist schon etwas her.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und es fehlt dir?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich zuckte zurückhaltend mit den Schultern. „Ein bisschen? Aber nicht, weil ich ein Verlangen danach hätte, sondern weil ich mich nach dieser Ruhe und etwas… Betäubung sehne.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ist es mit dem Ritzen das gleiche?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es ist schon anders, denke ich. Am Ende dann aber auch wieder nicht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Warum hast du aufgehört?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Habe ich ja gar nicht. Nicht bewusst. Ich glaube, ich habe einfach Angst, es falsch zu machen und ins Krankenhaus zu müssen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ashleys Augen wanderte kurz zur Uhr, die auf dem kleinen Tischchen zwischen uns immer so stand, dass ich sie nicht sehen konnte. „Gibt es einen Grund, warum du das angesprochen hast?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich überlegte. „Weiß nicht. Es ist einfach, dass es mir vorkommt, als wäre ich… wacher, seit ich das Medikament nehme.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Und das behagt dir nicht?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Doch. Aber was ist, wenn mir nicht gefällt, was ich jetzt von der Welt mitbekomme?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ist dem denn so? Abseits von den Sorgen, die du gerade geäußert hast?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich haderte erneut mit mir. „Nicht wirklich. Aber schon etwas.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„An was denkst du da?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Dass alles so schnell und oberflächlich ist.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Fühlst du am Lake Adeline auch so?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nein. Aber ist das denn alles? Wird man nur glücklich, wenn man ignoriert, was überall sonst passiert?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Es geht nicht darum, etwas zu ignorieren. Wichtig ist, dass wir einen Ort haben, an dem wir zu Hause sein können. Dass wir etwas haben, an dem wir uns festhalten können, das uns Kraft gibt und uns den Rest ertragen lässt. Das uns vielleicht sogar die Sicherheit gibt, die wir brauchen, um etwas daran zu ändern.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Das stellte mich nur sehr bedingt zufrieden, denn ich glaubte, da müsse mehr sein, was ich damals jedoch für mich behielt."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich fürchte, wir müssen so langsam auch wieder zum Ende kommen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Das hatte ich vermutet, doch da war noch eine Sache, die mir die ganze Zeit im Kopf herumgegangen war. „Da wäre aber noch etwas.“ Bis dahin hatte ich mich aber nicht getraut."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie sah mich nur aufmunternd an."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ähm… Ist es normal, dass ich mich an große Teile meiner Kindheit, aber irgendwie auch der letzten Jahre nur sehr verschwommen und teilweise auch gar nicht erinnern kann, während mir anderes auch aus dieser Zeit sehr bewusst ist?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Glaubst du, da gibt es ein Muster, nach dem du bestimmte Ereignisse weniger erinnerst als andere?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Ich glaube nicht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Nun, wenn man Traumatisierendes erlebt oder in jungen Jahren Dinge, die man sich nicht erklären kann, ist das gar nicht ungewöhnlich. Das Gehirn schützt sich und uns so manchmal vor Überforderung. Hin und wieder gehen bestimmte Erfahrungen aber auch nicht vollständig ins bewusste Gedächtnis über. Auch wenn Illusionen zerbrechen und das Gehirn die entstandenen Lücken nicht richtig füllen kann, ist das möglich.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Illusionen?“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie nickte leicht. „Wenn wir sehr fest an etwas geglaubt haben oder eine wichtige Vorstellung verloren geht.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich verstand nicht."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "„Du kannst das ja mal etwas genauer beobachten und wenn du möchtest, können wir in der kommenden Woche noch einmal darüber sprechen und das alles gemeinsam einordnen.“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Das war nicht, was ich mir erhofft hatte, trotzdem nickte ich nur."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Wir hatten mal wieder einige Minuten überzogen und erneut beschlich mich das Gefühl, als habe sie keinen Patienten nach mir. Ich kannte das deutlich anderes und fragte mich immer wieder, ob sie das absichtlich so gelegt hatte, denn da war nie jemand gewesen, der gewartet hatte. Letztlich vermutete ich aber stets, dass sie sich nach mir einfach eine verdiente Mittagspause gönnte und mir hin und wieder etwas davon schenkte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Sie brachte mich noch zur Tür und nachdem ich den kleinen Garten durchquert und auf die Straße getreten war, sah ich nach oben. Die finsteren Wolken, die aufgezogen waren, als ich mich auf den Weg zu Ashley gemacht hatte, waren schon wieder verschwunden. Nur wenige dunkle Fetzen zeigten sich noch zwischen flauschigen Wolken, die der Sonne immer mehr Platz zu machen schienen. Weil ich noch etwas Zeit hatte, beschloss ich, mir ein wenig die Beine zu vertreten, und ließ mich wie die Wolken etwas treiben, nachdem ich der Welt – zumindest meiner kleinen – etwas Musik hinzugefügt hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Mich interessiert und doch gedankenverloren umsehend folgte ich der Peckinpah Road, wechselte aber schnell über die Linwood Avenue auf den Fairvale Drive. Er führte mich auch an der G. Cleveland vorbei, wo ich die ersten fünf Jahre meines Schullebens verbracht hatte. Durch den Zaun konnte man den begrünten Hof sehen und nichts schien sich verändert zu haben. Dass man versuchte, auf viel Rasen und Bäume zu setzen, war sicher selten, aber so viel besser als die sonst üblichen Betonwüsten. Leider hatte es das Grün auch schwer, wenn so viele Kinder die Möglichkeit nutzen wollten, sich etwas zu bewegen, nachdem sie so lange hatten stillsitzen müssen. Ich erinnerte mich, dass ich mich oft in einer Ecke an der kleinen Straße versteckt hatte, die auf der anderen Seite verlief. Ich hatte dort viel Zeit verbracht, erinnerte mich aber nicht mehr daran, was ich in all den Pausen getan hatte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich verweilte jedoch nicht, denn ich mochte nicht darüber nachdenken. Am Ende – oder Anfang – der großen Straße, dort wo sich eine Tankstelle und eines dieser sehr beliebigen Restaurants von Burger King gegenüberlagen, erreichte ich den Highway. Auf der anderen Seite dieser oft so geschäftigen Straße, die meist jedoch kaum Notiz von der Stadt, durch die sie führte, zu nehmen schien, waren die Bauarbeiten mittlerweile voll im Gange. Überall sah man große Kräne und Bagger, die offenbar sogar vom Wasser aus agierten. Es beeindruckte mich – auf eine sehr bedenkliche Weise – wie schnell man Neues schaffen konnte, wenn man das wollte, während man damals lange mit sich gerungen hatte, als es darum ging, neuen bezahlbaren Wohnraum zu schaffen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Vor allem von den Tiefbauarbeiten dort, wo einst der Frachtbahnhof gelegen hatte und damals ein neuer, unterirdischer Bahnhof entstehen sollte, war ich kurz fasziniert, folgte dem Highway schließlich jedoch weiter Richtung Norden, während ich mir mein Smartphone schnappte und schauen wollte, wie es um den RV-Park stand. Schnell entdeckte ich einige Artikel, die davon berichteten, dass der Bereich mittlerweile vollständig geräumt und eingezäunt sei. Es fanden sich vor allem aber auch diese immer sehr ähnlichen Loblieder, die seltsamerweise alle die Wortwahl und Tonalität nutzten, die auch schon Mr. Thornton oder seine Firmen genutzt hatten, als für das Projekt geworben worden war. Ich fand jedoch auch heraus, dass die Bauarbeiten noch in jenem Jahr beginnen sollten, und fand schließlich nur einen einzigen Artikel, der sich kritisch mit alldem auseinandersetzte. Es war jedoch nicht irgendein Artikel. Er war gerade erst beim Cascadia Beacon online gegangen, trug den – wie ich noch merken sollte, doppeldeutigen – Titel ‚Stadion für Millionen‘ und war von niemandem geringeren geschrieben als Mimi. Selbstverständlich las ich ihn sofort."
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "Ein investigativer Artikel von Miriam Yedlin, Cascadia Bay, 22. Juli 2014"
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "Dass das geplante Sport- und Veranstaltungsstadion, dass das Zentrum eines neuen Stadtteils auf dem noch brachliegenden Hartley Areal bilden wird, nicht nur eines der größten an der Westküste, sondern auch deutlich teurer werden könnte, wird bereits einige Zeit, jüngst auch zunehmend öffentlich diskutiert. Uns zugespielte Dokumente und die in ihnen enthaltenen Berechnungen und Aufstellung, die von der Thornton Foundation selbst in Auftrag gegeben worden sind, rücken jedoch nicht nur die angesetzten Kosten in ein neues, offenbar sehr fragwürdiges Licht. Sie legen nahe, dass die im Genehmigungsverfahren prognostizierten Besucherzahlen und damit indirekt auch die erwarteten Einnahmen maßlos und willentlich überschätzt wurden."
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "Sprechen die eingereichten Unterlagen von mindestens drei Millionen jährlichen Besuchern, sind es in den offenbar zeitgleich intern entstandenen Gutachten wenige hunderttausend. Mittlerweile hat die renommierte Bitterroot Academy, ein College, das weit über Cascadia Bay hinaus für sein Kunstprogramm bekannt ist, zwar angekündigt, das Stadion ebenfalls nutzen zu wollen, nachdem Mr. Thornton selbst sehr nachdrücklich unter den Verantwortlichen dafür geworben hatte, doch betont man zeitgleich, dass man keine Professionalisierung des Footballteams plane. Aktuell spielt das Athletics Department an der Bitterroot eine untergeordnete Rolle, sodass man nur in der Division III spielt, wo Einnahmen aus Ticketverkäufen nicht annähernd so hoch ausfallen, wie sie seitens der Thornton Foundation angegeben worden waren. So hatten die Bitterroot Black Bears zuletzt regelmäßig einige hundert Zuschauer, weit entfernt von den prognostizierten zehntausenden."
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "Wie wir zeigen werden, stehen auch die meisten anderen Zahlen im krassen Widerspruch zu den Angaben der Thornton Foundation aber auch jenen, die das Rathaus genannt hat."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich war langsamer geworden, hatte aber nicht angehalten und so war ich doch mit jemandem zusammengestoßen. Ganz leicht nur, aber für ihn schien es dennoch ein großes Ding gewesen zu sein. Er sah mich ungehalten an und sagte etwas, das ich aber nicht verstehen konnte, da ich ja weiterhin Musik hörte. Er machte mir irgendwie Angst und so war ich instinktiv etwas kleiner geworden, lächelte verlegen und murmelte eine Entschuldigung. Zu meiner Erleichterung, beließ er es dabei, bevor er mich mit einem sehr hässlichen und abfälligen Blick stehenließ."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich brauchte einen Moment, bis ich mich beruhigt hatte, und überquerte dann noch die Multnomah Street, bevor ich mich auf eine der Bänke auf den Levy Square setzte und mich wieder Mimis Artikel widmete."
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "Auf dem Areal, das lange für ein großes städtebauliches Projekt freigehalten worden war, von zurückliegenden Stadtvertretungen aber nicht entwickelt werden konnte, soll ein Sport- und Technologiecampus entstehen, der Mittlerweile als Bestandteil des ebenfalls durch die Thornton Foundation und deren Tochterfirmen entstehenden Vivid Opportunities Campus am Hafen gilt, obwohl er hauptsächlich mit Steuergeldern finanziert werden soll. Das Projekt stand lange in der Kritik, da es an den Bedürfnissen der Menschen in Cascadia vorbeigeplant worden war, und schon die Räumung des lange geduldeten RV-Parks auf dem Gelände, wo eine große Zahl Menschen weitestgehend selbstbestimmt und friedlich gelebt hatte, war nicht ohne Sorgen betrachtet worden. Mittlerweile ist klar, dass die meisten Zusagen von Stadt und Foundation nicht eingehalten wurden und den Menschen nur in Ausnahmefällen eine zumutbare Bleibe angeboten werden konnte."
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "Die Dokumente, die mir und meiner Mitstreiterin zugespielt worden sind, umfassen mehrere hundert Seiten und jeden Aspekt der geschäftlichen, vor allem aber auch politischen Bemühungen der Familie Thornton, sodass wir in der Lage sein werden, sehr kleinteilig darzulegen, wie es einer Familie gelingen konnte, unsere Stadt so sehr zu verändern und sich in dieser widerlichen Weise an ihr und uns zu bereichern. Beginnen werden wir mit den beiden bereits angesprochenen Projekten am Hafen und auf dem Hartley Areal. In diesem Artikel werden wir die ursprünglichen Pläne und – wie wir zeigen werden – fehlerhaften Gutachten beleuchten und zeigen, dass beide Bauvorhaben nach den geltenden Regularien nie genehmigungsfähig gewesen sind."
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "In den kommenden Wochen werden wir darüber hinaus weitere Dokumente veröffentlichen, Betroffene, Experten und – wenn man dazu bereit ist – auch Vertreter der Thornton Foundation zu Wort kommen lassen und zeigen, wie systematisch Mr. Thornton und seine Firmen seit vielen Jahren bereits die demokratischen Systeme in Cascadia Bay unterlaufen, die Stadt nach ihren Vorstellungen und vor allem zu ihrem Vorteil verändern und das gesellschaftliche Miteinander stark beeinträchtigen. Wir werden aufzeigen, welche Geschäftsmodelle und Praktiken hinter den Kulissen zum Einsatz kommen, und die wahrscheinlichen Motive der Protagonisten herausarbeiten."
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "In den nächsten beiden wöchentlich erscheinenden Beiträgen werden wir ein rechtswidriges Planungs- und Bewilligungsverfahren aufdecken, Lügen in Sachen Umweltschutz oder -wiederherstellung und Ausgleichsleistungen präsentieren, aber auch zeigen, dass bereits die durch eine von Thorntons Firmen durchgeführte Umgestaltung des Hafens große Fragen hätte aufwerfen sollen und am Ende keine der gemachten Versprechungen gehalten wurde. Wir werden zeigen, dass auch die Versprechungen rund um den Vivid Opportunities Campus und die New Horizons Sports and Technology Grounds in sich zusammenfallen werden, sobald alle Fördergelder eingestrichen sein sollten."
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "In weiteren Beiträgen werden wir die Firmenstruktur der Thornton Foundation naher analysieren und vor allem zeigen, wie Menschen schon seit Jahren mit fragwürdigen Krediten ruiniert werden. Wir beleuchten, wie es Mr. Thornton mit manipulierten Gutachten aber auch Drohungen und Einschüchterungen gegenüber Privatpersonen und Behörden gelungen ist, mehr Grundbesitz anzuhäufen als alle anderen Akteure und sogar die Stadt selbst. Letztlich werden wir darlegen, welche langfristigen Pläne Mr. Thornton verfolgt und wie er gedenkt, seinen Einfluss sogar noch auszuweiten."
+        },
+        {
+            "styles": [
+                "article"
+            ],
+            "de": "Alle Behauptungen werden wir mit geleakten Dokumenten und im Detail nachvollziehbar erklären. Dokumenten, die online mit Veröffentlichung der entsprechenden Artikel frei einsehbar sind und sein werden."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Daraufhin ging es noch lange weiter und Mimi zeigte – zumindest in meinen Augen sehr eindrücklich – dass sie gedachte, ihren Worten Taten folgen zu lassen. Die Dokumente, die sie ausschnittweise und teils geschwärzt gezeigte und sehr gründlich kontextualisierte, kamen mir sehr bekannt vor. Weil ich aber mittlerweile genug über Mr. Thornton, seine Machenschaften und die Verstrickungen mit der Stadt wusste, weil es mich nur traurig machte, beachtete ich sie nicht. Das, was eigentlich nur eine – vielleicht etwas ausufernde – Einleitung zum eigentlichen Artikel war, gefiel mir aber sehr. Ich mochte vor allem, dass Mimi es geschafft hatte, journalistisch sachlich zu klingen, gleichzeitig aber auch menschlich zu wirken und einen klaren Standpunkt zu vertreten."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Obwohl der Artikel noch recht neu war, gab es bereits weit über einhundert Kommentare, von denen mir einige sehr wohlwollend und fast etwas erleichtert schienen, während viele andere leider sehr aggressiv geschrieben waren, Mimi persönlich angriffen, ihr Verrat vorwarfen oder sie zum Teufel wünschten. Nicht einer der Menschen, die solch ein Kommentar geschrieben hatten, konnte oder wollte dabei aber deutlich machen, welche der gemachten Angaben ihn störten. Sie schienen gar nicht mit dem unzufrieden, was Mimi geschrieben hatte, sondern mit ihr ganz im Speziellen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Bevor ich mein Smartphone wieder schlafen schicken würde, tippte ich noch eine kurze Nachricht – der dann aber noch ein paar andere folgten."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 11:56[/nho][no]Hey, Mimi. Ich habe gerade deinen Artikel gelesen. Ich wünschte, ich könnte mich so gut ausdrücken. Ich wünschte, ich wäre so unerschrocken und mutig. Du hast dich also mit Kristine geeinigt?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:56[/nhr][nr]Dank dir, Luci, für deine lieben Worte. Ist aber alles Übungssache. Außerdem drückst du dich doch einfach anders aus, oder?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:57[/nhr][nr]:)[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:57[/nhr][nr]Aber ja. Geeinigt und Überstunden gemacht. Wir haben sofort gemerkt, dass wir das gleiche wollen. Danke noch mal, dass du an mich gedacht und offenbar auch Vertrauen in mich gehabt hast. Ich bin damit sicher die nächsten Monate beschäftigt.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 11:58[/nho][no]Du scheinst einen guten Eindruck gemacht zu haben. Das heißt, dass du für die Artikel bezahlt wirst? Ich meine, ich weiß ja gar nicht, wie das läuft.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:58[/nhr][nr]Werde ich. Die Dokumente durchzusehen, zu recherchieren und vor allem das Führen von Gesprächen wäre ansonsten viel zu zeitaufwändig, auch wenn es unheimlich hilft, das Kristine ganz genau weiß, was ihr Vater schon immer und mit wem abzieht.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 11:58[/nho][no]Wie schön, dass der Beacon euch das möglich macht.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:58[/nhr][nr]Auf jeden Fall. Unsere Angst war anfangs auch wirklich, dass wir niemanden finden, der das alles rausbringen würde. Ich glaube, wäre Kristine nicht mit an Bord, hätte der Beacon das auch gar nicht gemacht.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 11:58[/nho][no]Daran hatte ich noch gar nicht gedacht. Könnten sie denn auch Probleme bekommen?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:58[/nhr][nr]Thornton wird auf jeden Fall rechtlich dagegen vorgehen. Aber wir haben auch mit Menschen aus der Rechtsabteilung des Beacon gesprochen und wir sind uns sicher, dass wir sicher sind ;)[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 11:59[/nho][no]Dass hoffe ich. Auch wenn es mir leidtut, dass da so viele böse Kommentare sind.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:59[/nhr][nr]Mach dir darum keine Sorgen. Damit war zu rechnen.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 11:59[/nho][no]Wirklich?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:59[/nhr][nr]Wirklich. Leider.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 11:59[/nho][no]Na gut. Wann wird es einen neuen Artikel geben?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:59[/nhr][nr]Wir hoffen, sie wöchentlich online bringen zu können. Wahrscheinlich wird es da aber früher oder später zu Verzögerungen kommen.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 11:59[/nho][no]Und ihr hättet sie nicht in der Zeitung rausbringen können?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 11:59[/nhr][nr]Dafür sind sie mit den Dokumenten viel zu umfangreich. Wir planen aber bereits, sie am Ende gesammelt mit den Artikeln in einem Buch zu veröffentlichen.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:00[/nho][no]Das wäre sicher cool. Ich werde sie auf jeden Fall alle lesen, auch wenn ich die Details wahrscheinlich auslassen werde.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 12:00[/nhr][nr]Und das ist vollkommen okay. Gibt mir aber gern immer Feedback.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:00[/nho][no]Das werde ich.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 12:00[/nhr][nr]Sehen wir uns heute Abend am See?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:00[/nho][no]Ich werde da sein.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Mimi schrieb am 22/07/2014 – 12:00[/nhr][nr]Cool. Dann bis nachher.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:00[/nho][no]Bye.[/no]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Kurz dachte ich daran, auch Kristine zu schreiben, doch dann kam mir ein Einfall und ich ließ es bleiben. Mit einem nur angedeuteten, aber vorfreudigen Lächeln machte ich mich wieder auf dem Weg. Ich folgte dem Highway noch ein ganzes Stück am Hafen und dem Stardust Tower vorbei und überquerte all die größeren Straßen, die von ihm abgingen. Erst in die Cedar Street bog ich ab und betrat schließlich die an der Ecke Eugene Avenue gelegene Little Bakery, die genau das war: eine kleine Bäckerei. Eine, die ich noch von früher kannte. Dort ließ ich mir einen großen Muffin und zwei von diesen unheimlich leckeren Cookies einpacken, bevor ich der Straße aus einem unbestimmten Gefühl heraus weiter die sanfte Steigung hinauf in Richtung Berge folgte."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Nachdem ich die Portland Avenue überquert hatte, erregte etwas meine Aufmerksamkeit – vielmehr aber die Abwesenheit der Sache. Ich wechselte auf die andere Straßenseite und stand schließlich vor einem kleinen Grundstück. Genau gesagt, stand ich auf einer der kleinen Stufen, die hinauf in den Vorgarten führten, vor einem dieser mobilen Stahlzäune, hinter dem sich einige Tristesse zeigte, denn von dem Haus, das dort einst gestanden hatte, war nur noch das Fundament geblieben. Tatsächlich war dieser Anblick gar nicht so selten. Obwohl viele Menschen gezwungen waren, das alte Stadtzentrum zu verlassen, lagen viele Grundstücke lange brach, weil die – meist neuen – Besitzer wohl darauf spekulierten, dass sie in ein paar Jahren viel mehr Geld mit ihnen machen könnten. Und tatsächlich schien das super zu funktionieren."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Das war jedoch nicht der Grund, warum mich der Anblick so schmerzte. Es waren die Erinnerungen an das kleine, so unvollkommene, gerade dadurch aber perfekte Haus und das Zimmer über der Garage, die mich die Hände an die dünnen Streben legen und meine Augen leicht glänzen ließ. Es war das Gefühl, als sei mir etwas genommen worden. Da war so viel in der Stadt, das sich in den vergangenen zehn oder fünfzehn Jahren gewandelt hatte, so viel was verschwunden – und meist nur bedingt ersetzt worden – war, doch zum ersten Mal fühlte es sich an, als hätte man mir ein Stück Heimat genommen."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "[t]Es… ist… fort.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Es war seltsam. Wie so vieles seit einigen Wochen, wenn es darum ging, mich an mein vergangenes Ich zu erinnern, war es seltsam. Ich erinnerte mich an die wundervolle Zeit, die ich dort verbracht hatte, an all die schönen Gefühle und in gewissem Maße auch an die netten Leute, die dort gelebt hatten, aber nicht mehr daran, warum sie mir so wichtig waren. Warum sie mir weiterhin so viel bedeuteten. Ich hatte in den letzten Tagen viel in meinen Tagebüchern gelesen und auch eine Menge über diesen Ort erfahren, obwohl mir nicht klar gewesen war, wo er sich befand, sodass ich ein wirklich gutes Bild von meiner Zeit dort hatte. Trotzdem fiel es mir weiterhin schwer, zu begreifen, dass wirklich ich es gewesen war, die all diese Einträge verfasst hatte. Dass es wirklich meine Erinnerungen waren."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "[t]So wie sie fort ist. Aber… wo ist sie hingegangen? Lara… Wenn wir uns wirklich so wichtig gewesen sind, warum bist du dann einfach fortgegangen? Ohne mich? Warum hast du mich nicht mitgenommen? Oder… ist dir etwas passiert?[/t] Für einen Moment fiel ich in ein finsteres Loch, schaffte es aber gerade so, ihm zu entkommen. [t]Warum kann ich mich nicht erinnern an dich und unsere gemeinsame Zeit.[/t] Mir kam ein Gedanke. [t]Ist es das, was Ashley gemeint hat? Eine Illusion? Bist du nur eine Illusion gewesen? Aber wie kann das sein? Wie kann ich mir dich nur eingebildet haben, wenn du doch mit Kathy und mir im Enchanted Dreams gewesen bist? Wenn Tessie dich offenbar auch kennengelernt hat? Wenn mir Sky so viel von dir erzählt hat?[/t] Ein kaltes Schaudern durchlief mich. [t]Habe ich mir das auch alles nur eingebildet? Aber du hast mir doch auch in mein Tagebuch geschrieben, bevor…[/t] Ich hatte ihren Eintrag so oft gelesen, verstand aber auch ihn weiterhin nicht. [t]Bevor du fortgegangen bist. Einfach so. Oder hat man dich gezwungen?[/t] Nichts davon konnte ich mir erklären."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ein leichtes Vibrieren lenkte mich jedoch davon ab. Ich sah auf mein Smartphone."
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:44[/nhr][nr]Hey du. Ich mach gerade Pause und habe mich gefragt, ob du heute arbeitest. Im Enchanted Dreams, meine ich. Nicht mit Kristine.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:44[/nho][no]Tue ich. Aber erst später. Heute Abend, denn da ist eine Diskussion.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:44[/nhr][nr]Uiii, worüber denn?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:44[/nho][no]Neue Wege in der Bereitstellung staatlicher Daseinsvorsorge.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:45[/nhr][nr]Wie spannend.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:45[/nho][no]Dann solltest du vielleicht vorbeischauen.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:45[/nhr][nr]Wie gut, dass ich das sowieso gewollt habe :)[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:45[/nhr][nr]Ich hatte da nämlich einen Hintergedanken. Eigentlich hatte ich gehofft, wir könnten etwas zusammen essen. Aber wahrscheinlich hast du dann viel zu tun, oder?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:45[/nho][no]Wir werden sehen. Für dich würde ich mir die Zeit aber nehmen.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:45[/nhr][nr]Du bist die Beste. Ich weiß aber noch nicht genau, wann ich heute hier wegkomme. Ich werde aber auf jeden Fall vorbeischauen.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:45[/nho][no]Mach dir keinen Stress.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:45[/nhr][nr]Nur ein bisschen. Was machst du gerade?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:46[/nho][no]Ich bin auf dem Heimweg von Ashley. Sozusagen.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:46[/nhr][nr]Du lässt dich etwas treiben und hängst deinen Gedanken nach?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:46[/nho][no]Ja. So in etwa.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:46[/nhr][nr]Das verstehe ich. Weißt du, ich habe mich auch gefragt, ob wir am Wochenende nicht ins Kino gehen wollen.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:46[/nho][no]Läuft denn etwas, das du sehen möchtest?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:46[/nhr][nr]Weiß nicht. Ich dachte, wir lassen uns einfach überraschen. Was sagt du?[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:46[/nho][no]Okay?[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:46[/nhr][nr]Das wird sicher lustig. Aber wir können ja heute Abend reden.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:46[/nho][no]Ich freu mich.[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:47[/nhr][nr]Ich mich auch. Muss erstmal aber wieder fleißig sein. Bis dann.[/nr]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nho]Deine Nachricht vom 22/07/2014 – 12:47[/nho][no](^.^)/[/no]"
+        },
+        {
+            "styles": [
+                "message"
+            ],
+            "de": "[nhr]Kathy schrieb am 22/07/2014 – 12:47[/nhr][nr]:)[/nr]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Eigentlich mochte ich die Vorstellung nicht, in ein Kino zu gehen. Mit ihr einen Film anzuschauen, stellte ich mir jedoch wirklich schön vor, denn wir hatten es uns lange schon vorgenommen, aber nie geschafft. Nicht wirklich zumindest, denn manchmal, wenn ich bei ihr gewesen war, hatte wir uns schon einen angemacht. Wir hatten nur kaum auf ihn geachtet. Weil ich mich dann aber so darauf freute, Kathy zu sehen, überblickte ich noch einmal die trostlose Brach, die langsam von wenig interessanten Gräsern überwachsen wurde, bevor ich mich mit einem innerlichen Seufzen von ihr – vielmehr wahrscheinlich aber von Lara – verabschiedete."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Ich machte mich also auf den Weg und stand wenig später an der Ecke Bonneville Avenue und Columbia Street vor Cathy’s Legendary Pizza, wo ich mich erinnerte, dass es dort tatsächlich ganz furchtbar leckere Pizza gab. Noch während in meinem Kopf eine kleine Geschichte ablief, in der Kathy nicht in diesem riesigen Markt, sondern in ihrer eigenen Pizzeria arbeitete, kam der Bus, mit dem ich wieder heimfuhr."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Zu Hause machte ich mir noch ein spätes Mittagessen und während ich es aß, schaute ich noch einmal – wie ich es in den vergangenen Tagen immer wieder ohne viel Erfolg getan hatte – nach einem Ort, an dem Sky und Dakota unterkommen könnten. Leider erneut vergeblich."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Tatsächlich war es dann schon wieder Zeit, mich auf den Weg zu machen. Bevor ich zum Bus ging, musste ich aber noch die Leckereien in meiner Tasche loswerden, sodass ich – wie ich es geplant hatte – beim CCO vorbeiging. Das tat ich glücklicherweise nicht vergeblich, denn nicht nur war Kristine zugegen, sie hatte auch etwas Zeit für mich. Wäre das nicht der Fall gewesen, hätte ich ihr den Muffin und den – größeren – Cookie aber einfach dagelassen, denn sie vergaß einfach oft, sich neben Kaffee auch etwas zu gönnen, das ein bisschen nahrhafter war. Wahrscheinlich habe ich da auch keinen viel besseren Job gemacht. Sicher aber einen leckereren."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Wir haben uns noch etwas unterhalten und das vor allem auch über den Artikel, die künftigen Veröffentlichungen und mögliche Konsequenzen – sowohl negative als auch solche, die wir alle erzielen wollten oder uns zumindest wünschten. Weil sie viel zu tun hatte, weil sie für viele ihrer Klienten noch regeln wollte, was immer sie konnte, solang sie dazu im Namen des CCO in der Lage war, ließ ich sie jedoch schnell wieder allein."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "de": "Den übrig gebliebenen Cookie knabberte ich genüsslich auf dem Weg zum Bus, fand ihn jedoch so lecker, dass ich beschloss, eine Hälfte aufzusparen, um Kathy damit auch noch eine – wenn auch nur kleine – Freude zu bereiten."
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 11: A First Step",
+        "de": "Lucis Suche - Akt 2 - Kapitel 11: Ein erster Schritt"
+    },
+    "Keywords": {
+        "en": ["A First Step", "Luci", "Lucienne Delilah Tynion", "Lara", "Kristine", "Ashley Finley", "Kathy Villars", "Cascadia Bay", "Cascadia City Outreach", "CCO", "Social Work", "Volunteer Work", "Homelessness", "Hope", "Self-Discovery", "Therapy", "Mental Health", "Trauma", "Friendship", "Compassion", "Charity", "Personal Growth", "Helping Those in Need", "Coming of Age", "New Beginnings", "Responsibility", "Community", "Resilience", "Empathy", "Cascadia"],
+        "de": ["Ein erster Schritt", "Luci", "Lucienne Delilah Tynion", "Lara", "Kristine", "Ashley Finley", "Kathy Villars", "Cascadia Bay", "Cascadia City Outreach", "CCO", "Sozialarbeit", "Ehrenamt", "Obdachlosigkeit", "Hoffnung", "Selbstfindung", "Therapie", "psychische Gesundheit", "Trauma", "Freundschaft", "Mitgefühl", "Nächstenliebe", "Persönliches Wachstum", "Hilfe für Bedürftige", "Coming of Age", "Neuanfang", "Verantwortung", "Gemeinschaft", "Resilienz", "Empathie", "Cascadia"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while into a very different world, as she tries to become the light for those who have nothing and are so often overlooked, the same light she herself spent her whole life searching for.",
+        "de": "Begleite Luci ein kleines Stück in eine ganz andere Welt, während sie versucht, für die, die nichts haben und meist übersehen werden, das Licht zu sein, das sie selbst immer gesucht hat."
+    },
+    "Characters": ["ashley", "joshua", "kathy", "kristine", "lara2", "luci", "missesCollins", "misterThornton"],
+    "Places": ["ashleysPlace", "cascadiaBay", "cco", "harbor", "lucisHome", "rvPark"]
+}

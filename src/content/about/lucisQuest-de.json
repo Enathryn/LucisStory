@@ -1,0 +1,19 @@
+{
+    "lang": "de",
+    "type": "About",
+    "identifier": "lucisQuest",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Projekt-Hintergrund – Lucis Suche"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Hier findest du all jene meiner Gedanken, die sich mit dem Roman <i>Luci und die Suche nach der Wirklichkeit</i> beschäftigen. Wofür interessierst du dich gerade?"
+        }
+    ]
+}

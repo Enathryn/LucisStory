@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 6: Glimmers of Hope",
+        "de": "Lucis Suche - Akt 2 - Kapitel 6: Lichtblicke"
+    },
+    "Keywords": {
+        "en": ["Glimmers of Light", "Luci", "Lucienne Delilah Tynion", "Lara", "Kristine", "Cascadia City Outreach", "CCO", "Cascadia Bay", "New Cascadia", "Homelessness", "Housing Loss", "Social Services", "Friendship", "Hope", "Self-Doubt", "Mental Health", "Coming of Age", "Support", "Nonprofit Organization", "Wishram Park", "Falcon Pavilion", "Cookie Dough", "Trust", "Togetherness", "Discrimination", "Violence", "New Beginnings", "Youth in Crisis", "Subway", "Glimmers of Light in the Darkness", "Cascadia"],
+        "de": ["Lichtblicke", "Luci", "Lucienne Delilah Tynion", "Lara", "Kristine", "Cascadia City Outreach", "CCO", "Cascadia Bay", "New Cascadia", "Obdachlosigkeit", "Wohnungsverlust", "soziale Hilfe", "Freundschaft", "Hoffnung", "Selbstzweifel", "psychische Gesundheit", "Coming of Age", "Unterstützung", "Hilfsorganisation", "Wishram Park", "Falkenpavillon", "Keksteig", "Vertrauen", "Zusammenhalt", "Diskriminierung", "Gewalt", "Neuanfang", "Jugendliche in Not", "Subway", "Lichtblicke im Dunkeln", "Cascadia"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Lara for a little while and experience a welcome ray of light, unsettling cruelty, and, perhaps most importantly, the healing power of sweet treats.",
+        "de": "Begleite Luci und Lara ein kleines Stück und erlebe einen freundlichen Lichtblick sowie bedrückende Unmenschlichkeit, aber auch die heilenden Kräfte von süßen Leckereien."
+    },
+    "Characters": ["ashley", "dakota", "frank", "kristine", "lara2", "luci", "lucisGrandparents", "lucisFather", "mia", "sky", "sophie", "tris"],
+    "Places": ["cascadiaBay", "cco", "lucisHome"]
+}

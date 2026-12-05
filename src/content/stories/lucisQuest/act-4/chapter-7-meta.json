@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 7: What Belongs Together",
+        "de": "Lucis Suche - Akt 4 - Kapitel 7: Was zusammengehört"
+    },
+    "Keywords": {
+        "en": ["What Belongs Together", "Luci", "Fiona", "Kathy", "Kristine Thornton", "Liv", "Ashley Finley", "Sarah Wilkerson", "Community College", "GED", "Cemetery", "Siblings", "Memories", "Diary", "Past", "Grief", "Loss", "Death", "Family", "Self-Discovery", "Mental Health", "Friendship", "Healing", "Coming of Age", "Art", "Future", "Exams", "Cascadia Bay", "Ocean", "Hope", "Identity"],
+        "de": ["Was zusammengehört", "Luci", "Fiona", "Kathy", "Kristine Thornton", "Liv", "Ashley Finley", "Sarah Wilkerson", "Community College", "GED", "Friedhof", "Geschwister", "Erinnerungen", "Tagebuch", "Vergangenheit", "Trauer", "Verlust", "Tod", "Familie", "Selbstfindung", "Mentale Gesundheit", "Freundschaft", "Heilung", "Coming of Age", "Kunst", "Zukunft", "Prüfungen", "Cascadia Bay", "Ozean", "Hoffnung", "Identität"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and witness her discover what is meant to be proof that she was never as alone as she always feared she had been.",
+        "de": "Begleite Luci ein kleines Stück und erlebe, wie sie findet, was der Beweis sein soll, dass sie nie so allein gewesen ist, wie sie immer vermuten musste."
+    },
+    "Characters": ["fiona", "frank", "kathy", "kristine", "lara2", "liv", "luci", "lucisGrandparents", "lucisMother", "lucisFather", "mary", "missWilkerson", "timothy"],
+    "Places": ["cascadiaBay", "enchantedDreams"]
+}

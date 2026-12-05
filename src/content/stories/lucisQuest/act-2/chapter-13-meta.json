@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 2 - Chapter 13: Mousy Heroes",
+        "de": "Lucis Suche - Akt 2 - Kapitel 13: Unscheinbare Helden"
+    },
+    "Keywords": {
+        "en": ["Mousy Heroes", "Kathy Villars", "Luci", "Lara", "Aaron", "Brayden", "Mr. Benson", "Cascadia Bay", "Cloverdale", "Nestucca River", "Friendship", "Togetherness", "Courage", "Hope", "Social Injustice", "Foster Family", "Sibling Love", "Self-Confidence", "Road Trip", "Coming of Age", "Fairy Tale", "Fable", "Creative Writing", "Music", "Prom", "Personal Growth", "Responsibility", "Compassion", "Rural Oregon", "Character Development"],
+        "de": ["Unscheinbare Helden", "Kathy Villars", "Luci", "Lara", "Aaron", "Brayden", "Mr. Benson", "Cascadia Bay", "Cloverdale", "Nestucca River", "Freundschaft", "Zusammenhalt", "Mut", "Hoffnung", "Soziale Ungerechtigkeit", "Pflegefamilie", "Geschwisterliebe", "Selbstvertrauen", "Roadtrip", "Coming of Age", "Märchen", "Fabel", "Kreatives Schreiben", "Musik", "Abschlussball", "Persönliches Wachstum", "Verantwortung", "Hilfsbereitschaft", "Ländliches Oregon", "Charakterentwicklung"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci and Kathy for a little while on a taxing excursion, but also discover the story of a group of adorable little mice who are far more than they first appear to be.",
+        "de": "Begleite Luci und Kathy ein kleines Stück auf einem aufreibenden Ausflug, erfahre aber auch von putzigen kleinen Mäusen, die viel mehr sind, als sie zu sein scheinen."
+    },
+    "Characters": ["ashley", "principalBoyd", "kathy", "lara2", "luci", "lucisMother", "lucisFather", "missWilliams", "misterBenson"],
+    "Places": ["cascadiaBay", "kathysHome"]
+}

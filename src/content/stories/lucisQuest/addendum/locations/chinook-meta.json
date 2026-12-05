@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - The Chinook High",
+        "de": "Lucis Suche - Addendum - Die Chinook High"
+    },
+    "Keywords": {
+        "en": ["Chinook High", "Private School", "Elite Education", "Education", "New Cascadia", "Tillamook Avenue", "Social Inequality", "Wealth", "Class Differences", "School Years", "Bullying", "Outsiderhood", "Ms. Williams", "Kathy", "Tris", "Beaux-Arts Architecture", "Modern Education", "Personal Growth", "Isolation", "Self-Doubt", "Toxic Environment", "Memories", "Education System", "Cascadia", "Youth"],
+        "de": ["Chinook High", "Privatschule", "Elite", "Bildung", "New Cascadia", "Tillamook Avenue", "soziale Ungleichheit", "Wohlstand", "Klassenunterschiede", "Schulzeit", "Mobbing", "Außenseitertum", "Ms. Williams", "Kathy", "Tris", "Beaux-Arts-Architektur", "moderne Bildung", "persönliche Entwicklung", "Isolation", "Selbstzweifel", "toxisches Umfeld", "Erinnerungen", "Schulsystem", "Cascadia", "Jugend"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Chinook High School, an institution that offers outstanding education and opportunities while concealing them behind formidable financial barriers, and discover why even a school of such exceptional standing is not without its own struggles.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zur Chinook High School, die auf der einen Seite exzellente Bildung und Möglichkeiten bietet, diese jedoch hinter hohen finanziellen Hürden verbirgt, und erfahre, warum selbst solch eine erstklassige Einrichtung mit eigenen Problemen daherkommt."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "The Chinook High",
+            "description": "Built alongside the new residential district in the south of Cascadia Bay, Chinook High School promised outstanding education and exceptional opportunities. As a private institution supported by a predominantly affluent parent community, it quickly distinguished itself from the mostly public schools in the area. Yet beneath its prestige and carefully crafted image lies a different reality: schools like Chinook, much like their students, do not face fewer challenges than their public counterparts, only different ones."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Die Chinook High",
+            "description": "Zusammen mit dem Neubaugebiet im Süden von Cascadia Bay errichtet, versprach die Chinook High School exzellente Bildung und außergewöhnliche Möglichkeiten. Als private Einrichtung mit einem guten finanziellen Fundament durch die vorwiegend wohlhabende Elternschaft hob man sich in der Tat schnell von den meist städtischen Schulen ab. Der Glanz und die durchdachte Inszenierung trügen jedoch nur darüber hinweg, dass Schulen wie die Chinook, ebenso wie die Schülerinnen und Schüler, nicht weniger, sondern nur anderen Herausforderungen zu meistern haben, als das bei ihren öffentlich geführten Gegenstücken der Fall ist."
+        }
+    }
+}

@@ -1,0 +1,2964 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "act": 1,
+    "chapter": 8,
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Chapter 8: On Courage and Trust"
+        },
+        {
+            "styles": [
+                "establisher"
+            ],
+            "en": "Thursday, March 20, 2014 7:21 p.m.<br>Cascadia Bay, 16 Montgomery Drive, Luci’s home<br>Luci’s memories"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Since it was pretty cold—I’d had that one window at least a little open for almost the whole day—I adjusted the soft blanket wrapped around me and snuggled a little deeper into it. Maybe the slight shivering was just a sign that I was getting sleepy again. Or maybe I should have put on some real clothes for once, since I’d stayed in my pajamas all day. That was okay, though. I’d always liked wearing something light at home, especially since no one could look into my apartment through the windows. After all those days when the sun had spoiled us, the weather had turned much more unpleasant and dark, but also wetter, and therefore colder. It felt more like spring, the way I liked it. If the air in my little apartment hadn’t been so bad, I would have enjoyed it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sipped the lightly steaming fruit tea Kathy had picked up for me while we were shopping. Like I said, I didn’t usually like hot drinks that much. But right then it was exactly what I needed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After a fairly short night, when I’d still slept pretty well and hardly dreamed at all, I woke up with a terrible headache and feeling awful. My stomach in particular—usually something I neglected anyway—seemed very angry with me. It stayed that way for quite a while, and I really wasn’t proud of myself. I would have liked to handle my problems differently, but since I didn’t know what else to do, I just accepted it. The way I kept doing. So I cleaned up the evidence with some practice, which mostly meant pouring out the little bit of alcohol left and hiding the bottle a little, without thinking about it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It wasn’t until I made myself a sandwich in the late morning and drank a lot of water that I really felt better. Even afterward, I spent most of the time lying on my couch, or almost sitting up now and then, watching TV half-asleep. Last, I’d eaten the rest of the fruit Kathy had bought me: one last apple, a few cherries, and two little mandarins. I’d been thinking a lot about Diary Lara while I ate, so eventually I went into the kitchen to throw away the peels and pits, then came back to the couch with my bag. After taking my diary out and admitting to myself that I really needed to get it organized again, I put the bag away."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "So there I was, wrapped in my blanket, legs drawn up, turned a little to one side. My diary rested on my legs, and I leafed through it absentmindedly. Especially in the last few years, I’d asked myself more and more often why I kept feeding it. I just didn’t believe I’d ever want to remember the things I wrote down in it. But I held on to the thought that it would mean so much to me if I could explore this little chronicle with Lara someday. That surely wasn’t the only reason I’d started keeping a diary regularly again, but in a completely new way, after she left and especially after I later transferred to Chinook."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "In the end, I’d flipped forward from somewhere around the middle for so long that I finally reached the first real entry. I hesitated for a moment, then read it anyway."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "October 7, 2008"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Hey Lara..."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "It feels kind of weird, so I don’t really know what to say, but... I don’t like waiting so long for a letter from you anymore. I just want to talk to you, and you know what? Sometimes, when I go to bed at night, I tell you about my day. Unfortunately, there isn’t much I could tell you, because everything just keeps repeating, and I’d much rather tell you something nice. It’s just not... I don’t like it."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "So I decided to start a new diary and write to you here. I’m a little scared my parents might find out, because they’d probably just get mad again, but I’ll hide it and it’ll be my secret, and then... We’ll see."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "You’re at a real high school now. I can’t even imagine it. What’s it going to be like when I start school for the first time next year and you won’t be waiting for me? I already don’t know how I’m going to get through all that time without you. Why can’t you just come back?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "You know what? I started playing WoW. That stands for World of Warcraft, but I’m sure you know that. It’s pretty cool. It took me a long time to figure things out, and I got everything wrong, but I’ve made it to Outland now and reached the max level. I still have to do a little more today so I can ride one of those nice blue dragons soon, too."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I’ll definitely write to you here again. Until then, take care."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Your little night elf, Enathryn"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I vaguely remembered writing those lines, but it seemed like an eternity ago, as if there were no connection anymore to the person I’d been then. I’d decided to start a new diary mostly because my parents had forbidden me to call Lara. Long before that, when we were still inseparable, they would have loved to cut off all contact with her. I’d never understood why, and even though I was usually good and did everything I was told, I hadn’t let them do that. I’d only rebelled once. Maybe they were jealous because I’d rather be with Lara and her parents. Either way, they’d finally had to accept that they would have had to lock me up at home to keep me away from her. And since they were glad whenever they didn’t have to take care of me, I’d had an easy time of it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After everything fell apart and they left, that changed. Since I wasn’t allowed to have my own cell phone for a long time, all my parents had to do to get what they wanted was block her number on our home phone. Lara could have called me from another phone, but it wasn’t that simple back then. We’d talked now and then using pay phones and written letters to each other, but it was hard, and Lara apparently had problems of her own from the start. She only got in touch with me very irregularly—and soon not at all. Many years later, when my grandparents gave me a smartphone, I tried again and sent her a message, but got no reply."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I pushed those thoughts away, flipped farther, skimmed a few entries, then read another one properly."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "October 31, 2009"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "What are you up to, Lara?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I’ve been at Chinook High School for a few weeks now. It’s so different, and it’s so hard. Without you, there’s just no one to take my hand and show me everything. I never realized it, but I could never have made it before without you. I mean, by now I’ve at least found the right classes, but we’re doing so much stuff we never did at William Eliot. So much I don’t understand... And I’m trying so hard. But I don’t think I’m going to make it."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Also, all my classmates are so... weird. So different. They only care about clothes, all these strange people on the internet, and their constant parties. And themselves. And suddenly everyone has a boyfriend or girlfriend and they’re doing... things. I don’t think they like me. Them, or most of the teachers, either. They don’t have time at all and just say I’m old enough to take care of myself. Or that I should ask my classmates, but... If I could do that, I would, instead of going to them. But I can’t. So I just sit in the back, in my corner, and hope no one sees me. So far, it’s actually working pretty well. During the long break, I usually hide downstairs under one of the two little staircases. Like we used to do so often. It’s actually pretty nice down there. I don’t dare go out in the courtyard. I wish you were here."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Did you dress up, by the way? Since it’s Halloween and all. I thought about putting on a costume like we did the last few years. Of course, I wouldn’t have dared go out, but... I just thought it might be nice if we were both dressed up, even if we couldn’t be near each other. Even if we couldn’t even be in the same state. Then we could still be there for each other. Then we wouldn’t be so alone. But maybe you’re not alone at all. Maybe you dressed up and you’re out in Seattle with your new friends. Have you made any new friends? Maybe that’s why you’re always so... busy and closed off. Do people still dress up in high school? Somehow I don’t think so, even though everyone there always looks like they’re wearing a costume to me."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Anyway. I’m so exhausted. Today was especially hard again, even though I didn’t even have to go to school. I’ll try to write to you here more often, because after a year most of the pages are still so sadly blank. But please don’t be mad if I can’t."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I love you."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Your terribly tired Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "My time at Chinook really had stayed as hard as it had been from the very first day. I’d never managed to settle in, even though at first I’d tried. I’d tried to make new friends and be a normal girl. I’d dressed up like the others. Or at least I’d tried to. I never managed it, and only after I quickly found my own style, changed how I looked a lot, and turned away from the others—when I was reflecting what was going on inside me much more and didn’t want to belong anymore—did things get a little easier. People still avoided me, and they often put me down, too, but I’d gotten a little better at handling it. I’d accepted it. Or maybe I’d just given up."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I flipped back once more, my fingers tracing the little playful portrait of my dear friend that I’d drawn in the upper-right corner, then left it behind with a soft sigh."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Absentmindedly, I skipped a few pages. I’d actually written her a little more after that, though there still hadn’t been much to tell, and finally read another entry."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "September 21, 2010"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Oh, Lara..."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "why does it always have to be this way? Why does everything always start over? I told you I have to repeat ninth grade and how mad my parents were. Well, I’ve been in my new classes for two weeks now (I took the same ones again, though), with all these new people, and I hoped so much that things would get a little better, that I could become one of them, because not everything is so new and overwhelming anymore. But they’re all just as conceited and mean. Even though they’re all new now, they’re all mean to me. Maybe it’s just me, though. I’m still not going to pretend to be someone else. I never should have tried. I’d rather be alone than turn into them. Even if it won’t be easy. I mean, there’s this girl who just won’t leave me alone. Her name is Tris, and she’s been insulting me from the very start, even though she doesn’t know me. Even though I haven’t done anything to her. I don’t like her."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "But whatever. You know what happened today? Like you surely remember, it’s my birthday. Unfortunately, you still haven’t gotten in touch, even though you promised in your last letter. I’ve been waiting all year, and I’m really starting to worry. Anyway. My parents bought me a car. A little Toyota that’s now sitting in our garage. They say I can get my driver’s license next year or the year after if my grades get better. How likely is that? And what am I supposed to do with a car? Now that I don’t even know where you are anymore, I can’t even come visit you."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I don’t know why they did it, but I don’t really care in the end, because I don’t think I’ll ever drive it."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Not much else happened today. Grandma and Grandpa sent me a really sweet card from Idaho. There was some money in it, too, so I can buy a little more WoW game time. Since you stopped writing to me, it’s all I have left to... hide from the world. It really is nice, even though the Lich King has been defeated and we’ve almost done everything. Even though it’s always the same. Or maybe that’s the point? But maybe I should slowly find something else. Especially because I can only stand the community there when... A few weeks ago, I started taking a little of my parents’ alcohol now and then. They have so much they don’t even notice. It’s not much, and I usually mix it because it tastes so gross otherwise, but it makes it a little easier to talk to the others and just have a little fun. But don’t worry about me. I’ll be careful. Besides, I usually don’t like the taste much anyway."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Okay. That’s enough from me for today. I’m going back to Azeroth and doing a few dailies. Luckily, no one there knows it’s my birthday, so most people will probably leave me alone."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I hope you’re okay."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Bye"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, a little older now, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After that, I’d fallen back on alcohol pretty quickly, and sometimes pretty excessively. Even though I always felt awful afterward, I could handle all the challenges in my life—especially the social ones—much better if I’d had at least a little to drink. Of course, it didn’t do my grades any good, but I more or less didn’t care. I passed ninth grade on my second try, but once again only by the skin of my teeth, and because I’d already heard most of the material. My parents did let me get my driver’s license after that, once I’d turned sixteen, but they never gave me the car. They kept using it as leverage. I couldn’t have cared less."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "The following pages passed me by until a folded letter tucked between them caught my attention. It was covered on both sides in handwriting that looked very different from mine. Before I even picked it up, though, I remembered it. Still, I unfolded it and read what my grandparents had written to me two years earlier."
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "January 28, 2012"
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "Dear Lucienne,"
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "We’ve only just found out what happened to you in Portus Vernalis. Please believe us when we say we never thought your parents would go that far. We’ve always known how difficult things are between you and them, and that your father’s relationship with our daughter isn’t a good one. But until the very end, we believed she loved you as much as we do, even if she rarely knew how to show it. We’re deeply disappointed in her and truly shocked that they simply put you out on the street. We’ve tried many things over the years, but we’ve also had to accept that we have very little influence over your parents, if only because we’ve been able to be with you so rarely."
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "We would have liked to write sooner, but your mother hardly talks to us anymore, and you apparently had too much on your plate to get in touch. We understand, but we want to make it clear again that you can always come to us, about anything. We’d be so happy if you came to visit sometime. If you need a break, maybe. If you want someone to take care of you. We’d so much like to simply be there for you. We’re always here to listen, too, if you want to call. And of course, you can keep writing to us."
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "We’re sure we can’t even imagine what this is like for you, but we know you’ll get through it, too. Things have always been so hard for you, even though you never did anything wrong. Sometimes bad things just happen, and other people have to suffer. But we know you’re much stronger than you think. You’re such a sweet girl. You’ve always been. You were always so quiet and undemanding. We know God is by your side and will always watch over you, because you’re in all our prayers."
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "We’ve enclosed a little money so you won’t go hungry. You know we don’t have much ourselves, and unfortunately it isn’t very safe to send it through the mail, but we’ll always support you this way, too."
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "We hope you’ve started to settle into your new home. That you’re not too lonely. Have you made a new friend by now? You just can’t give up, because there’s someone very special out there who’s waiting just for you. We’d love to come visit sometime, to see how you’re doing and where you’ve ended up. Unfortunately, we can’t manage that anymore, but maybe you could send us some pictures."
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "For now, though, we have to say goodbye again, because my hand isn’t working right anymore. But we’re always thinking of you, and you’re always in our hearts."
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "With love,"
+        },
+        {
+            "styles": [
+                "letter",
+                "handwritingLucisGrandparents"
+            ],
+            "en": "Grandma and Grandpa"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a little while, I wondered why I hadn’t kept the letter in my little box with the others, but I couldn’t figure it out. Still, I suspected I’d had some reason, so I folded it up again and tucked it back between the pages of my diary."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It was always nice to read those lines, even though they made me sad every time, too. My grandparents never made it back to Cascadia, and even though they’d always been there for me, just as they’d promised, they never found out how I was really doing. Sometimes it just isn’t so simple. They would have been there for me, but I hadn’t wanted them to be. I never wanted to burden them unnecessarily or make them worry for no reason, so I kept dealing with everything on my own and with Diary Lara. Besides, I didn’t think they needed to know that my mother hadn’t just rarely shown me that she loved me—she had never did at all, just like my father. It wouldn’t have changed anything. It would only have made them sad, and I would have felt even worse."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Knowing they were there had always comforted me, though."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I glanced up for a moment as I turned a few pages. [t]Maybe there’s something good in it after all. Maybe I can visit them sometime, when… I don’t have to go to school anymore. I’d just have to figure out how to get to Portland, and then… there should be a train, right?[/t] I remembered. [t]Or a bus. I really don’t want to ride the bus again, though. But if there’s no other way…[/t] I sighed. [t]It shouldn’t all be so hard, should it?[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked back down at my diary and found a little sequence of pictures running along the inside edge: two stick figures met, didn’t notice each other at first, but then were there for each other, and finally walked hand in hand into the sunset. I smiled a little and read the entry beside it."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "April 12, 2013"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Lara?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Have I ever asked you if something was wrong with me? And if I did, what did you say? You probably would have thought I was asking rhetorically anyway. I mean, there have been so many psychotherapists, so many doctors, and all those stupid medications... I was never normal, was I? I was always different. But why didn’t it ever bother you back then? Were you... different, too? Did you understand me so well because you’d always been more like me than I thought? Because that darkness had always been in you, too? A darkness you were just better at hiding?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I hope not."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "The thing is, these past few weeks I’ve kept wondering if it’s weird that I’ve never had a boyfriend. A relationship. I mean, I can’t even manage real friendships, so how could anything more ever happen? And if I just hide at home, I’m sure I won’t meet anyone, but... What if there’s more to it? I don’t think I’ve ever really felt attracted to anyone, either. What I wonder is, how will I know when that special attraction is there if I’ve never felt it before? Maybe I’m just not capable of falling in love, just like I can barely manage to feel happy or act normal around other people. My grandparents always say I’ll find the right lad someday, but there isn’t one boy at Chinook (and there are an awful lot of them) I’d even want to spend an afternoon with. They’re all so loud and childish in an unpleasant way. Or they’re fake and look at you so strangely."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I stopped playing WoW last summer, and then I drank a lot less, too. But since it helped me, I kept doing it whenever I met up with people. What if that’s the only way I can be around other people now? If that’s the only way I can stand them?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "You know what just occurred to me? It’s strange that my parents never minded that in particular. I mean, they must have realized at some point that I was helping myself to their stuff. It just wasn’t possible to hide anymore, but they never said anything and just kept replacing the empty bottles. What could they have said? They made me take all those medications. It’s no different from that."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Maybe I should stop doing it, though. At the end of this summer, senior year starts and... I don’t really think it’ll be any different from the years before. But what if it is? Then I want to experience it clearly, so I can always remember. It’s just... Who am I kidding? Whatever."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Do I even want someone by my side? I think there is something missing. Everything we used to have. That feeling of safety and closeness, and that wonderful feeling that I could count on you without question. That there was someone who really knew me. I miss knowing there’s someone I matter to. Someone I’m not just nothing to. Someone who’s waiting for me and who I can lean on. But why would anyone be interested in me? Why would anyone want to spend time with me when I don’t even dare say hello to the people I meet in the stairwell?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I wish you were here. Or at least that you’d stop ignoring me. I’m sure I’d be okay if we couldn’t be best friends again. Or if you just pretended I was still your best friend. But you’ve always been that to me."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I’d better stop. Take care, Lara."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, especially lonely today, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Even after the last word had faded inside me, I kept looking down at the fine lines. [t]I’ve changed so much since I started keeping this diary. I was so young back then. So much has changed.[/t] I swallowed and looked up a little, almost pleading. [t]And still, all I ever wanted was a little company. Someone I could share the hard moments with. Someone with whom maybe, finally, there could be a few good ones, too, and…[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I jumped when the slightly shrill doorbell startled me. Without thinking, I glanced at my smartphone. [t]Who would come by this late…?[/t] An image flashed through my mind, and at once I felt a quiet excitement. A little overwhelmed, I looked around. But I couldn’t find what I was looking for—though I would have had to know what I was looking for in the first place—so I left my warm blanket behind and stood up. Almost on autopilot, I turned on the light in the hallway, which was usually dark even before sunset, then opened my door with a faint hope. For once, it actually came true, and when Kathy smiled at me so sweetly, looking especially happy to see me, I couldn’t help smiling back."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“The door downstairs is still broken, I guess,” she said playfully."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Apparently.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She tilted her head a little. “You weren’t already in bed, were you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I couldn’t follow her, though I had a faint sense of déjà vu, and just looked at her a little puzzled."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because you’re already wearing your… pajamas?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It took a frighteningly long time for me to understand what she meant and then look down at myself. When I finally realized she was right, I stepped back in alarm and hid behind the door."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m sorry,” she said sincerely, though she had to work to keep from showing that she apparently found my reaction a little amusing, too. “I didn’t want to make you uncomfortable.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed. “Then… you should probably come in so I can close the door again.” I glanced guiltily at my still-growing—perhaps even taller now—pile of clothes waiting beside the bathroom door, but I was hardly embarrassed about it anymore in front of Kathy."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled gratefully, stepped past me, and took off her jacket. In the early-evening gloom, she looked around for somewhere to put it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I took it from her after I closed the door. “Wait, I…” I stopped. “Wow, you’re soaked.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded, then took off her shoes, too. “It’s been raining all day.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That… must have slipped past me.” I hung her jacket on my coat rack."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you haven’t been outside today?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Not really.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And you didn’t even look out the window?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That…” I tried to remember. “I think I did?” But that didn’t always mean I’d noticed anything."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Well.” She lined her shoes up neatly beside mine. “You didn’t miss anything in the end. If only we had as much of everything else as we get rain, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “Though we could’ve used more of it this year.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Definitely! That’s why I really enjoyed walking over here to see you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I couldn’t think of anything to say, so I just gestured toward the living room. After turning off the hallway light again, I followed her and sat back down, since she’d stopped uncertainly beside my table. Once I’d snuggled back into my blanket, set my bag beside the couch, and put my diary on the table, I offered her the spot next to me, and she didn’t need to be asked twice. When she looked me over again, she seemed to notice how awful I probably looked. Even though I’d gotten past most of the serious aftereffects of the alcohol, I was still pretty wiped out. Apparently it showed more than I’d thought. But people usually looked at me that way, so maybe I was just imagining it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "In the end, though, she didn’t say anything about it. “I just put my brothers to bed once more.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I had to process that, too, because I hadn’t been expecting it. “And you can just leave them by themselves?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded proudly. “They’re only nine… well, they’ll turn nine in May, but they’re pretty independent already, and I can usually count on them. Especially when they’re together and looking out for each other. On their own… they’re more likely to get into trouble.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“They must get that from you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No, I don’t think I ever got into that kind of trouble. I was always terribly boring.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her, eyes wide. “That’s not what I meant! I meant being independent and looking after yourselves.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh.” She smiled, touched. “Maybe. I…” She lowered her gaze and looked down at the couch between us. “I’ve been thinking about you a lot these past few days.” Hesitantly, she looked up again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t know what to say, so I only managed a slightly strained smile."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I was really hoping to hear from you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed heavily. “I’m sorry.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. And it’s completely okay. You can’t help that I was worried.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You… were worried?” I added more quietly, “About me?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded eagerly, but there was a certain heaviness to it. “Because I can imagine what it’s like for you. Because I think it’s hard when… you’re all alone.” Apparently she could see how uncomfortable I felt, but she went on, a little more carefully. “I mean, I have my brothers. They’re still much too young to really be there for me, but they support me whenever they can. And so… I just wanted to see you.” She smiled with understanding. “I wanted to show you that you’re not completely alone, either. That there’s someone here, even if she can’t always be there for you. Even if she can’t make everything easier.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh… Kathy, that…” [t]I don’t deserve that.[/t] Still, I was deeply touched and would have liked to tell her so. I would have liked to just put my arms around her, but I didn’t dare. Once again, I couldn’t think of anything, so I just looked at her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s okay. And if you’d rather be alone, that’s okay, too. I’ll go again, since I only wanted to see you. Otherwise, though, I’d be happy to keep you company.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Once again I was at a loss for words, but I wanted it so much that I finally managed a slightly awkward, “That would be really nice.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Good.” She looked around a little, then her eyes settled on my diary. She studied it with obvious interest. “What have you got there?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s my diary.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Ooh. Have you been writing in it long?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “It’s actually my second one. It’s been with me for… over five years now.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s pretty cool. And it’s a really beautiful book.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “I looked for it for a long time, too. Most of them were too big or too small, or didn’t have enough pages. More than anything, I wanted one without lines or little boxes, because I wanted to use it for drawing, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I understand.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Exactly. And it had to be sturdy, too, because I usually carry it around with me when I go out, and as plain as possible, because I just couldn’t get into most of the designs.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gently ran her fingers over it. It was obvious she would have liked to leaf through it. That she, too, had a quiet curiosity inside her that sometimes gnawed at her terribly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It used to be really velvety, you know? But there’s not much of that left.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You can still tell how well made it is, though.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded again. “I bought it with Lara the day she moved away. Back then I only wanted it for drawing, but…” I searched for the right words."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then you needed someone you could confide in.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah…”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She leaned back a little. “It must be exciting to remember all those times that are long gone.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave a strained little smile. “Unfortunately, I mostly write when I’m not doing so well. And I haven’t had many good moments in the last few years.” When she looked worried again, I added, “But I’ve told her about you, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She perked up. “Her?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed and nervously chewed on my lower lip for a few moments. “I’ve never told anyone this, but… it’s the only way I can talk to Lara. Diary Lara, I mean. She doesn’t talk back, unfortunately, but…”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It helps you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then you should definitely hold on to it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I… plan to.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Even though it really felt good to know that at least she didn’t think I was—completely—crazy, I still felt a little unsure when a few moments of silence followed. I just wasn’t used to having someone who apparently planned to visit me regularly. In fact, before Kathy, no one had ever come to visit me. There hadn’t been any visit I would have called that—not at my apartment, and not at my parents’ house. So I didn’t know then that the strangeness would wear off. I still thought it would always feel this odd."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Apparently I’d only learned one thing from my parents or from movies and TV, so I tried that. “Would you like something to drink? I even have some juice today, if you want.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She considered it. “Water is fine.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Really? I could make you some tea, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled. “So you found it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded slightly and smiled, too. “And I’ve tried it already.” I nodded toward the empty cup, nearly lost amid the little mess on my coffee table. “It was really tasty and nice and warm.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s exactly what it’s for. But I really am fine with some water.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I left my blanket behind once more, stood up, and headed toward the kitchen. Before I got there, though, I turned around and asked without thinking, “Regular tap water, or the stuff you brought?” The instant the words were out, I realized what I’d done, and wanted more than anything to disappear into thin air."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She didn’t understand. Of course she didn’t."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t dare look at her. “Because it’s been raining so much and you were all wet and…” Then I looked at her, almost pleading."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She hesitated for just a moment. “Oh.” Then she smiled and gave a little laugh. “I’ll take the regular kind.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Hoping she’d quickly forget how unfunny I was, I poured some water into a plain glass that was still the prettiest one I owned. Then I went back to her, handed it over, and quickly hid beside her again under my blanket. After she took a little sip, she gave me a grateful smile and set the glass beside my cup. That was when she noticed the last cigarettes, hidden in their pack beneath some of the stuff I’d taken out of my bag."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She leaned back and turned a little toward me. “You smoke?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I only understood after she nodded in the same direction. “Oh. No.” I grimaced and sat up a little straighter. “Well, yes, but only when I, um… drink.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You mean… alcohol?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded hesitantly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She blinked twice. “Does that mean…?” She only looked at me questioningly, maybe a little worried, too."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I lowered my gaze. “So much has happened these past few days… really, these past few weeks, and… maybe even always, and… sometimes I need it to… switch off a little, I guess.” When she just looked at me blankly for a few moments, I felt more and more uncomfortable."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Just when I couldn’t take it anymore, she rescued me. “Is that why you look so tired?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I’d expected something else, so I had to collect myself first. “Um… I guess so. But I’m already feeling a lot better.” I paused and followed a thought. [t]Especially now that you’re here.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gave me a wistful little smile. “I understand.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Now I blinked. “You do?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded. “I think I’ve heard that you do that. That you’ve been drunk or something at school.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah…” I replied through gritted teeth. “I probably shouldn’t have done that. But it’s not as bad as it was back then. I only… do it very rarely now and…”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gently interrupted me. “I understand that, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I repeated myself. “You do? Really?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Well…” She thought for a moment. “I think you do it to feel better, right? At least for a little while.” When I nodded uncertainly, she added, “Yeah, that’s what I thought. I told you my mom was a lot like that. You were probably trying to push down very different… feelings, or something.” She made a brief, uncertain face. “I don’t know. I only took a sip of wine once, and I thought it was really gross, but the next day my mom always looked especially… tired, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed inwardly. “That couldn’t have been easy for you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I understood. Especially toward the end, when it wasn’t just phases anymore, when she was doing so badly all the time, she’d sometimes be the way I remembered her from when I was very little. Unfortunately… she also got very loud a lot of the time.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh… I’m sorry.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s sweet of you, but you don’t have to be.” She looked at me for a moment again. “Does that mean you haven’t had a very good week? I mean, I know what happened Monday, but…” She looked a little helpless."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah…” I swallowed. “But it’s not just that, either. It’s more like… so far, the week has just passed me by. That happens a lot. I get up in the morning, and it’s as if… I never really woke up. As if part of me were still lying in bed. Or… somewhere else entirely.” I searched for the right words to explain it to her, but then only shrugged."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you sat on your couch all day today?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I only managed a slightly strained smile."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She grinned broadly. “It is an especially comfortable couch.” But her smile quickly fell apart. She lowered her eyes and grew much quieter."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I would have liked to ask what was wrong, to help her, but I was afraid of saying the wrong thing. Just when I was about to try to distract her a little, she looked up again. That was probably for the best, since it had become clear that I wasn’t very good at it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m sorry.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t know what to make of that."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s all my fault, isn’t it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "The sight of her broke my heart. “What do you mean?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She sniffled a little. “If I hadn’t accidentally bumped into Tris on Monday, none of this would have happened.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh, Kathy…” Without thinking, I took her hand. “You can’t think that. Tris has always treated me like this. She’s never needed a reason.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But…” She didn’t seem to believe me. “Maybe she wouldn’t have even noticed us, then.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I shook my head. “It definitely wasn’t your fault.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She swallowed. “Maybe not really, but… somehow it was.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I squeezed her hand a little tighter. “What are you talking about? You even had the courage to tell Tris off, to step in while everyone else just watched. I never dared to do that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because obviously it doesn’t do any good.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That doesn’t matter. I thought it was really brave of you.” I looked at her for a moment, then pulled my left hand away, but the lovely feeling stayed with me a little longer."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It seemed to have helped Kathy, at least a little, too. “So… have you had problems with Tris for a long time?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave a strained smile. “No. But she has with me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“When did it start?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it. “Pretty much right away, when she came to Chinook. That was the year I repeated a grade on purpose. In the first few days, I still thought things might get easier, because I already knew everything, and especially a lot of the teachers. Some of them already knew me and knew how to deal with me. Like Mrs. Cole. I only met Ms. Williams around then, but she was really kind to me from the start, too.” I gathered my thoughts a little. “But nothing got easier. Tris… didn’t even really know me and she was already like that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She hesitated for a moment. “It was still hurting you so much back then, your friend leaving, wasn’t it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I only nodded."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Have you made any new friends since then?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t know what to say to that."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled with deliberate encouragement. “Don’t let it get to you. You’re not alone in that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I closed my eyes briefly. “That just makes the thought even sadder.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Kathy seemed to think so, too. She picked up her glass again and took a somewhat bigger sip before setting it down. Then she just looked at me for a little while, seeming more and more unsure."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gathered all my courage. “Is everything okay?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It was as if she had to find her way back to me—or maybe even to herself—from somewhere far away. She nodded. “I was just wondering…” She seemed to wrestle with herself, but then tried, very carefully. “Have you hurt yourself?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t understand again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“When you took my hand just now…” She only smiled a little, but gratefully. “Your arm is bandaged, right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I felt a little uncomfortable, since up to then I’d only had bad experiences when someone noticed what I was doing. “It’s… nothing.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Her dark green eyes glimmered warmly as she asked almost casually, “You cut yourself, don’t you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed and finally nodded."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’ve heard of that. I mean, that there are people who do it.” She looked at me, a little uncertain but curious, too."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t really want to talk about it, but I understood her, too. “You… can just ask.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And that’s okay?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "With most people, it probably wouldn’t have been. With her… it was worth a try. Still, I shrugged. “We’ll find out.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She hesitated once more. “Okay. And you don’t have to answer everything.” She gathered herself. “So… do you do it often?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I shook my head. “Not anymore. But there were times when I did it almost every day.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you’ve been doing it for a long time?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave a slight nod. “Maybe for four years. At first it was just an accident, but then… I started doing it regularly pretty quickly.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But why?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because…” I thought about it. “It’s hard to explain. When everything gets to be too much, when I’m feeling especially bad, I often feel as if I’m falling into a cold, dark, endless hole. It’s like I’m barely there anymore. When I cut myself and feel a little blood run down my arm… it’s as if it catches me and shows me I’m still here. That I’m… still alive.” I gave the slightest shake of my head. “It probably doesn’t make much sense, but it helps me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Though she made it pretty clear the subject wasn’t very comfortable for her, she tried not to show it. “I think that makes a lot of sense.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You do?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded eagerly. “If you have a severe headache and stub your foot really hard, your head doesn’t hurt as much anymore, either. At least for a little while.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "For a moment, I just looked past her. “I’d never thought about it that way.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled a little. “And what hurt you so much this time?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]If only I knew…[/t] I chewed lightly on my lower lip. “I was really happy we spent so much time together on Saturday. But when I got home again… I somehow felt like looking at the few things I had left from Lara. I read her last letter. I’ve done that again and again for the last four years.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Even though it hurts so much?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So she’s the reason you started… cutting yourself?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it. “There really is a connection.” I hadn’t noticed that until then, because usually I avoided thinking about it any further."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But it doesn’t hurt? I mean, when I cut myself—which happens pretty often when my brothers distract me again—it’s pretty uncomfortable.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I shook my head. “That’s different. When I cut myself by accident, it hurts, too. But when you do it in this… strange way, then… it’s almost ritualized. You don’t feel anything. Not the cuts, at least. The pain. There’s just a slight tingling and… something like… relief?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded thoughtfully. “So it’s like the alcohol?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it, then finally agreed. “It’s pretty similar, I guess. It distracts you, but only for the moment. And afterward, you feel bad.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But why?” She looked at me questioningly."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed. “Because people—especially my parents—often made me feel like it… wasn’t normal. Like <u>I</u> wasn’t normal. Not right.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She sighed warmly. “You had a very… sad childhood, too, didn’t you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded, then told her things I’d never told anyone before. In that moment, though, it just felt right. “I don’t think my parents ever wanted me. My grandparents often say my mom wanted a daughter more than anything else, but I don’t think I was ever the girl she wanted me to be.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m sorry.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s okay. I guess a lot of kids have a hard time. You had a lot to deal with, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But I always knew I was loved.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah… We had all that money, and especially at first they bought me all these things, but… all I ever wanted was for them to take a little more… care of <u>me</u>. But there was only my dad’s work, and then all these events they were always going to.” I gave a strained smile. “So I was on my own pretty early, too, whenever my parents went out for the evening. Even though I know it’s not really comparable.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It doesn’t have to be. I still understand what you mean.” She tilted her head a little. “Is that why you spent so much time with Lara, too? To get away from home?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “She was everything to me. We were inseparable. Almost like sisters. It was only at her house, with her parents, that I learned what a family really was. What it could be.” [t]What it was supposed to be.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So they took care of you, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "The thought made me smile a little. “From the very beginning. They said so often that I was like a second daughter to them that I eventually even believed it. I really felt that way. I only ever felt truly comfortable with them. I liked visiting my grandparents in Idaho, too, but that was different. And I couldn’t be with them very often. I think that’s why my parents didn’t want me at Lara’s so much.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But you didn’t let them tell you what to do.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No. Not about that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She studied me, lost in thought. “Tell me about her.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her, confused. “About Lara?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded. “Whenever you talk about her, there’s this light in your eyes, and you seem so full of joy and so free, even though it’s clear how much you miss her.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "That overwhelmed me a little."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But you don’t have to. I just… I’d like to get to know her a little better.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]Does that mean she actually wants to get to know me better? And what does that mean?[/t] I gathered myself a little. “What… would you like to know?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm… I’m sure how you met is really interesting.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“In elementary school,” I answered right away, then thought about it again. “She was already a grade ahead of me. I can’t really remember, but even then I had a hard time with all the new kids around me. And it was… no different before that, in kindergarten. I remember G. Cleveland had a really nice schoolyard, with lots of trees and grassy areas and stuff. I didn’t dare go outside for the first few days and hid somewhere, but eventually one of the teachers found me and brought me out. After that I was always outside, because I was afraid I’d get in trouble, and I’d hide somewhere, watching the other kids and imagining what it would be like if I had someone to play with, laugh with, and talk to. Someone I could spend my time with.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And then she was just there?” She smiled. “Like in a fairy tale?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed. I felt almost weightless, but still couldn’t quite shake the sadness. “Yeah. And then suddenly everything was different. We did everything together, and right away she was my best friend and like a big sister who looked after me. Whenever she was there, I wasn’t afraid of the kids who used to tease me so much.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She gave me a knowing look, though back then I couldn’t read it. “What kinds of things did you do?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“We were always out and about, partly because Lara never had any trouble at school and didn’t have to study much. Now and then we did schoolwork together, too, which usually meant <u>she</u> studied with <u>me</u>, though I probably should have done that a lot more because I always had such a hard time with school. But I didn’t care. We played in her parents’ garden, dressed up as pirates or superheroes, and went on other adventures. We often played video games together, flipped through comics or manga, and even made up our own worlds. Later, we spent a lot of time at the beach and by the lighthouse. Lara lived north of downtown, you know? So it wasn’t very far.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And her parents let you go there by yourselves?” She picked up her glass and drained it before setting it down again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded. “We were a little older by then. Especially Lara. At first we went with them. But they’d always let us do quite a lot. Like my parents, except mine never cared, while Frank and Mary always believed in us. We spent a lot of time out in the fields to the east, too, and often went so far into the woods that we could hardly find our way back. It scared me a lot, but it was really beautiful, too, because everything was so peaceful and green, and there were all these cute animals.” I grimaced briefly. “And spiders.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She smiled. “You don’t like spiders?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I shook my head emphatically. “Not them, or most of those other creepy-crawlies.” I swallowed. “And I don’t think they like me, either.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I understand, even though I’ve never had anything against them. I’ve always loved the woods around Cascadia, too. It fascinated me that I only had to walk east for half an hour to be in a completely different world.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Exactly. And I’m sure it felt even more different for you, because New Cascadia only has those big apartment blocks, just concrete and asphalt, while Oceanside is already really green.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded. “I’m sure that was part of it. So were you very much alike? You and Lara, I mean.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I thought about it. “Not really. We were actually very different. We mostly had the same interests, even if sometimes we pursued them in different ways, but otherwise… I was always very quiet and cautious, while she was incredibly lively, wanted to try everything, and could be a little reckless sometimes. I was often afraid; she always seemed so fearless. She was incredibly smart and always so steady and optimistic. I… wasn’t. She was always so open and carefree. So… happy…”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And I get the impression she was incredibly kind.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sniffled a little. “Yeah, she was.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Kathy smiled encouragingly. “So you did have something in common, after all.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I didn’t follow her. When I finally understood, I just looked down, embarrassed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Then she sighed softly. “I can understand why you miss her so much.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Something in her voice made me pay attention. Apparently, she’d wished for someone like that for a long time, too. I really missed Lara, but it seemed easier when Kathy was with me, so I wanted to help her a little, too. Unfortunately, I still didn’t know how."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "So I fell back on an old standby. “Would you like something else to drink? Maybe some apple juice?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She shook her head a little, making her shoulder-length, almost amber hair fall in playful waves. “But I could go for some tea now, if the offer still stands. It’s pretty… chilly in here.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her, eyes wide and a little startled. “Because I had the window open so long today, with the smoke and everything. And I forgot to turn the heat back on. Why didn’t you say anything?” I jumped up without even thinking to leave my blanket behind. I felt a little dizzy again, but it passed quickly. “You were so wet, too.” I went to the radiator set beneath and between the two windows and turned it on."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“It’s not that bad.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She really seemed to think so, but I couldn’t believe her. “Then I’ll make you a nice hot cup of tea.” And that’s what I did."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "So I disappeared into the kitchen once again to make her something warm, then returned to her a little later with it. “Here. I don’t have any sugar or anything, so…” I stopped, because she was holding a pretty crumpled sheet of paper. One I recognized. It must have fallen out of my bag while I was busy with it earlier. I set her cup on the table. “You’ll have to let it steep for a bit, anyway.” Then I sat back down beside her and snuggled back into my blanket."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Kathy seemed completely absorbed in the fine pencil lines decorating one side of the paper. “Is this yours?” She looked at me, almost a little overwhelmed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded slightly and burrowed a little deeper into my blanket."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m sorry.” She lowered the page. “It was crumpled up under your blanket, apparently, and…” She swallowed hard. “Sometimes I’m way too curious.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Though I felt that strange uncertainty, too, I gave her a small smile. “It’s okay.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Really?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So… you made this?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Once again, I nodded."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“When?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I really had to think for a moment. “Yesterday. I was… Sometimes I visit the house where Lara and her parents used to live. Even though so many houses have been sold and renovated, it’s still empty. I sat in the garden for a while and… drew a little.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked at it again. “But why was it all crumpled up?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Because… I didn’t like it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked at me, clearly confused. “I don’t understand. It’s wonderful.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "My eyes searched for something to hold on to. “Maybe. I just find it hard to think that about things I’ve drawn myself.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm… But it isn’t because you drew <u>me</u>, is it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No! Absolutely not. Maybe it’s the way… it’s because you look so… sad, and I was afraid…” But I didn’t know what else to say."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why did you draw me like that anyway?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t really know. When I do it, I usually don’t think much about it.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She lost herself in that strange mirror again. Then she looked at me, almost a little childlike and, above all, very excited. “Can I keep it?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled a little, because it was so lovely to see her like that. “Of course.” Because she always reminded me a little of Lara then. [t]Even though I don’t even know why you’d want it.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yippee!” She smoothed it out a little more and set it aside."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "And then I remembered something else. “That reminds me: How much money do I still owe you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "At first she didn’t know what I meant. Then she thought about it. “I think it was forty dollars.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Are you sure?” It seemed a little low to me, but she didn’t seem open to discussing it, so I let it go. “I’ll be right back.” Then I stood up, ducked into the bedroom for a moment, and got the money from my closet. When I sat back down beside her, I handed it over."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She took it gratefully and put it away. “Thank you. This really helps right now, because things are a little tight again.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her, a little startled. “But why didn’t you say anything? I could’ve given it to you right away.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I would have if there hadn’t been another way. But it’s okay.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It didn’t feel okay, but I didn’t want to push it. “Do you often… have trouble with money?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Unfortunately. I go without a lot so my brothers can at least have a somewhat normal childhood and don’t have to miss out on everything. The childhood they deserve. But… everything just keeps getting more expensive, and the support from the CCF… They say more and more public funding is being cut, so they can’t give us as much.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But you don’t believe them?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I don’t know much about it, but I think they could do more if they really wanted to. I… don’t think they always have their… clients’ best interests in mind.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I remembered the bit of paper where she’d written down her phone number for me. I hesitated, but then tried very carefully, because now and then I could be a little too curious, too. Just a tiny bit. “And they use the money to make you do what they think is right?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She looked at me questioningly. “What makes you say that?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“The… um… note where you gave me your number… On the other side there were parts of a very… strongly worded letter.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She seemed to remember, because something in her eyes darkened for a moment. But finally she only sighed. “Yeah. They think I should set my priorities the way they do. They say our place is dirty and I let my brothers get away with too much.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What? But that’s nonsense! I felt so comfortable at your place right away.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“They just don’t see it that way. Unfortunately, I’m only allowed to take care of my brothers if I do what they say. And supervision was part of the agreement. So someone comes by regularly, and they have conversations with my brothers that I’m not allowed to be part of, even though they always want me there.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That…” I searched for the right words. I couldn’t find them. “I don’t even know what to say.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I know. They’re not actually threatening to cut off the money, though, because they probably aren’t allowed to as long as they let us stay in the apartment.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But… that isn’t certain, either?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Not as certain as it should be. There’s a… court order or something. Because I wasn’t really an adult myself yet, I think. Maybe I should look into it more, but… The reason I…” She drifted further and further away. “What worries me most is that every time, they emphasize that they can take my brothers away from me again.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at her, eyes wide. “Can they really do that?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded heavily. “I’m only allowed to keep them if I can support them and take care of them. Without the CCF, I wouldn’t be able to.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I think you’d take good care of them either way.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She sighed. “But I couldn’t afford the apartment, and the court would take them away again, and…” She closed her eyes for a moment and slowly calmed down a little. “The problem is, I was never given custody.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Why not?” I grimaced almost imperceptibly, feeling terribly naive."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I never tried.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“You didn’t?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“No.” She slumped a little. “My mom and I never thought of it, because in the end everything was so… awful. And then, when she… after she was gone, all I wanted was to have my brothers back. Once everything was settled, I asked the CCF if it wouldn’t be better for me to have custody, so I could take proper care of them. Like when it comes to their school, for example, or if they get sick.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“But?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“They said that wasn’t possible.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“And you believe them?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She hesitated. “I don’t think I have a choice.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Once again, I didn’t know what to say."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She picked up her cup and took out the tea bag, then seemed unsure what to do with it."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh.” I stood up. “I didn’t even think of that.” I took it from her, held my hand underneath, and carried it into the kitchen before coming back to her."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After that we just sat side by side for a little while, and I watched her take absentminded sips from her steaming cup."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Finally she turned to me again. “Tris is back at school.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Something dark, something cold, shot through me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“She seems to be doing pretty well again. At least she’s already talking badly about… everyone.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I sighed inwardly. “She’s talking badly about <u>me</u>, isn’t she?” [t]I do appreciate what you tried to do, though.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Yeah…” She seemed truly upset. “Do you really think they’re going to kick you out of school tomorrow just because… Tris tripped over her own stuff?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I wrestled with myself a little and stared into the distance. “I think they’ll do it because I am the way I… am.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She wanted to argue, but then seemed unable to find the right words. She thought for a moment. “My mom always said that if you don’t graduate, you’ll end up on the street someday.” She looked at me again. “But you know what?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave a soft shake of my head."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She tried to sound especially confident. “I never believed that. Maybe it’s harder because people don’t take the time to see who you really are, but… it doesn’t really matter. And especially as an artist, it’s all about completely different things. I mean…” She paused. “I don’t even know what you want to be someday.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave a strained smile. “Yeah. Me neither. But I’ve always had this idea that I wanted to do something with art.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded eagerly. “You should. I mean, in the end, it’s always a matter of luck whether someone can make a living from their art, especially if they don’t pretend to be someone else and only do what’s popular. But I’m sure you’d inspire so many people.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I would have liked to believe her. “We’ll see.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded again, much more hesitantly this time. Then she looked at me a little more seriously. “Should I go with you tomorrow? I mean, to the principal’s office.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Once again, I only stood in my own way. I would have loved to have her with me, but I didn’t dare tell her that. And I didn’t want to burden her unnecessarily, either. So I only said, vaguely and with difficulty, “I don’t think you could help me.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Probably not.” She sighed, disappointed. “But then you wouldn’t be so alone. I mean, if it’s like last time, they again won’t let me in anyway, but we could try.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked down. “It’s okay. I’ll manage.” I quietly chewed on my lower lip."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Hmm…” She looked at me, dissatisfied and maybe a little helpless, too."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "In fact, those were usually the moments when people realized how exhausting being with me was, or soon would be. Often it wasn’t long before they turned away from me. I was terribly afraid of being left alone again, and that probably made me afraid to let Kathy get too close. That was how it had always been with everyone before her, anyway. Everyone except Lara. Somehow, I couldn’t protect myself from it with her, either."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Finally she gave a small sigh, just with her eyes. “I would’ve loved to keep you company a little longer, but I probably don’t have time. If you want—and no matter how things turn out—you’re welcome to come by my place on the weekend or anytime. If you need someone to talk to. Or someone to chatter your ear off.” She smiled playfully. “Or some tea.” She took a sip of hers, which apparently wasn’t so hot anymore."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“That’s kind of you. I’ll remember that.” And I really meant to."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She finished the rest of her tea. “Maybe I should get going. It’s late, and I’m pretty tired.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I believe that.” Then I stopped thinking and just said it. “But I was really happy you came to check on me.” Unfortunately, that happiness was clouded, because I just couldn’t forget that it shouldn’t have been so hard."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Anytime, Luci.” She picked up the picture I’d drawn of her. “And I’m never giving this back.” Then she slipped it into her bag. “It’s going to have a very special place at home.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I couldn’t think of anything to say, so I just smiled a little stiffly before we both stood up and went into the hall. I turned on a light again."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After Kathy sat down on the floor, she put on her shoes. “By the way, my brothers really are going to stay with my grandparents in Missouri before they go to summer camp. I had to beg and argue quite a bit, but in the end—and with Ms. Williams’s help—the CCF agreed to cover the extra money after all.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I’m sure they’ll be happy about that.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I hope so. And I hope it means I can work a little more and get ready for college. It all… probably won’t be easy.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“So you’re not going to your grandparents’ with them?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I am. But I’ll just drop them off and then drive back. They’ll probably send us plane tickets.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Oh. You mentioned that already, didn’t you?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Maybe.” She stood up again. “I’d like to spend some time with them, too, and let them spoil me a little, but I really need some time to myself and a little peace and quiet, and there’s still so much to get ready.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "When I couldn’t read her expression, I started to feel a little uneasy."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“What I actually wanted to say is that I’d really like for us to do something together.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I swallowed. “During summer break?” It felt so big and important that it overwhelmed me a little."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Exactly. That doesn’t mean I’ve forgotten our plans at the library next week, or that we won’t see each other before summer. But maybe we could think of something to do together before we both start a whole new chapter of our lives.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]Both?[/t] “Both of us?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She nodded. “If you don’t have other plans?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled painfully. “I’ve never had plans.” [t]And I don’t even know if that’s a bad thing.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Then you don’t want to visit your grandparents? They clearly mean a lot to you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“They do. I just don’t know if I can manage it. So… I can’t promise anything, but… I’d really like to.” Having dared to say that so plainly made my heart beat a little faster."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“Okay. Then we’ll see, and we’ll figure something out somehow. It doesn’t have to be anything big.” She grabbed her jacket and grimaced. “Still wet. How can rain feel so nice when it falls on you, but so awful when it’s in your clothes and you have to put them on?” She shrugged and pulled it on. “Take care of yourself, okay?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I nodded and opened the door for her. “You, too.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "“I will.” She swung her bag over her shoulder and stepped past me, but then stopped and turned back. “You know…” There was a deep ache in her words, but also a bright hope. “Maybe neither of us has had a real friend for a long time—or maybe ever—but…” She smiled at me, open and unguarded. “That doesn’t mean we can’t become friends.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "My thoughts tumbled over each other while I stared at her, eyes wide and mouth slightly open."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I must have looked frozen, because she grew noticeably more nervous. Her eyes darted around, and her little fingers desperately searched for something to hold on to. “I think I’d really like that. What… about you? Would you be happy about that, too?”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "There was so much I wanted to say, but I couldn’t get hold of a single thought. At last, though, I managed an eager, almost excited nod."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Kathy beamed at me. “Maybe I’ll still see you tomorrow, then. Even if it’s only for a little while. Either way, I’ll be thinking of you.”"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "With that, she stepped toward me and wrapped me in another very close, heartfelt hug. It felt incredibly lovely again—even though she was terribly cold and wet—and still overwhelmed me a little. This time, though, I finally managed to return her sweet gesture. We stayed like that for a moment before letting go."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "She stepped out into the hall. “Sleep well. You’ve already got the right clothes on.” She waved goodbye, then went down the stairs."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I barely paid attention to what she’d said and just watched her go, lost in thought. [t]Why does it feel so good with Kathy when almost everyone else is so… uncomfortable for me? It’s almost like it was with <u>her</u>, isn’t it? Like back then. Like with Lara. It’s no less lovely, just… different. So why does it scare me so much, when I can hardly think about anything else? When all I want is for there to be something more? More closeness, more understanding, and… more fear.[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After Kathy had been out of sight for a little while, I heard a noise behind the door across from mine, so I went back inside and closed my door. After turning off the light, I returned to my living room to glance out the window and realize I couldn’t see anything, even though only the little light behind my TV was on. I grabbed my smartphone and was surprised by how late it was. So I turned on airplane mode and was just about to get ready for bed when my eyes caught on my diary again. I lingered there for a few moments, thinking about nothing at all."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "At last I remembered my old diary, which I’d started at around nine years old on the advice of Ashley, or Ms. Finley, whom I’d seen for five months during my first round of therapy, before my parents decided she wasn’t good for me. If one of my teachers at G. Cleveland hadn’t kept pushing them and finally suggested an appointment, they probably never would have sent me to her, either. I hadn’t held it in a long time, because it reminded me of so many things—especially Lara—that I didn’t want to remember. Because all that was left was the loss of everything I’d once loved so much."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But that night, I felt drawn to the little box where it was hidden beneath Lara’s letters. A little later I’d taken it out and was sitting on the couch with it, wrapped in my blanket once again. Almost reverently, though maybe a little fearfully, I leafed through it. Eventually I reached the end, but some unconscious impulse made me start over at the beginning and read what a young girl had once confided to it."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "November 11, 2004"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Hello, dear diary."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I know we don’t know each other yet, but starting today, we’re best friends. Lara is my bestest friend, but I’m sure we’ll get along, too."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Ms. Finley says I should write all my thoughts and feelings down here. That probably won’t be easy at all. But I’ll try."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "But today I’m already too tired. I have school again tomorrow. That’s dumb, too. But I get to see Lara, and after that it’s the weekend. I’ll definitely tell her about you."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "See you tomorrow. Or the day after. I promise."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I gave a strained smile. Back then, I often still seemed like a normal kid, and only rarely would an outsider have noticed the terrible darkness buried inside me. An icy darkness that would keep eating away at me more and more over the years to come."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "December 31, 2004"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "My dear diary,"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "We’re still on this weird island, and it was sooo warm today. Did I mention that palm trees are really strange trees? But I like coconuts. Most of the food isn’t that different from home, even though there are so many different restaurants. The hotel is huge. It’s like the whole island is one big hotel. I wonder how nice it would be if it weren’t here. If all the people weren’t here."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "My parents sent me to bed earlier. Then they left because today is the last day of the year (the other word is too hard). There’s a big party and fireworks. Maybe I’ll be able to see them through one of the windows. They’ve left me alone a lot on the other days, too, and locked me in my room. They come home late at night and are so weirdly loud and excited. And they talk so strangely. I think they’ve been drinking. At least they act like people on TV. But that’s okay. Usually they leave me alone then."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "It’s actually pretty nice here. The sand on the beach is really soft, and there are little cute crabs. The water is really clear and kind of greenish. It’s so different from home in Oregon. I think Lara would like it here, too. She’s always liked summer and sunshine more than I do. But I’d much rather be with her."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Anyway. I want to go to bed now and dream about her. A new year starts tomorrow. I hope it’s better than the last one."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Take care, my dear diary."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Bye"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I could barely remember our vacation in the Bahamas anymore, or the little girl I’d been back then. It almost felt like it all belonged to another time or reality—though that word had always been a difficult one. Still, I remember my parents going out a lot back then and taking me on trips several times a year. But I never really got to experience anything, because they were wrapped up in themselves, and I was usually confined to the same hotel resorts over and over. They were very comfortable, but terribly boring. That was especially unfortunate because the world around them was often so different from the mountains and forests in Oregon, and surely would have fascinated me in its own way."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I only skimmed a few pages before I found an entry—at least the first part of it—written a little larger and apparently with more force. I read those lines, too."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "April 19, 2005"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "You know what, dear diary?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I saw Ms. Finley again today, and I’ve been taking the bus to her by myself for a little while now. It’s pretty far and I have to walk a lot, but that’s okay. But today my parents came with me, and this time they didn’t just drop me off. They came inside. Then they asked dear Ms. Finley all these ugly questions, and I had to explain what we do the whole time, and then they got mad, and now I’m not allowed to go to her anymore. They said she was just wasting their time. They want me to go to a real doctor and finally get medicine, but I don’t want to go to a real doctor and I don’t want to take pills, either. I want to keep going to Ms. Finley. But I didn’t dare say that."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "So what do we do now? Should I still write to you, dear diary? It’s kind of nice, somehow. I think I’ll keep doing it, and who knows? Maybe I’ll get to go back to Ms. Finley someday after all. That’s what we’ll do. But now I still have some schoolwork to do. See you."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Bye-bye!"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After that, I wasn’t allowed to see Ashley again. In fact, my parents only went along with traditional psychotherapy to a very limited extent. Mostly they took me from one psychiatrist to another. They barely spent any time with me and tried so many medications on me that, for a while, I felt like a little, frightened lab rabbit. The medications didn’t do much. Luckily, most of them had few side effects, at least."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I kept writing in the diary until Lara left, but new entries came less and less regularly. A lot of them were shorter, too. Like the next one."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "July 10, 2005"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Good morning, dear diary!"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "My parents went out again after breakfast today, so I spent almost the whole day at Lara’s house. It was really nice. We did so much. But most of the time I watched her and her dad fix an old TV. Frank even explained how those big, clunky things work. Little, really fast electric thingies get deflected somehow. I didn’t understand all of it. But it was really interesting. Lara has always been so good with her hands. I wish I had as many talents as she does."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I don’t feel like writing anymore right now. Don’t be sad, dear diary. I won’t forget you."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Bye"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I remembered this day and all the others when Frank and Lara fixed, repaired, and put something back together. Sometimes I helped them, too, but mostly I just liked watching, because they always seemed so close and happy together. And even though I’d never been much help, they always made me feel like I was part of every single thing they were doing."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "As I skimmed through a few more pages, I noticed an entry I couldn’t remember at all. I sat up a little straighter and started reading it again from the beginning."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "February 25, 2006"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Hello, dear diary."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "It’s been a little while again. I’m sorry I don’t manage to write to you as often, but school keeps getting harder. Lara helps me as much as she can, but she’s already in junior high, and my grades keep getting worse anyway. What’s it going to be like when I have to go to William Eliot after the summer? But whatever. That’s a problem for another time."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I got into another fight with my parents today. It all started because I was looking for this weird paper with all the tiny little squares. We need it for geometry. That’s math without numbers, but it’s still hard. I knew Dad had some somewhere, so I looked for it. While I was searching, I found a letter my parents had written to someone. To Fiona. I don’t know any Fiona, and they’ve never talked about one. It was apparently pretty old and really sad. She apparently left, and they miss her a whole lot."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I asked my parents about it, but they wouldn’t explain. They just took the letter away from me and got mad. They said it was none of my business and sent me to my room. Then I heard Mom crying. Did I hurt them again? I don’t want to keep doing everything wrong. Maybe I should just stay in my room forever. I think they’d be a lot happier that way. It’s just... then I’d never see Lara again. I couldn’t do that. I hope they let me go out again tomorrow so I can visit her."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "And how am I supposed to draw these weird shapes now? I’ll just try on regular paper. I just hope Mrs. Davis doesn’t scold me again for getting something wrong."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Until next time, dear diary."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I looked at the lines for a few more moments, at the handwriting that seemed maybe a little more uncertain, but was already very much like mine. I’d always had rather grown-up handwriting, which is strange since I never grew up in most other ways. I tried, but I absolutely couldn’t remember. I didn’t remember the letter, and the name meant nothing to me. I couldn’t picture that confrontation with my parents or their reaction, either. None of it made sense to me, but something seemed strange."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But I’d rarely known why my parents did the things they did, and I didn’t feel comfortable thinking about it any longer, so I let it go and looked for another entry."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "After turning past a whole lot of pages once again, I found one."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "July 13, 2007"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "My dear diary."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "This is sooo unfair! Lara went to Crater Lake with her parents today. It’s a big lake up inside a huge volcano down there, not far from California. I think. She showed me pictures. There are lots of trees and other mountains all around it, and it’s sooo beautiful. I wish so much I could’ve gone with them. Mary and Frank even invited me, and they would have taken care of everything. But my parents wouldn’t let me. I would have loved to see the lake so much. I would have loved to go hiking with Lara and her parents. The woods there are probably really different, and there sure are other animals than here. We could have discovered so much."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "What am I supposed to do now? There’s no one here anymore. I’ll just wait for Lara to come back and tell me everything she did and saw. It’s always so nice when she tells me stories. And until then... Maybe I’ll play something. I haven’t played Zelda in a long time. Maybe I’ll start all over and see how far I can get before she comes back. Yeah, that’s what I’ll do."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "So I’ll see you in Hyrule, dear diary."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I smiled a little, because I hadn’t just managed to finish the whole game. I’d discovered almost every secret and, most of all, collected all the little heart pieces before Lara came back from what seemed like such an ordinary trip, but had been truly big and special for her and her parents. Maybe that doesn’t mean much, but I’d looked everywhere very carefully, talked to everyone—often more than once, even though they never really had much to say—and lost myself again in that slightly angular world."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Little by little, I began to feel a connection again to the young girl I’d once been. The one still waiting somewhere inside me, hidden behind icy walls."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I skipped a few pages and read another entry."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "August 26, 2007"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Can I ask you something, dear diary?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Why do other people always get to decide what’s good for me? I don’t want that anymore. I’m not a little kid, and most of all, I know what I want. I want to be with Lara. And I don’t want to be at home anymore. I don’t want to be with my parents, because they’re always pushing me around and don’t take care of me at all, and they don’t understand me, either. Or they just don’t want to."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "All I ever wanted was for someone to understand me. And Lara always understood me. That’s why I ran away today, too. I packed a little backpack. I took all the important things. You, of course, too. Then I went to Lara’s and told Frank and Mary I wasn’t going home anymore, because I don’t like my parents, they don’t love me at all, and it’s so much nicer at their place."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "We spent the whole day in the garden and splashed around in a little swimming pool, because it was really warm again today. In the evening we all had dinner together. Frank grilled, and he made the most delicious burgers again. It was so nice. But afterward Lara’s parents told me I had to go home. They said kids need their own parents, but that’s not true. They need parents who love them and are good to them. They said I was much stronger than I thought, but that isn’t true, either."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Still, I went back. Because I don’t want to cause anyone trouble. Because I don’t want to hurt anyone. But I wish I could have stayed. Maybe I’ll just wait until I’m grown up and no one can tell me what to do anymore. How much longer can that take?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "We’ll find out, right? Together."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "It had taken a long time. But if I’m honest, it never really changed. There was always someone I had to explain myself to. Someone who could take everything away from me. Someone I was more or less at the mercy of. Running away had probably been very naive back then, but I still think my life wouldn’t have gotten much worse. Quite the opposite."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "As I thought about it, I kept turning pages and eventually reached the last written-on ones. I’d never completely filled the book, and after the two entries I looked at again more carefully, I hadn’t held it in a long time."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "June 15, 2008"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Hey, little diary."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I told you two weeks ago that there’s this new doctor my parents took me to. I still don’t like him. The bad thing is, I have to take these pills, and there are more every week, or there’s more stuff in them. I didn’t really understand. Actually, I wasn’t really listening, but don’t tell anyone. Anyway, I don’t like them, either. I always feel so weird after I take them. I feel really tired and weak, and everything is so quiet and far away. Why do I even have to take them anyway? No one ever explained that to me."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Maybe I should tell them I don’t want to take them anymore, but that didn’t help the other times. They only kept saying I needed them. Maybe I should just pretend to take them and then spit them out again. But what if they’re right and I really do need them? Am I sick? I only ever feel sick when I take these pills."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I’m sorry. I’m getting a headache. It’s still light out, but I’d better lie down."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Take care."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Yours, Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "My dislike of medication—especially when it only treats symptoms instead of the real causes—came from exactly that time. It had never helped me. I’d never felt better. If anything, the opposite had happened."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I remembered the last entry before I’d even properly turned the page. I knew I wouldn’t like what I’d written there. Still, my eyes eventually moved across all those lines."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "June 22, 2008"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Everything is falling apart! Everything is breaking over me and inside me, and I just don’t know what to do anymore."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I went to school today and was so excited that summer break starts next week, and then I’d have a whole summer to spend with Lara. But on the way home, she told me she’s moving away with her parents. She’s just going to leave. Not just to another city, but to another state. We’ll hardly be able to see each other anymore. I don’t even know exactly where Seattle is, but how am I supposed to make it there? My parents never wanted me at her place, so no one will help me. They’ll just stand there and laugh, because they never understood how much she means to me."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "How am I supposed to manage without her? Where will I go so I don’t feel quite so alone and terribly unimportant? Her little house was always like a second home to me. More than that, even. It’s so hard to believe that it’s all in the past now. Or will be very soon, because they’re leaving already on Thursday. Next week, on the first day of summer break. They won’t even let us have one last summer. Why would Frank and Mary do something like that? I always thought they knew the thre of them were all I had. I always thought they cared about me."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I don’t know what to do. Who am I without Lara, anyway? She’s the one who always comes up with new ideas and takes us on the craziest adventures. She’s the one who makes me less afraid and shows me there’s more out there. That everything doesn’t have to be cold and gray. The one who takes my hand and shows me completely different worlds. Wonderful worlds without tears or sorrow."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I just can’t imagine a life without her."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "We sat down in the city park, and Lara said all those nice, grown-up things, but this time she couldn’t calm me down. She said we’d always be best friends and nothing would ever change, but I couldn’t believe her. How can things stay the way they are when there are hundreds of miles between us? When I’m all alone and no one is there to look after me?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I don’t understand any of this. I don’t know what to do. Earlier, I just ran away. From her! I ran away, even though all I want is to be with her. She said we’d do as much as we could in these last few days and have one very special weekend. But how can we do that when I have to keep thinking it’ll be the last one? When everything we do will be for the last time? When she’s still going to move away? When she’s still going to leave me alone?"
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Why is she doing this to me? Why can’t she just stay here? I thought we were best friends. I thought we’d always be there for each other."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "I don’t want to do this anymore. I just can’t do it anymore. I’m just going to lie in my bed and never get up again. I won’t eat or drink. I’ll just wait until they come and take me away, because I don’t want to be here anymore. I don’t want to exist without Lara. Without Lara, I never would have existed."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "But in the end I’ve never mattered, have I? Maybe no one’s coming, then. Maybe no one would even miss me. Probably not even you, right? No. Probably not."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Farewell, dear diary."
+        },
+        {
+            "styles": [
+                "diaryEntry",
+                "handwritingLuci"
+            ],
+            "en": "Luci"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I’d never been good at dealing with change. Not the big changes, but not the little ones, either. The ones other people barely seemed to notice. It took me years to recover from this one. If I’m honest, it left marks I still feel sometimes, even now. Back then I was so incredibly angry at the world, at Frank and Mary, but in a strange way that hurt me most of all, at Lara, too. After that, I kept saying awful things about her and her parents in my thoughts, without realizing it was only bottomless despair. Endless helplessness."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Lara and I talked things through the next day, then spent every free moment together. I never forgot that weekend, either, because we went hiking again in the woods north of Cascadia, with a whole backpack full of cookies, cake, and cocoa. We visited Nephalem Rock, sat by Crystal Lake for a long time, and spent some on the beach beyond Cape Esperance State Park, watching the water playfully run over all the little and big stones. We just wandered through the woods and met all the enchanted animals that walked beside us for a while or watched us carefully from a distance. We had so much fun, and then we sat by the lighthouse and watched our last sunset together. I grew more afraid and sad again, but she just put her arms around me, and all I wanted was for that moment never to end."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Unfortunately, even that wish wasn’t granted."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "The next day, Lara and I spent lying on the floor downstairs in front of the TV, eating chips and playing BioShock on her Xbox 360. It was really fun. For one thing, it was an incredibly good game; for another, for a few brief moments I got to be the one who took the other person’s hand and guided her. Even though Lara was usually so fearless, she’d always been pretty scared of horror games and really creepy movies. But she thought it was exciting, too, to discover Rapture’s secrets and save all the Little Sisters. Since we didn’t quite finish the game, I didn’t get to see the ending until much later, when I finally found out everything turned out well for the little girls after all."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "A tear dripped from my nose, and I sniffled a little before closing my old diary again. Having to let Lara go a few days later had been the worst day of my life. And even though my grandparents always said that God and time heal all wounds, apparently both of them had missed mine. They’d forgotten about them. They’d overlooked and forgotten me."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "I stood up again and carefully put my diary back in the little box, then hid it in my cabinet once more. After that I went to the bathroom to brush my teeth and wash my face quickly. I was so lost in thoughts of Lara, but also of Kathy, that I didn’t even notice the girl in the mirror."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "Since I was still in my pajamas, all I had to do was get my blanket, turn off the light, and then get into bed with it. For a little while, I just watched the shadows under the ceiling."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]Is there even any point in going to Chinook tomorrow? Why would they listen to me when they haven’t so far? And would I even dare say anything?[/t] I sighed softly. [t]My parents always said they didn’t care what I did as long as I didn’t get kicked out of school. As long as I graduated. I think it was hard for them when they realized I wouldn’t do nearly as well as they had. That I wouldn’t get into such a great college.[/t] I hadn’t felt this alienated from them in a long time. Since I moved out, I’d hardly seen them. But I hadn’t missed them, either. In fact, I’d been more afraid of every text or email, because they usually brought new accusations or guilt trips."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "My eyes closed."
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "[t]Are they really going to stop paying the rent for my apartment? And shouldn’t I be more worried about that?[/t] I probably should have been, but in that moment I strangely didn’t care, and I wanted to see what happened, the way Lara had always shown me. Besides, my parents would have stopped paying at the end of the school year, or at the end of the summer, anyway, so it wouldn’t change much. [t]Maybe I should still do something about it, though. I could just ask Kathy, right? I mean, I could never work at that ridiculously huge supermarket, but… do I have another choice? I can’t really imagine anywhere I could stand for long enough. At least Kathy would be there with me. She’d calm me down a little, right? Maybe I should…[/t]"
+        },
+        {
+            "styles": [
+                "text"
+            ],
+            "en": "But I couldn’t finish that thought before I drifted into a sleep that was at least peaceful at first."
+        }
+    ]
+}

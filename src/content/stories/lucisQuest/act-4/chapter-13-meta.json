@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 4 - Chapter 13: A Change in Perspective",
+        "de": "Lucis Suche - Akt 4 - Kapitel 13: Perspektivwechsel"
+    },
+    "Keywords": {
+        "en": ["A Change of Perspective", "Luci", "Lucienne Tynion", "Kathy", "Ms. Williams", "Mrs. Cole", "Tris", "Seattle", "Pioneer Square", "Timeless Arts Gallery", "Zeitgeist Competition", "Art", "Gallery", "Exhibition", "Young Artists", "Arts Funding", "Friendship", "Self-Doubt", "Personal Growth", "Mental Health", "College", "Bitterroot Academy", "Scholarship", "Coming of Age", "Creativity", "Recognition", "Future", "Journey", "Oregon", "Trip to Seattle"],
+        "de": ["Perspektivwechsel", "Luci", "Lucienne Tynion", "Kathy", "Ms. Williams", "Mrs. Cole", "Tris", "Seattle", "Pioneer Square", "Timeless Arts Gallery", "Zeitgeist-Wettbewerb", "Kunst", "Galerie", "Ausstellung", "Junge Künstler", "Kunstförderung", "Freundschaft", "Selbstzweifel", "Persönliche Entwicklung", "Mentale Gesundheit", "College", "Bitterroot", "Stipendium", "Coming of Age", "Kreativität", "Anerkennung", "Zukunft", "Reise", "Oregon", "Seattle Reise"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while on a very different kind of adventure, during which she briefly stumbles, but ultimately accepts a helping hand and, in the end, finds herself rewarded for it.",
+        "de": "Begleite Luci ein kleines Stück auf ein ganz anderes Abenteuer, in dessen Verlauf sie kurz strauchelt, dann aber doch eine helfende Hand ergreift und am Ende sogar belohnt wird."
+    },
+    "Characters": ["ashley", "principalBoyd", "kathy", "kristine", "luci", "missWilliams", "missesCole", "timothy", "tris"],
+    "Places": ["bitterroot", "chinook", "enchantedDreams", "nerdCulture"]
+}

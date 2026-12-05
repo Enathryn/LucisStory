@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Ms. Williams",
+        "de": "Lucis Suche - Addendum - Ms. Williams"
+    },
+    "Keywords": {
+        "en": ["Ms. Williams", "Guidance Counselor", "Mentor", "Teacher", "Chinook", "School Years", "Support", "Understanding", "Patience", "English Class", "Personal Growth", "Outsider", "Discrimination", "Tolerance", "Justice", "Moral Courage", "Humanity", "Role Model", "African American Heritage", "Respect", "Friendship", "Standing Up for Others", "Solidarity", "Memories", "Gratitude", "Institutions", "Power Structures", "School", "Personal Values", "Empathy"],
+        "de": ["Ms. Williams", "Vertrauenslehrerin", "Mentorin", "Lehrerin", "Chinook", "Schulzeit", "Unterstützung", "Verständnis", "Geduld", "Englischunterricht", "Persönliche Entwicklung", "Außenseiter", "Diskriminierung", "Toleranz", "Gerechtigkeit", "Zivilcourage", "Menschlichkeit", "Vorbild", "Afroamerikanische Wurzeln", "Respekt", "Freundschaft", "Verteidigung", "Zusammenhalt", "Erinnerungen", "Dankbarkeit", "Institutionen", "Machtstrukturen", "Schule", "Persönliche Werte", "Empathie"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Ms. Williams, her tutor at Chinook High School, and discover why she remains deeply grateful to her even years later.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Ms. Williams, ihrer Tutorin an der Chinook High School, und erfahre, warum sie ihr auch Jahre später noch immer sehr dankbar ist."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Bernadette Williams",
+            "description": "Although Ms. Williams was employed primarily as a teacher of English and German at Chinook High School, she was above all a mentor and an unwavering source of support and empathy. From time to time, she even stood up for her students when doing so brought her into conflict with the school administration, as she often chose to set aside the more regulatory, image-conscious approach that prioritized the institution as a whole in favor of her students and their personal growth."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Bernadette Williams",
+            "description": "Obwohl Ms. Williams in erster Linie als Lehrerin für Englisch und Deutsch an der Chinook High School angestellt war, war sie vor allem aber auch Mentorin und eine unermüdliche Quelle an Unterstützung und Empathie, während sie sich hin und wieder sogar dann für ihre Schützlinge einsetzte, wenn es ihr Ärger mit der Schulleitung einbrachte, da sie den eher regulatorischen und auf die Außenwirkung bedachten Kurs, der vor allem das große Ganze im Blick hatte, oft zugunsten ihrer Schülerinnen und Schüler und deren persönlichen Entwicklung aufgab."
+        }
+    }
+}

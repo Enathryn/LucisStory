@@ -1,0 +1,18 @@
+{
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Project Background",
+            "de": "Projekt-Hintergrund"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "For those curious about Luci's story, how it came into being, and perhaps a little about me, I've gathered a few thoughts on things that may matter. Feel free to wander a little.",
+            "de": "Für jene, die sich dafür interessieren, was es mit Lucis Geschichte, ihrer Entstehung und vielleicht auch ein bisschen mit mir auf sich hat, habe ich zu einigen Punkten, die möglicherweise bedeutsam sein mögen, den einen oder anderen Gedanken notiert. Schau dich gern etwas um."
+        }
+    ]
+}

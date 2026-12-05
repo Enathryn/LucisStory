@@ -1,0 +1,18 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "de": "Addendum: Lucis Mitmenschen und andere Wesen"
+        },
+        {
+            "styles":[
+                "normalText"
+            ],
+            "de": "Welchen der unten aufgelisteten Einträge magst du dir genauer ansehen?"
+        }
+    ]
+}

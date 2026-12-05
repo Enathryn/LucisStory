@@ -1,0 +1,55 @@
+{
+    "lang": "en",
+    "type": "About",
+    "identifier": "whyFree",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Why I Chose Not to Publish the Usual Way"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "The growing commercialization of art—especially, though not exclusively, film and video games—and of (popular) culture has long troubled me. It isn’t that I object to people earning a living from what they do. What concerns me is that when a work is conceived and made chiefly with that in mind, the work itself inevitably suffers. We start speaking of products instead of small or great works of art. That dimension is lost."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Another reason, surely, is that barriers are being raised everywhere, wedges driven between people. This is part of a broader trend; here, it shows in the way certain works are kept behind particular access requirements—streaming exclusives, for instance, or their equivalent on video game platforms."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Literature seems to have escaped relatively unscathed so far. After all, there is little room to raise prices to absurd levels or to insert advertising and microtransactions. For the most part, literature is still made by individual people, rather than by a handful of multinational companies whose only concern is their investors."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "In the end, if you want to distribute your writing in the traditional way, you’re still forced to work with people and/or companies whose interests ultimately lie neither with writers nor even with readers. You inevitably support systems that work against you."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "I feel it’s important to say here that, as is always the case, there are exceptions. Yet they usually operate within the same system, which sharply limits how differently they can act. Still, sometimes it is a trade-off worth weighing. The advantages—such as reaching more people or creating a high-quality printed edition—may well outweigh some of the drawbacks. As so often, it comes down to compromise, and compromise itself is never the problem. To go into this in greater detail would take us too far afield here, though."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "I’ve never liked this broader direction. I’ve always believed that not everything needs to turn a profit, and that certain things—especially what we call art and culture—should be more of a shared public good."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "That is why I chose to make Luci’s story available to everyone without financial or other barriers. I also chose not to include advertising or anything of the kind, because I believe it would greatly diminish the reading experience."
+        }
+    ]
+}

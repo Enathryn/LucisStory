@@ -1,0 +1,7 @@
+#diary-area {
+    display: none;
+}
+
+.diaryTriggered #diary-area {
+    display: block;
+}

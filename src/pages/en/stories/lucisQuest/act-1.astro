@@ -1,0 +1,87 @@
+---
+
+import ChapterReader from "../../../../components/contentReader.astro";
+import PageInfo from "../../../../components/pageInfo.astro";
+import Data from "../../../../content/stories/lucisQuest/act-1-en.json";
+import MetaData from "../../../../content/stories/lucisQuest/act-1-meta.json";
+import { navPathRootEn } from "../../../../scripts/navigationRoot";
+import { countWords } from "../../../../scripts/wordCount.ts"; 
+import { countWordsOverMultiChapters } from "../../../../scripts/wordCount.ts"; 
+import { getFellows } from "../../../../scripts/addendumGatherer.ts"; 
+import { getPlaces } from "../../../../scripts/addendumGatherer.ts"; 
+import { getStoryHeading } from "../../../../scripts/headingGatherer.ts";
+import { getStoryTitle } from "../../../../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../../../../scripts/headingGatherer.ts";
+
+const language = "en";
+const filePath = new URL("../../../../content/stories/lucisQuest/act-1-en.json", import.meta.url);
+const chapterFiles = import.meta.glob('../../../../content/stories/lucisQuest/act-1/**/*.json', { eager: true });
+const computedWordCount = countWords(Data.Data, language);
+const computedWordCountChildren = countWordsOverMultiChapters(chapterFiles, language);
+const siteDescription = MetaData.SiteDescription.en;
+const title = MetaData.Title.en;
+const keywords = MetaData.Keywords.en;
+const characters = getFellows(MetaData.Characters, language);
+const places = getPlaces(MetaData.Places, language);
+const navHeading = getOtherHeading("LucisStory", language);
+const storyTitle = getStoryTitle(Data.novel, language);
+const actHeading = getStoryHeading(Data.novel, Data.act, -1, language);
+
+---
+
+<ChapterReader 
+  contentID="luci_A1"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootEn + " > " + navHeading + " > " + storyTitle + " > " + actHeading}
+  language={language}
+  paragraphs={Data.Data}
+  kind="story"
+  schemaProps={{
+    position: "Act 1",
+    keywords: keywords,
+    character: characters,
+    contentLocation: places,
+    description: siteDescription,
+    wordCount: computedWordCount
+}}
+> 
+
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-1/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 1, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-2/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 2, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-3/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 3, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-4/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 4, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-5/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 5, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-6/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 6, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-7/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 7, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-8/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 8, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-9/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 9, language)}
+</a></p>
+<p class="pageBottomLink"><a href="/en/stories/lucisQuest/act-1/chapter-10/" lang={language}>
+    {getStoryHeading(Data.novel, Data.act, 10, language)}
+</a></p>
+
+<p class="pageBottomLink backLink"><a href="/en/stories/lucisQuest/" lang={language}>
+    Return to the act overview.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={computedWordCountChildren}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

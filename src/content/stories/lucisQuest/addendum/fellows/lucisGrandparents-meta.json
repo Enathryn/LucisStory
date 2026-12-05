@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Luci’s Grandparents",
+        "de": "Lucis Suche - Addendum - Lucis Großeltern"
+    },
+    "Keywords": {
+        "en": ["Grandparents", "Family", "Luci", "Memories", "Grief", "Death", "Loss", "Love", "Family Unity", "Childhood", "Boise", "Idaho", "Jeffrey", "Lorraine", "Marriage", "Care", "Security", "Working-Class Family", "Poverty", "Railroad", "Amtrak", "Train Station", "Train Factory", "Family History", "The Past", "Home", "Pragmatism", "Hospitality", "Baking", "Cooking", "Loyalty", "Abandonment", "Mother-Daughter Conflict", "Transience", "Senior Citizens", "Later Years", "Nostalgia", "Warmth", "Carefree Moments", "Family Portrait"],
+        "de": ["Großeltern", "Familie", "Luci", "Erinnerungen", "Trauer", "Tod", "Verlust", "Liebe", "Zusammenhalt", "Kindheit", "Boise", "Idaho", "Jeffrey", "Lorraine", "Ehe", "Fürsorge", "Geborgenheit", "Arbeiterfamilie", "Armut", "Eisenbahn", "Amtrak", "Bahnhof", "Zugfabrik", "Familiengeschichte", "Vergangenheit", "Heimat", "Pragmatismus", "Gastfreundschaft", "Backen", "Kochen", "Loyalität", "Verlassenheit", "Mutter-Tochter-Konflikt", "Vergänglichkeit", "Senioren", "Lebensabend", "Nostalgie", "Herzenswärme", "Sorglose Momente", "Familienporträt"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on her grandparents, as she recalls with both pain and tenderness the two people who were always there for her, yet so often remained just beyond her reach.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu ihren Großeltern, in denen sie sich schmerzlich und doch auch berührt an diese beiden Menschen erinnert, die immer für sie da waren und doch oft unerreichbar blieben."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Lorraine & Jeffrey Fabok",
+            "description": "Although Lorraine and Jeffrey lived long, hardworking lives that were not always rewarded as they deserved, they never complained. They had seen and experienced things that Luci, at the time, could scarcely imagine, let alone understand. Yet it was for entirely different reasons that her grandparents were such extraordinary people in her eyes. Until they could no longer make the journey from Idaho to the Oregon coast, they were the only family by whom she felt unconditionally loved. They were the only ones who gave her a sense of belonging and accepted her for exactly who she was."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Lorraine & Jeffrey Fabok",
+            "description": "Obwohl Lorraine und Jeffrey ein langes, sehr arbeitsreiches, leider aber nicht immer sehr lohnendes Leben gelebt haben, über das sie sich nie beschwert hätten, obwohl sie viel gesehen hatten, das sich Luci damals kaum vorstellen konnte oder wollte, waren ihre Großeltern für sie doch immer aus anderen Gründen ganz besondere Menschen. Bis sie den Weg aus Idaho an Oregons Küste nicht mehr bewältigen konnten, waren sie die einzige Familie, von der sie uneingeschränkt geliebt wurde. Sie waren die einzigen, die ihr Geborgenheit geschenkt und sie akzeptiert haben, wie sie war."
+        }
+    }
+}

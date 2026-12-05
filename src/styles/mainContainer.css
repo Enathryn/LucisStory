@@ -1,0 +1,108 @@
+#menu-bar, #footer {
+    height: var(--barHeight);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    left: 0;
+    z-index: 1000;
+}
+
+#menu-bar {
+    top: 0;
+}
+
+#footer {
+    bottom: 0;
+}
+
+#footer-text {
+    font-size: var(--smallFontSize);
+    color: var(--normalText);
+}
+
+#outerContainer {
+    display: grid;
+    grid-template-columns: 1fr 40% 1fr;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 0px;
+    height: calc(100vh - 80px);
+    width: 100vw;
+}
+
+#menu-bar, #footer, #story-title,  #story-area, #nav-menu-area, #diary-area {
+    background: #ffffffbc;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.dark #menu-bar, .dark #footer, .dark #story-title, .dark #story-area, .dark #nav-menu-area, .dark #diary-area  {
+    background: #000000a0;
+}
+
+#story-area, #nav-menu-area, #diary-area {
+    padding: 15px 15px;
+    box-sizing: border-box;
+}
+
+#nav-menu-area, #diary-area {
+    /* display: none; */
+    align-self: center;
+    width: 95%;
+    max-width: 500px;
+    margin: 15px;
+}
+
+#nav-menu-area {
+    grid-column: 1;
+    justify-self: end;
+    max-height: 80%;
+}
+
+#outerStoryContainer {
+    grid-column: 2;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#prevHighlightedParagraph-btn-img {
+    content: url("/assets/images/ArrowUp\(bright\).png");
+}
+
+.dark #prevHighlightedParagraph-btn-img {
+    content: url("/assets/images/ArrowUp\(dark\).png");
+}
+
+#nextHighlightedParagraph-btn-img {
+    content: url("/assets/images/ArrowDown\(bright\).png");
+}
+
+.dark #nextHighlightedParagraph-btn-img {
+    content: url("/assets/images/ArrowDown\(dark\).png");
+}
+
+#story-title {
+    height: var(--barHeight);
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+}
+
+#story-area {
+    height: calc(100vh - 120px);
+    flex: 1 1 auto;
+    margin-top: 10px;
+    min-height: 0;
+}
+
+#diary-area {
+    grid-column: 3;
+    justify-self: start;
+    height: 80%;
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mr. Thornton",
+        "de": "Lucis Suche - Addendum - Mr. Thornton"
+    },
+    "Keywords": {
+        "en": ["Mr. Thornton", "Ray Fitzgerald Thornton", "Cascadia", "Wealth", "Power", "Influence", "Entrepreneur", "Dynasty", "Family Legacy", "Thornton Foundation", "Bitterroot Academy", "Real Estate", "Luxury Mansions", "Gentrification", "Social Inequality", "Rich and Poor", "Corruption", "Politics", "Elites", "Exploitation", "Greed", "Capitalism", "Narcissism", "Manipulation", "Promises", "Responsibility", "Social Division", "Joshua Thornton", "Kristine Thornton", "Family Conflict", "Emotional Neglect", "Philanthropist", "Antagonist", "Dark Empire", "Morality", "Question of Guilt"],
+        "de": ["Mr. Thornton", "Ray Fitzgerald Thornton", "Cascadia", "Reichtum", "Macht", "Einfluss", "Unternehmer", "Dynastie", "Familienerbe", "Thornton Foundation", "Bitterroot Academy", "Immobilien", "Luxusvillen", "Gentrifizierung", "soziale Ungleichheit", "Arm und Reich", "Korruption", "Politik", "Eliten", "Ausbeutung", "Gier", "Kapitalismus", "Narzissmus", "Manipulation", "Versprechen", "Verantwortung", "gesellschaftliche Spaltung", "Joshua Thornton", "Kristine Thornton", "Familienkonflikt", "emotionale Vernachlässigung", "Mäzen", "Antagonist", "dunkles Imperium", "Moral", "Schuldfrage"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mr. Thornton, the businessman and family patriarch who, to her, above all symbolizes a troubling shift in society’s values and direction.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mr. Thornton, dem Geschäftsmann und Familienpatriarchen, der für sie vor allem jedoch für einen bedenklichen gesellschaftlichen Wandel steht."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Ray Fitzgerald Thornton",
+            "description": "Though Mr. Thornton was undoubtedly many things and often a polarizing figure, he was above all a highly successful and influential businessman. Over time, he reshaped Luci’s hometown in ways that neither served its people nor remained within the bounds of the law."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Ray Fitzgerald Thornton",
+            "description": "Auch wenn Mr. Thornton sicher viel war und oft polarisierend betrachtet wurde, war er vor allem ein sehr erfolg- und einflussreicher Geschäftsmann, der Lucis Heimatstadt mit der Zeit in einer Weise veränderte, die weder im Sinne der Menschen war noch im Einklang mit gesetzlichen Bestimmungen stand."
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Konny",
+        "de": "Lucis Suche - Addendum - Konny"
+    },
+    "Keywords": {
+        "en": ["Konny", "Artist", "Musician", "Singer-Songwriter", "Folk Musician", "Social Worker", "Chandra", "Guitar", "Harmonica", "Live Performances", "Original Songs", "Creativity", "Authenticity", "Admiration", "Inspiration", "Alternative Appearance", "Mohawk", "Turquoise Hair", "Punk", "Piercings", "Neck Scarves", "Individuality", "Social Criticism", "Hope", "Encouragement", "Encounters", "Memories", "Music with a Message", "Making the World Better", "Bringing Smiles", "Role Models"],
+        "de": ["Konny", "Künstler", "Musiker", "Liedermacher", "Singer-Songwriter", "Sozialpädagoge", "Chandra", "Gitarre", "Mundharmonika", "Auftritte", "selbstgeschriebene Lieder", "Kreativität", "Authentizität", "Beeindruckung", "Inspiration", "alternative Erscheinung", "Irokesenschnitt", "türkise Haare", "Punk", "Piercings", "Halstücher", "Individualität", "Gesellschaftskritik", "Hoffnung", "Mut machen", "Begegnungen", "Erinnerungen", "Musik mit Botschaft", "Welt verbessern", "Lächeln schenken", "Vorbilder"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Konny and discover why he fascinated her from the very beginning, even though he was only able to accompany her for a small part of her journey.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Konny und erfahre, warum er sie von Anfang an sehr fasziniert hat, obwohl er sie nur ein kleines Stück auf ihrer Reise begleiten konnte."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Conrad Bridges",
+            "description": "Konny, whose profession was that of a social pedagogue but whose heart truly belonged to life on the road with his guitar and his songs, perhaps above all embodied the idea that a seemingly ordinary, conventional life and a desire to change the world do not have to be at odds with resistance and sharp-witted criticism. Perhaps it is precisely those who live within a system who are best positioned to see its shortcomings and imagine something better."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Conrad Bridges",
+            "description": "Konny, der eigentlich als Sozialpädagoge tätig war, am liebsten jedoch mit seiner Gitarre und seinen Liedern in der Welt unterwegs gewesen ist, zeigt sicher vor allem, dass sich ein eher angepasstes Leben und der Wunsch, die Welt zu verbessern, Widerstand und scharfzüngige Kritik, nicht ausschließen müssen. Dass man ein System und eine Gesellschaft sehr wohl kritisieren kann, auch wenn man nicht umherkommt, ein Teil von ihm oder ihr zu sein. Vielleicht ja gerade dann."
+        }
+    }
+}

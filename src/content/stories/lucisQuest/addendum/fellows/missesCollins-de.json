@@ -1,0 +1,32 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "type": "Fellow",
+    "identifier": "missesCollins",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "de": "Mrs. Collins"
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Ich erinnere mich noch an ihre furchtbar teilnahmslosen und doch abschätzigen braunen Augen und an die langen, lockigen Haare in einem ähnlichen, aber dunkleren Ton. Ich weiß noch, dass sie immer diese unscheinbare Brille trug und sich offenbar selbst bei ihrer Arbeit mit Patienten gern modisch und schick gekleidet hat. Vor allem erinnere ich mich jedoch daran, wie sie zu mir gewesen ist. Wie gemein und kalt. Ich weiß noch, dass sie mir das Gefühl gegeben hat, ihr die Zeit zu stehlen, mir meine Ängste und Sorgen nur auszudenken und einfach selbstsüchtig zu sein."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Ansonsten weiß ich nichts über sie und ich bin froh darüber. Ich bin unendlich froh, dass ich ihr nicht mehr begegnet bin, nachdem ich den Mut gehabt habe, ihr zu sagen, dass sie das Problem ist. Nachdem ich das erste Mal für mich eingestanden und dann einfach fortgegangen war."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Trotzdem denke ich noch manchmal an sie und vor allem sehr mitfühlend an die Menschen, die auf der Suche nach Hilfe zu ihr in die Salem Academy for Psychotherapy kommen und vielleicht Ähnliches erleben müssen."
+        }
+    ]
+}

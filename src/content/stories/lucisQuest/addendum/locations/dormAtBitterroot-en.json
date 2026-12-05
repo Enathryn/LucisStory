@@ -1,0 +1,62 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "type": "Location",
+    "identifier": "dormAtBitterroot",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "en": "Bitterroot Residence Hall"
+        },
+        {
+            "styles":[
+                "imageParagraph"
+            ],
+            "en": "<a href=\"/assets/images/layout/bitterrootDormBright-en.jpg\" target=\"_blank\" rel=\"noopener noreferrer\"><img class=\"chapterImage bitterrootDormLayoutImg\" src=\"/assets/images/layout/bitterrootDormBrightSmall-en.jpg\"/></a>"
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "For a long, truly unbelievably long time, I never thought I’d get to see the inside of Bitterroot Academy’s residence hall. I couldn’t even believe it when I finally found myself standing in it."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "The residence hall itself wasn’t all that special or impressive compared with the big main building. You could tell it had been built later, even though they’d tried to match its style. It was made of red brick, too, with white wooden elements, especially around the windows, that seemed to provide structural support—at least, I think they served some purpose beyond decoration. The two-story building had a larger, square central section, with two spacious, really cozy common rooms on each floor. From the wide entryway, where there were not only a few vending machines for drinks and snacks, but also a mailbox, a printer station, bulletin boards, and plenty more, staircases led upstairs on either side of the unassuming door. There was another spacious area up there, with a large round table in the middle and countless chairs around it, waiting—or at least, that was the idea. In reality, you often had to hunt around the building for them first."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "Two residential wings extended from the central section, each shaped like an L with arms of equal length, but facing in opposite directions. The young women lived in the wing that ran south and then west; the young men in the one that ran north and then east. On both floors, there were more common areas in each wing, with washing or shower rooms and bathrooms, as well as a simple kitchen and dining area. There were basement areas at the ends of the wings, too, with laundry rooms and little spaces meant for physical exercise. They even had workout equipment, though they’d made sure it was the kind you couldn’t seriously hurt yourself on—unless you were really clumsy. I preferred to keep my distance. Yes, I think that was why."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "The rooms themselves must once have been very comfortable and modern, but by then they felt rather plain, even though they’d been renovated now and then—though mostly just on the surface. There were two sizes, and either one could have one or two beds. In practice, the smaller rooms were more likely to have two people in them, while the larger ones were clearly a lot more expensive. Most of them had a wonderful view, though, especially the ones upstairs. Facing east, you looked toward the beautifully green mountains. Facing west, you could look down from them and out over the city and the ocean. To the south, you could follow the mountains, while to the north you mostly saw the other Bitterroot buildings and the main campus, which sure had a charm of its own."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "Toward the mountains, the residence hall had its own little campus, every bit as impressive as the larger one. Maybe it was even a little more beautiful. It was just as green, with the same paths—some paved with little stones, others just loosely laid with them—winding across the wonderfully soft, well-kept grass. They often passed attractive benches and old lanterns that gave off a warm light. Everything was just like it had been in front of the main building. But unlike the grounds there, this small patch of green flowed almost seamlessly into a steep slope, which soon disappeared into the wooded mountains. The area wasn’t necessarily open to the public, either, though the artfully wrought gate was never really closed, so you could usually have some peace and quiet."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "All in all, the Bitterroot residence hall probably offered just what you might hope for from your college years, if you could do without the atmosphere of a big city. Sadly, before long, only a small part of the student body got to enjoy it. There were sixty-four rooms, shared by only about eighty students, rarely as many as ninety. That might sound like a lot, but when you remember that around four hundred and twenty people attended Bitterroot at any given time, it gives you a rather different picture."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "en": "How lovely it would be if everyone could have the chance to experience that. In reality, though, students attending Bitterroot on scholarships were only offered spots in the new residence hall down in town beside the Botanical Garden. It was surely a good alternative, maybe even had advantages of its own, but it just didn’t have that same magic. Fortunately, plenty of other students still got to experience what it was like to live in the residence hall on campus. Nobody was allowed to stay overnight, but you could spend as much time there as you wanted—and apparently people didn’t take even that one restriction too seriously, though maybe it was just hard to enforce. There wasn’t a security guard posted at the entrance around the clock, and it surely wouldn’t have been easy to argue that they should check every room at night. After all, everyone there was already an adult—even if you wouldn’t have guessed it about some of them. I think as long as nobody is harassed or disturbed, there’s nothing wrong with that, is there?"
+        }
+    ]
+}

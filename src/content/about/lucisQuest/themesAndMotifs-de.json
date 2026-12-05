@@ -1,0 +1,43 @@
+{
+    "lang": "de",
+    "type": "About",
+    "identifier": "themesAndMotifs",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Themen und Motive"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "Neben der eigentlichen Reise thematisiert Lucis Geschichte ebenso ganz unterschiedliche persönliche, aber auch gesellschaftliche Themen, Motive und Fragen, die einigen möglicherweise unangenehm sein, die unangemessen erscheinen oder traumaauslösend sein könnten, die manch einem vielleicht aber auch einfach missfallen könnten, weshalb ich an dieser Stelle einen kurzen Überblick geben möchte. Dieser ist nicht erschöpfend, sollte jedoch eine gute Orientierung bieten."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "   •   Identität & Selbstakzeptanz<br>   •   Zugehörigkeit<br>   •   Selbstfindung<br>   •   Sinnsuche<br>   •   Freundschaft & Liebe"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "   •   Psychische Gesundheit & Einsamkeit<br>   •   Depression & Trauer<br>   •   Verlust<br>   •   Suizidalität & Selbstverletzung<br>   •   Blut<br>   •   Tot<br>   •   Essstörungen<br>   •   Alkohol und andere Drogen"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "   •   Soziale Ausgrenzung & Mobbing<br>   •   Politik & Gesellschaft<br>   •   Gewalt (körperlich und emotional)<br>   •   Misanthropie<br>   •   Nihilismus<br>   •   Schimpfworte"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "   •   Wirklichkeit & Wahrnehmung<br>   •   Alternative Realitäten<br>   •   Fantasie und Traum"
+        }
+    ]
+}

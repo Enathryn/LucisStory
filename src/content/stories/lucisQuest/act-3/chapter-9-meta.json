@@ -1,0 +1,16 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Act 3 - Chapter 9: Powerless",
+        "de": "Lucis Suche - Akt 3 - Kapitel 9: Machtlos"
+    },
+    "Keywords": {
+        "en": ["Powerless", "Luci", "Lara", "Kathy Villars", "Ashley", "Mrs. Garcia", "Psychotherapy", "Mental Health", "Involuntary Commitment", "Trauma", "Despair", "Friendship", "Letters", "Pen Friendship", "Isolation", "Police", "CCO", "Personal Crisis", "Self-Doubt", "Cascadia Bay", "Family", "Grandparents", "Books", "Library", "Social Commentary", "Hope", "Loss", "Loneliness", "Coming of Age"],
+        "de": ["Machtlos", "Luci", "Lara", "Kathy Villars", "Ashley", "Mrs. Garcia", "Psychotherapie", "Psychische Gesundheit", "Zwangseinweisung", "Trauma", "Verzweiflung", "Freundschaft", "Briefe", "Brieffreundschaft", "Isolation", "Polizei", "CCO", "Persönliche Krise", "Selbstzweifel", "Cascadia Bay", "Familie", "Großeltern", "Bücher", "Bibliothek", "Gesellschaftskritik", "Hoffnung", "Verlust", "Einsamkeit", "Coming of Age"]
+    },
+    "SiteDescription": {
+        "en": "Accompany Luci for a little while and discover a new side of her, but also witness what happens when people and institutions follow orders blindly, and the individual comes to matter very little.",
+        "de": "Begleite Luci ein kleines Stück und lerne eine neue Seite von ihr kennen, erlebe jedoch auch, was passiert, wenn Menschen und Behörden blind Anweisungen befolgen und der Mensch kaum mehr etwas zählt."
+    },
+    "Characters": ["ashley", "kathy", "kristine", "lara2", "liv", "luci", "lucisGrandparents", "lucisMother", "missesGarcia"],
+    "Places": ["bitterroot", "cascadiaBay", "enchantedDreams", "lucisHome"]
+}

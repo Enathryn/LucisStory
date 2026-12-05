@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Luci’s parents’ Home",
+        "de": "Lucis Suche - Addendum - Lucis Elternhaus"
+    },
+    "Keywords": {
+        "en": ["Luci's Childhood Home", "Childhood", "Alienation", "Loneliness", "Uncanniness", "Sense of Not Belonging", "Luxury Villa", "Oceanside", "Cherry Hill Way", "Clifftop Coastline", "Wealth", "Cold Atmosphere", "Family Conflicts", "Parental Absence", "Lara's Home", "Longing for Security", "Large Garden", "Artificiality", "Architecture", "Father's Office", "Legal Career", "Prestige", "Family Facade", "Mysterious Girl", "Mirror", "Retreat", "Childhood Bedroom", "Fantasy World", "Loss", "Farewell", "Home", "Self-Discovery", "Safety", "Memories", "Emotional Neglect"],
+        "de": ["Lucis Elternhaus", "Kindheit", "Entfremdung", "Einsamkeit", "Unheimlichkeit", "Nichtzugehörigkeit", "Luxusvilla", "Oceanside", "Cherry Hill Way", "Steilküste", "Wohlstand", "Kalte Atmosphäre", "Familienkonflikte", "Abwesenheit der Eltern", "Laras Zuhause", "Sehnsucht nach Geborgenheit", "Großer Garten", "Künstlichkeit", "Architektur", "Vaterbüro", "Juristische Karriere", "Prestige", "Familienfassade", "Geheimnisvolles Mädchen", "Spiegel", "Rückzugsort", "Kinderzimmer", "Fantasiewelt", "Verlust", "Abschied", "Zuhause", "Selbstfindung", "Sicherheit", "Erinnerungen", "Emotionale Vernachlässigung"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s often heavy thoughts about her childhood home, where she spent much of her early life, yet was never truly allowed to feel at home.",
+        "de": "Tauche tiefer ein in Lucis oft ein wenig schwere Gedanken zu ihrem Elternhaus, in dem sie einen großen Teil ihrer Kindheit verbracht hat, in dem sie aber nie richtig zu Hause sein durfte."
+    },
+    "Place": {
+        "en": {
+            "@type": "Place",
+            "name": "Luci’s parents’ Home",
+            "description": "The impressive house at 6 Cherry Hill Way in Oceanside, Cascadia Bay’s most affluent neighborhood, where the Tynion family resided for many years, was surely the kind of dream countless people spend their entire lives pursuing in vain. For Luci, however, who grew up within its walls, it was always little more than a living reminder that appearances can be deceiving, and that what seems perfect from the outside is often anything but."
+        },
+        "de": {
+            "@type": "Place",
+            "name": "Lucis Elternhaus",
+            "description": "Das eindrucksvolle Haus im Cherry Hill Way 6 in Oceanside, dem gehobenen Viertel von Cascadia Bay, in dem die Familie Tynion lange residierte, war sicher der Traum, den viele ihr Leben lang vergeblich träumen. Für Luci, die an diesem Ort aufgewachsen ist, war er stets nur der lebende Beweis dafür, dass der äußere Schein oft trügerisch ist."
+        }
+    }
+}

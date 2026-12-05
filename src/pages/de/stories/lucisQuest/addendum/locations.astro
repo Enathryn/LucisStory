@@ -1,0 +1,94 @@
+---
+
+import ChapterReader from "../../../../../components/contentReader.astro";
+import PageInfo from "../../../../../components/pageInfo.astro";
+import Data from "../../../../../content/stories/lucisQuest/addendum/locations-de.json";
+import MetaData from "../../../../../content/stories/lucisQuest/addendum/locations-meta.json";
+import { navPathRootDe } from "../../../../../scripts/navigationRoot";
+import { countWords } from "../../../../../scripts/wordCount.ts"; 
+import { countWordsOverMultiChapters } from "../../../../../scripts/wordCount.ts";
+import { getStoryTitle } from "../../../../../scripts/headingGatherer.ts";
+import { getAddendumHeading } from "../../../../../scripts/headingGatherer.ts";
+import { getOtherHeading } from "../../../../../scripts/headingGatherer.ts";
+
+const language = "de";
+const filePath = new URL("../../../../../content/stories/lucisQuest/addendum/locations-de.json", import.meta.url);
+const chapterFiles = import.meta.glob('../../../../../content/stories/lucisQuest/addendum/locations/**/*.json', { eager: true });
+const computedWordCount = countWords(Data.Data, language);
+const computedWordCountChildren = countWordsOverMultiChapters(chapterFiles, language);
+const siteDescription = MetaData.SiteDescription.de;
+const title = MetaData.Title.de;
+const navHeading = getOtherHeading("LucisStory", language);
+const storyTitle = getStoryTitle(Data.novel, language);
+
+---
+
+<ChapterReader 
+  contentID="luci_Locations"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootDe + " > " + navHeading + " > " + storyTitle + " > " + getOtherHeading("Addendum", language) + " > " + getOtherHeading("LucisPlaces", language)}
+  language={language}
+  paragraphs={Data.Data}
+  kind="lucisQuest"
+> 
+
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/ashleysPlace/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "ashleysPlace", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/bitterroot/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "bitterroot", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/dormAtBitterroot/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "dormAtBitterroot", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/blackAttic/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "blackAttic", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/cascadiaBay/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "cascadiaBay", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/cco/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "cco", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/chinook/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "chinook", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/enchantedDreams/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "enchantedDreams", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/harbor/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "harbor", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/kathysHome/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "kathysHome", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/larasOldHome/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "larasOldHome", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/lighthouse/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "lighthouse", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/lucisParentsHouse/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "lucisParentsHouse", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/lucisHome/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "lucisHome", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/nerdCulture/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "nerdCulture", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/rvPark/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "rvPark", language)}
+</a></p>
+<p class="pageBottomLink"><a href="/de/stories/lucisQuest/addendum/locations/stanleyHall/" lang={language}>
+  {getAddendumHeading(Data.novel, "Location", "stanleyHall", language)}
+</a></p>
+
+<p class="pageBottomLink backLink"><a href="/de/stories/lucisQuest/addendum/" lang={language}>
+  Etwas anderes versuchen.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCount}, wordCountChildren={computedWordCountChildren}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

@@ -1,0 +1,116 @@
+{
+    "lang": "de",
+    "novel": "LucisQuest",
+    "type": "Location",
+    "identifier": "cascadiaBay",
+    "Data": [
+        {
+            "styles":[
+                "chapterHeading"
+            ],
+            "de": "Cascadia Bay"
+        },
+        {
+            "styles":[
+                "imageParagraph"
+            ],
+            "de": "<a href=\"/assets/images/map/cascadiaMap.jpg\" target=\"_blank\" rel=\"noopener noreferrer\"><img class=\"chapterImage\" src=\"/assets/images/map/cascadiaMapSmall.jpg\"/></a>"
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Bedenkt man, wie viele Orte es auf der Welt – oder selbst im Rest der Vereinigten Staaten – gibt, ist es wohl ein recht seltsamer Zufall, dass ich gerade in Cascadia geboren bin, denn irgendwie habe ich mich immer auf eine traurige Weise mit dieser gar nicht sooo kleinen, aber doch überschaubaren Stadt an der Westküste dieses großen Landes identifizieren können. Aber machen wir lieber schön langsam."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Cascadia Bay – in den ersten beiden Jahren Portus Vernalis, eine Anspielung auf die Jahreszeit, als die ersten Siedler die Küste erreicht hatten, aber das war den Menschen schnell zu sperrig, obwohl diese Kombination aus Latein und Englisch kaum besser sein könnte und sich in Oregon oft findet – wurde 1895 gegründet, bestand wohl aber schon eine ganze Weile als Siedlung von einigen amerikanischen Ureinwohnern, die, ohne zu zögern und gänzlich freundlich, die von Osten gekommenen Siedler aufgenommen hatten, was sicher auch daran gelegen hat, dass sie von einigen Salish begleitet worden waren. Wie lange sie in Eintracht zusammenlebten, weiß ich gar nicht, doch anders als in den übrigen Regionen – oder vielen von ihnen – des damals noch in großen Teilen unerforschten Kontinents wurden sie nicht gewaltsam vertrieben. Im Zuge der einige Jahre später stattfindenden Gründung oder danach irgendwann waren sie aber trotzdem weitestgehend verschwunden, auch wenn man weiterhin in der ganzen Stadt noch Hinweise auf sie und ihre Kultur finden konnte und bis zuletzt – zumindest von einigen – versucht wurde, ihr Andenken lebendig zu halten."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Obwohl der Name Portus Vernalis nie offiziell aufgegeben wurde und er vor allem von der Stadtverwaltung immer wieder genutzt wird – vor allem, wenn sie sich heimatverbunden zeigen möchte oder darauf aufmerksam machen will, dass die guten alten Zeiten eben noch nicht vorbei sind, auch wenn es auf mich immer den gegenteiligen Effekt hat – benutzt ihn heute niemand mehr. Außer meine Großeltern vielleicht, die gar nie in Cascadia gelebt, sich aber immer für Latein und Geschichte interessiert haben. Wie genau das gesetzlich und verwaltungstechnisch funktioniert, weiß ich gar nicht. Am Rathaus prangt aber heute der Name Cascadia Bay, vor ihm breitet sich der Cascadia Stadt-Park aus und selbst auf Google Maps wird man ein Portus Vernalis vergeblich suchen – obwohl es möglicherweise ja woanders eines gibt, wer weiß das schon. Nur das Community College hat den Namen behalten, den ich – vor allem wegen seiner Bedeutung – auch sehr mag. Trotzdem mag ich Cascadia mehr, denn es verbindet uns mit der wundervollen so grünen Kaskadenkette, die hier alles prägt und mich schon immer sehr fasziniert hat."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Gelegen zwischen dem weiten und immer ganz wundervoll glitzernden Ozean und den majestätischen Bergen der Oregon Coast Range, die eben Teil dieser der gesamten Westküste von Nordamerika folgenden Gebirgskette ist, war Cascadia wie ich wohl immer eher unauffällig und einfach eine von vielen Siedlungen, die es damals schon gab oder in den Jahren darauf noch gegründet werden sollten. Die kleine Stadt, in der ich geboren wurde, war mal gänzlich eingefasst gewesen von dichten grünen Wäldern, die nicht nur die Berge bedeckten, sondern sich bis hinunter zu den anbrandenden Wellen zogen. In ihnen – den Wäldern, nicht den Wellen… denke ich – tummelten sich süße Häschen, fleißige Eichhörnchen und vorsichtige Rehe, aber auch noch so viele andere Tiere. Nachdem in den Jahren nach der Gründung am Ende des neunzehnten Jahrhunderts aber immer mehr Menschen gekommen waren, hatte man die Bäume bis in immer höhere Lagen – so weit wie das schnell steinig und unwegsam werdende Gelände es zuließ – gefällt, um Häuser zu errichten, mit dem Holz Handel zu treiben und Platz für weite Felder zu schaffen, auf denen Kartoffeln, Sonnenblumen und Mais, später aber auch Kirschen, Hopfen und allerlei mehr von kleinen Bauernfamilien angebaut werden konnte."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Ich verstehe das. Dass die Menschen ein Zuhause brauchen, eine Arbeit und etwas, das sie satt macht. Auf der anderen Seite… Wie er das überall tat, hat der Mensch auch hier sehr verändert, was über hunderte und tausende Jahre entstanden war. Dennoch gehören die Ausflüge mit Lara und ihren Eltern – meist aber nur ihrem Dad – in die Wälder rund um Cascadia zu den schönsten Erinnerungen, die ich an meine Kindheit habe. Man musste damals zwar schon etwas mehr nach ihm suchen, doch der Zauber der Natur macht die Küstenregionen von Oregon auch heute noch zu etwas ganz Besonderem."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Mit gut zehn- vielleicht eher fünfzehntausend Einwohnern gehört Cascadia zu den größeren Städten in Oregon, wo die meisten doch eher kleiner und gemütlicher daherkommen und oft nicht mal eine vierstellige Einwohnerzahl erreichen. Anders als bei den meisten der übrigen Städte nahm diese Zahl aber damals bereits eine kleine Weile nicht mehr zu. Doch wie ist es dazu gekommen, wo es doch lange so ausgesehen hatte, als würde der Frühling, der meiner Heimat seinen ersten Namen gegeben hat, ewig andauern? Wahrscheinlich gibt es viele Gründe dafür, doch wenn du etwas Zeit und Interesse aufbringen kannst, will ich versuchen, dir wenigstens einen Eindruck zu vermitteln."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Cascadia lag immer eher abgeschottet. Daran hatte tatsächlich auch der Highway nie etwas geändert, der der Küste folgend von Kalifornien bis Kanada direkt durch die Stadt führt. Dennoch ist Cascadia zumindest regional schnell für eine rasch wachsende Fischerei bekannt geworden, die vielen Menschen ein gutes Auskommen und der Stadt Wohlstand gebracht hat, dabei jedoch nie zur Industrie verkommen ist. Aus den früheren Tagen meiner Kindheit erinnere ich mich noch daran, wie von morgens bis abends dutzende meist eher kleine und ganz putzige – waren sie doch alle einzigartig und offenbar von ihren Besitzern selbst zusammengezimmert – Fischerboote in den Hafen ein- und ausliefen, um den sich die Stadt entlang der Bucht und die unteren Ausläufer der Berge hinauf erstreckte. Damals hat es auf der anderen Seite des Oregon Coast Highways noch einen Markt gegeben, an dem all die Fische, Muscheln und Krabben verkauft wurden, doch weder ihn noch die Fischerboote und natürlich auch die dazugehörigen Fischersleute hat es zum Zeitpunkt dieser Erzählung mehr gegeben."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Falls es dich näher interessiert, was aus dem Hafen wurde, schau dir doch den kleinen <a href=\"/de/stories/lucisQuest/addendum/locations/harbor/\" lang=\"de\">Eintrag</a> an, den ich zu ihm verfasst habe."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Es dauerte dann aber nicht lange, bis Cascadia es schaffte, sich auch über die Grenzen Oregons hinaus einen guten Ruf zu erarbeiten. Das gelang der Stadt nicht zuletzt mit der Gründung der Bitterroot Academy nur wenige Jahre nach ihrer eigenen. Sie war – und das hat sich nie geändert – ein eher kleines College und wurde deshalb anfangs meist belächelt, doch schnell konnte sie mit ihrem ausgezeichneten Programm rund um alle Facetten der Kunst – von gemalten Werken, Literatur, aber auch Fotografie und Film bis hin zu Musik – überzeugen. Zu ihrem Erfolg hatte wohl auch beigetragen, dass es Lehrkräfte, Studentinnen und Studenten in offener Zusammenarbeit und später unterstützt durch das Engagement von Ehemaligen gemeinsam schafften, die an der Flanke der Berge und über der Stadt thronende Einrichtung zu einem Aushängeschild zu machen, das Menschen aus dem ganzen Land anzog, bald aber nur noch stoisch versuchte, an einen verblassenden Glanz zu erinnern, als es immer mehr Geldgeber von außerhalb waren, die die Geschicke der Academy zu lenken begannen."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Wenn du magst, kannst du an anderer Stelle, nämlich <a href=\"/de/stories/lucisQuest/addendum/locations/bitterroot/\" lang=\"de\">hier</a>, noch etwas mehr über sie lesen."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "So oder so. Das Schicksal der Bitterroot kann sicher auf den Rest der Stadt übertragen werden. Obwohl die Menschen in Cascadia lange gemeinsam wohlhabender geworden sind, waren da doch einige, die schnell bedeutend mehr hatten als alle anderen. Obwohl sie mitunter auch Gutes damit getan haben, wurde doch schnell klar, dass sie die Stadt und das Leben der Menschen dort deutlich mehr prägten, als das hätte möglich sein sollen. Das Geld veränderte die Stadt und das nicht nur dort, wo man es für Einfluss hingab, sondern vor allem auch in jenen Bereichen, wo es mehr und mehr fehlte."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Dies war zwar sicher nicht der Hauptgrund für den Untergang eines weiteren Wahrzeichens der Stadt, doch sicher ein entscheidender Beitrag. So wie ihm, dem kleinen und unendlich verträumten Leuchtturm, zu dem du <a href=\"/de/stories/lucisQuest/addendum/locations/lighthouse/\" lang=\"de\">hier</a> auch einige eigene Gedanken finden kannst, erging es nämlich bald auch den Menschen und erst kümmerte man sich nur noch wenig um sie und schließlich brach man zu neuen Ufern auf, ohne ein Gedanken an das zu verschwenden, was Cascadia Bay einst ausgezeichnet hatte."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Ich kann mich noch blass daran erinnern, wie es war, als die Menschen sich auf den Straßen gegrüßt haben, nicht nur am Wochenende auf dem Marktplatz zusammengekommen sind und unter einem blauen Himmel – in der Regel aber Wolken und leichtem Regen, den aber niemand hätte eintauschen wollen – zufrieden ihrer Wege gingen. Vielleicht erinnere ich mich aber auch nur an die Bilder, die in meiner Fantasie entstanden waren, als meine Eltern – meine richtigen, vor allem aber auch Mary und Frank, jene von Lara – mir davon erzählt haben. So oder so hatte sich am Ende des zwanzigsten Jahrhunderts viel geändert."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Cascadia war nie eine reiche Stadt gewesen und gleiches trifft wohl auch auf die Menschen zu. Neben der Fischerei hatte es immer eine blühende Holzwirtschaft gegeben, auch wenn ich kein großer Freund davon bin, die schönen Wälder zu bewirtschaften, weil sie doch immer auf eine Weise verändert werden, die unwiederbringlich zerstörte, was ich so sehr liebe. Das unberührte, wilde und zugleich zauberhafte an der Natur rund um meine kleine Heimatstadt. Weil es aber auch in Cascadia jene – allen voran die Thorntons – gab, die mehr Glück hatten, gelangten wenige irgendwann zu immer mehr Einfluss und schafften es, auch die politischen Geschicke der Stadt zu ihren Gunsten zu beeinflussen. Das hatte zur Folge, dass ihren Bedürfnissen bald mehr Beachtung geschenkt wurden und bald immer weiter zerfiel, was die Stadt einst groß gemacht hatte. Das führte dazu, dass viele Menschen aus den Kernbereichen der Stadt vertrieben wurden, die immer mehr touristisch genutzt werden sollten. Sie wurden in einem eigens errichteten Neubaugebiet am südlichen Rand der Stadt untergebracht, wo man sie in grauen, tristen und immer gleichen Häuserblocks versteckte, denen all das Ruhige, Grüne und Warme fehlte, was die alten Stadtbereiche lange ausgezeichnet hatte. Während wenige davon immer weiter profitierten, verloren die meisten Menschen den Anschluss."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Das sorgte vor allem in der Zeit, in der unsere Geschichte spielt, dafür, dass sich das Klima in der Stadt stark wandelte und die Menschen sich immer weiter voneinander entfernten. Lange habe ich davon nichts mitbekommen, weil oft viel von der wirklichen Welt einfach an mir vorbeigegangen ist und ich nicht selten in der meinen gelebt habe, doch irgendwann konnte ich meine Augen nicht mehr davor verschließen. Wahrscheinlich hätte mich die Art und Weise, wie die Menschen zu sich und anderen waren, sehr traurig gemacht. Weil ich das unterbewusst aber von Anfang an gewusst zu haben schien und wegen noch so vielen anderen Gründen, war ich es schon immer gewesen."
+        },
+        {
+            "styles":[
+                "text"
+            ],
+            "de": "Auch zuletzt, als der Leuchtturm schon lang niemandem mehr ein Licht war, gab es aber noch immer Hoffnungsschimmer in der Stadt. Man musste sich jedoch mehr und mehr anstrengen, um sie in den Wogen einer unaufhörlich heranziehenden Dunkelheit zu erkennen."
+        }
+    ]
+}

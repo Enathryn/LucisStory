@@ -1,0 +1,26 @@
+{
+    "Title": {
+        "en": "Luci’s Quest - Addendum - Mrs. Garcia",
+        "de": "Lucis Suche - Addendum - Mrs. Garcia"
+    },
+    "Keywords": {
+        "en": ["Mrs. Garcia", "Neighbor", "Cascadia Bay", "Loneliness", "Aging", "Senior Citizens", "Past", "Nostalgia", "Memories", "American Dream", "Faith", "Loss", "Grief", "Forgotten People", "Compassion", "Society", "Social Isolation", "Human Connection", "Friendship", "Conversations", "Coffee and Cake", "Life Stories", "Generations", "Care", "Self-Reflection"],
+        "de": ["Mrs. Garcia", "Nachbarin", "Cascadia Bay", "Einsamkeit", "Alter", "Senioren", "Vergangenheit", "Nostalgie", "Erinnerungen", "American Dream", "Glaube", "Verlust", "Trauer", "Vergessene Menschen", "Mitgefühl", "Gesellschaft", "Soziale Isolation", "Zwischenmenschlichkeit", "Freundschaft", "Gespräche", "Kaffee und Kuchen", "Lebensgeschichten", "Generationen", "Fürsorge", "Selbstreflexion"]
+    },
+    "SiteDescription": {
+        "en": "Delve deeper into Luci’s thoughts on Mrs. Garcia, the elderly, somewhat talkative, yet remarkably kind woman who lived in the apartment above hers, and discover why Luci never forgot her.",
+        "de": "Tauche tiefer ein in Lucis Gedanken zu Mrs. Garcia, der älteren, etwas redseligen, aber auch unheimlich freundlichen alten Dame, die über Luci wohnte, und erfahre, warum sie sie nie vergessen hat."
+    },
+    "Character": {
+        "en": {
+            "@type": "Person",
+            "name": "Adelaide Garcia",
+            "description": "Although they only crossed paths from time to time, Luci liked Mrs. Garcia more than any of her other neighbors. The elderly woman may have been a little eccentric, and there were many of her views that Luci could never quite agree with, but she always found it enriching to see the world through her eyes every now and then, to gain new perspectives, or to hear stories from her eventful past."
+        },
+        "de": {
+            "@type": "Person",
+            "name": "Adelaide Garcia",
+            "description": "Obwohl sie sich nur unregelmäßig über den Weg gelaufen sind, hat Luci Mrs. Garcia von all ihren Nachbarn am meisten gemocht. Die ältere Dame mag zwar etwas eigenwillig gewesen sein und viele ihrer Ansichten hat sie nicht teilen können, doch fand Luci es immer bereichern, die Welt hin und wieder durch ihre Augen sehen zu können, neue Perspektiven zu gewinnen oder von ihrer bewegten Vergangenheit zu erfahren."
+        }
+    }
+}

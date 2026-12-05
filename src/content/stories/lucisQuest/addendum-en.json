@@ -1,0 +1,30 @@
+{
+    "lang": "en",
+    "novel": "LucisQuest",
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Addendum"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Here you will find records of people and other beings, as well as places that hold significance for Luci or her story, and may therefore come to matter to you as well. Drawn from her thoughts and diaries, they are meant to help you get to know her a little better and gain a deeper understanding of who she is."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Because some of these entries may reveal events from the story ahead of time, we recommend reading them only after Luci has truly come to know the person in question on her journey, or after her path has led her to the place being described."
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "What would you like to explore?"
+        }
+    ]
+}
