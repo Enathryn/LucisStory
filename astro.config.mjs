@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-    site: 'https://www.lucisstory.com',
+    site: 'https://lucisstory.com',
 
     prefetch: {
         prefetchAll: true,
