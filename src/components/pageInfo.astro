@@ -42,7 +42,7 @@ function getLastModified(filePath: string): Date {
 
         if (gitDate) return new Date(gitDate);
     } catch {
-        // Git ist nicht verfügbar; auf Dateisystemdatum zurückfallen
+        // no GIT; use file system date
     }
 
     return fs.statSync(filePath).mtime;

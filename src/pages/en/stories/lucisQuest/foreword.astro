@@ -21,7 +21,6 @@ const title = MetaData.Title.en;
 const keywords = MetaData.Keywords.en;
 const navHeading = getOtherHeading("LucisStory", language);
 const storyTitle = getStoryTitle(Data.novel, language);
-const actHeading = getStoryHeading(Data.novel, Data.act, -1, language);
 const chapterHeading = getStoryHeading(Data.novel, Data.act, Data.chapter, language);
 
 const characters = getFellows(MetaData.Characters, language);
@@ -33,7 +32,7 @@ const places = getPlaces(MetaData.Places, language);
   contentID="luci_A0_C1"
   title={title}
   description={siteDescription}
-  navPath={navPathRootEn + " > " + navHeading + " > " + storyTitle + " > " + actHeading + " > " + chapterHeading}
+  navPath={navPathRootEn + " > " + navHeading + " > " + storyTitle + " > " + chapterHeading}
   language={language}
   paragraphs={Data.Data}
   kind="story"

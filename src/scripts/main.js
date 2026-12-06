@@ -69,11 +69,11 @@ function registerDiaryFunctions() {
             currentDiaryArea.scrollTo({ top: 0 });
         }
 
-        document.querySelectorAll('#diary-area a[data-location]').forEach(link => {
-            const locationValue = link.getAttribute('data-contentID');
+        currentDiaryArea.querySelectorAll('a[data-contentid]').forEach(link => {
+            const locationValue = link.getAttribute('data-contentid');
 
             if (!locationValue) return;
-            
+
             link.removeAttribute('href');
             link.id = 'storyInfoLink';
             link.setAttribute('onclick', `OpenAddendumPageInDiary('${locationValue}')`);
