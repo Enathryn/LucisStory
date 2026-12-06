@@ -68,6 +68,16 @@ function registerDiaryFunctions() {
             currentDiaryArea.innerHTML = s;
             currentDiaryArea.scrollTo({ top: 0 });
         }
+
+        document.querySelectorAll('#diary-area a[data-location]').forEach(link => {
+            const locationValue = link.getAttribute('data-contentID');
+
+            if (!locationValue) return;
+            
+            link.removeAttribute('href');
+            link.id = 'storyInfoLink';
+            link.setAttribute('onclick', `OpenAddendumPageInDiary('${locationValue}')`);
+        });
     };
 }
 

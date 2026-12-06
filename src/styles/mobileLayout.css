@@ -34,17 +34,14 @@
     }
 
     #outerContainer:has(#nav-menu-area.navMenuTriggered) {
-        grid-template-columns: 95%;
         grid-template-rows: 40% 60% 0;
     }
 
     #outerContainer:has(#nav-menu-area.diaryTriggered) {
-        grid-template-columns: 95%;
         grid-template-rows: 0 60% 40%;
     }
 
     #outerContainer:has(#nav-menu-area.navMenuTriggered):has(#nav-menu-area.diaryTriggered) {
-        grid-template-columns: 95%;
         grid-template-rows: 20% 50% 30%;
     }
 

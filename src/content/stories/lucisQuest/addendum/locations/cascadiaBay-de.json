@@ -62,7 +62,7 @@
             "styles":[
                 "text"
             ],
-            "de": "Falls es dich näher interessiert, was aus dem Hafen wurde, schau dir doch den kleinen <a href=\"/de/stories/lucisQuest/addendum/locations/harbor/\" lang=\"de\">Eintrag</a> an, den ich zu ihm verfasst habe."
+            "de": "Falls es dich näher interessiert, was aus dem Hafen wurde, schau dir doch den kleinen <a href=\"/de/stories/lucisQuest/addendum/locations/harbor/\" lang=\"de\" data-contentID=\"harbor\">Eintrag</a> an, den ich zu ihm verfasst habe."
         },
         {
             "styles":[
@@ -74,7 +74,7 @@
             "styles":[
                 "text"
             ],
-            "de": "Wenn du magst, kannst du an anderer Stelle, nämlich <a href=\"/de/stories/lucisQuest/addendum/locations/bitterroot/\" lang=\"de\">hier</a>, noch etwas mehr über sie lesen."
+            "de": "Wenn du magst, kannst du an anderer Stelle, nämlich <a href=\"/de/stories/lucisQuest/addendum/locations/bitterroot/\" lang=\"de\" data-contentID=\"bitterroot\">hier</a>, noch etwas mehr über sie lesen."
         },
         {
             "styles":[
@@ -86,7 +86,7 @@
             "styles":[
                 "text"
             ],
-            "de": "Dies war zwar sicher nicht der Hauptgrund für den Untergang eines weiteren Wahrzeichens der Stadt, doch sicher ein entscheidender Beitrag. So wie ihm, dem kleinen und unendlich verträumten Leuchtturm, zu dem du <a href=\"/de/stories/lucisQuest/addendum/locations/lighthouse/\" lang=\"de\">hier</a> auch einige eigene Gedanken finden kannst, erging es nämlich bald auch den Menschen und erst kümmerte man sich nur noch wenig um sie und schließlich brach man zu neuen Ufern auf, ohne ein Gedanken an das zu verschwenden, was Cascadia Bay einst ausgezeichnet hatte."
+            "de": "Dies war zwar sicher nicht der Hauptgrund für den Untergang eines weiteren Wahrzeichens der Stadt, doch sicher ein entscheidender Beitrag. So wie ihm, dem kleinen und unendlich verträumten Leuchtturm, zu dem du <a href=\"/de/stories/lucisQuest/addendum/locations/lighthouse/\" lang=\"de\" data-contentID=\"lighthouse\">hier</a> auch einige eigene Gedanken finden kannst, erging es nämlich bald auch den Menschen und erst kümmerte man sich nur noch wenig um sie und schließlich brach man zu neuen Ufern auf, ohne ein Gedanken an das zu verschwenden, was Cascadia Bay einst ausgezeichnet hatte."
         },
         {
             "styles":[

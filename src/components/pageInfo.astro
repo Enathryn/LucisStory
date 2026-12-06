@@ -1,62 +1,80 @@
 ---
-import fs from 'node:fs';
+import fs from "node:fs";
+import { execSync } from "node:child_process";
 
 interface Props {
-  wordCountPage: number;
-  wordCountChildren: number;
-  fileURL: string;
-  language: string;
+    wordCountPage: number;
+    wordCountChildren: number;
+    fileURL: string;
+    language: string;
 }
 
 const { wordCountPage, wordCountChildren, fileURL, language } = Astro.props;
 
-const pageWords = wordCountPage.toLocaleString(language === "en" ? "en-US" : "de-DE");
-const childWords = wordCountChildren?.toLocaleString(language === "en" ? "en-US" : "de-DE");
+const pageWords = wordCountPage.toLocaleString(
+    language === "en" ? "en-US" : "de-DE",
+);
+const childWords = wordCountChildren?.toLocaleString(
+    language === "en" ? "en-US" : "de-DE",
+);
 
 // LAST UPDATE DATE
 
-const stats = fs.statSync(fileURL);
-const lastModified = stats.mtime;
+function getLastModified(filePath: string): Date {
+    try {
+        const gitDate = execSync(`git log -1 --format=%aI -- "${filePath}"`, {
+            encoding: "utf8",
+        }).trim();
 
-const dateEn = lastModified.toLocaleDateString('en-US', {
-  year: 'numeric',
-  month: 'long',
-  day: 'numeric'
+        if (gitDate) {
+            return new Date(gitDate);
+        }
+    } catch {
+        // ignore and fall back
+    }
+
+    return fs.statSync(filePath).mtime;
+}
+
+const lastModified = getLastModified(fileURL);
+
+const dateEn = lastModified.toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
 });
 
-const dateDe = lastModified.toLocaleDateString('de-DE', {
-  year: 'numeric',
-  month: 'long',
-  day: 'numeric'
+const dateDe = lastModified.toLocaleDateString("de-DE", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
 });
 
 // TOOLTIPS
 
 const pageTooltip = language === "en" ? "Current page" : "Aktuelle Seite";
-const childrenTooltip = language === "en" ? "All sub pages" : "Alle Unterseiten";
-
+const childrenTooltip =
+    language === "en" ? "All sub pages" : "Alle Unterseiten";
 ---
 
-<img class="greyLine" src="/assets/images/hr-grey.png">
+<img class="greyLine" src="/assets/images/hr-grey.png" />
 
 <p class="pageInfo center">
-  <span title={pageTooltip}>{pageWords}</span>
+    <span title={pageTooltip}>{pageWords}</span>
 
-  {
-    wordCountChildren != null && wordCountChildren > 0 && (
-      <>
-        {" ("}
-        <span title={childrenTooltip}>{childWords}</span>
-        {")"}
-      </>
-    )
-  }
+    {wordCountChildren != null && wordCountChildren > 0 && (
+        <>
+            {" ("}
+            <span title={childrenTooltip}>{childWords}</span>
+            {")"}
+        </>
+    )}
 
-  {language === "en" ? " words" : " Wörter"}
+    {language === "en" ? " words" : " Wörter"}
 
-  {" – "}
+    {" – "}
 
-  {
-    language === "en" ? `last updated: ${dateEn}` : `zuletzt aktualisiert: ${dateDe}`
-  }
+    {language === "en"
+        ? `last updated: ${dateEn}`
+        : `zuletzt aktualisiert: ${dateDe}`}
 </p>

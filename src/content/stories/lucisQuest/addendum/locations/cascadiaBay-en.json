@@ -62,7 +62,7 @@
             "styles":[
                 "text"
             ],
-            "en": "If you’d like to know what happened to the harbor, take a look at the little <a href=\"/en/stories/lucisQuest/addendum/locations/harbor/\" lang=\"en\">entry</a> I wrote about it."
+            "en": "If you’d like to know what happened to the harbor, take a look at the little <a href=\"/en/stories/lucisQuest/addendum/locations/harbor/\" lang=\"en\" data-contentID=\"harbor\">entry</a> I wrote about it."
         },
         {
             "styles":[
@@ -74,7 +74,7 @@
             "styles":[
                 "text"
             ],
-            "en": "If you’d like, you can read a little more about it <a href=\"/en/stories/lucisQuest/addendum/locations/bitterroot/\" lang=\"en\">here</a>."
+            "en": "If you’d like, you can read a little more about it <a href=\"/en/stories/lucisQuest/addendum/locations/bitterroot/\" lang=\"en\" data-contentID=\"bitterroot\">here</a>."
         },
         {
             "styles":[
@@ -86,7 +86,7 @@
             "styles":[
                 "text"
             ],
-            "en": "That surely wasn’t the main reason for the demise of another town landmark, but it must have been one decisive factor. What happened to the little, endlessly dreamy lighthouse—which I’ve written a few thoughts, find them <a href=\"/en/stories/lucisQuest/addendum/locations/lighthouse/\" lang=\"en\">here</a>, of my own about, too—soon happened to the people as well. First, they were barely looked after. And finally, they set out for new shores without a thought for what had once made Cascadia Bay special."
+            "en": "That surely wasn’t the main reason for the demise of another town landmark, but it must have been one decisive factor. What happened to the little, endlessly dreamy lighthouse—which I’ve written a few thoughts, find them <a href=\"/en/stories/lucisQuest/addendum/locations/lighthouse/\" lang=\"en\" data-contentID=\"lighthouse\">here</a>, of my own about, too—soon happened to the people as well. First, they were barely looked after. And finally, they set out for new shores without a thought for what had once made Cascadia Bay special."
         },
         {
             "styles":[
