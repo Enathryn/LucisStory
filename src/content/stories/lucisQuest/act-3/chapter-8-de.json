@@ -254,7 +254,7 @@
             "styles": [
                 "message"
             ],
-            "de": "[nhr]Kathy schrieb am 26/05/2014 – 16:13[/nhr][nr]Aber sie wollen sie doch jetzt fortbringen.[/nr]"
+            "de": "[nhr]Kathy schrieb am 26/05/2014 – 16:13[/nhr][nr]Aber sie wollen sie doch jetzt fortbringen?[/nr]"
         },
         {
             "styles": [
@@ -386,7 +386,7 @@
             "styles": [
                 "text"
             ],
-            "de": "Sie schenkte mir ein aufmunterndes Lächeln. „Richtig. Aber das heißt einfach, dass wir kurz reden und ich mich dann um alles kümmere.“"
+            "de": "Sie schenkte mir ein aufmunterndes Lächeln. „Richtig. Aber das heißt einfach, dass wir kurz reden und <u>ich</u> mich dann um alles kümmere.“"
         },
         {
             "styles": [

@@ -1,43 +1,91 @@
-# Astro Starter Kit: Minimal
+# Luci's Story
+
+The source for [luci story](https://lucisstory.com), a free, bilingual online literary project centered on **Luci's Quest for Reality**.
+
+The work is a four-part contemporary psychological novel with coming-of-age, philosophical, and fantastical elements. It follows Luci in her search for belonging, identity, love, and the meaning of reality. The website presents the complete story in English and German, together with project background, character and location information, and notes on the English translation.
+
+## Features
+
+- English and German routes under `/en/` and `/de/`
+- Browser-language redirect on the landing page
+- Story content stored as structured JSON
+- Responsive layouts, themes, fonts, navigation, and reading controls
+- Character and location addenda
+- In-page word counts and source-file links
+- Sitemap generation and HTML compression
+- Automated deployment to GitHub Pages
+
+## Technology
+
+- [Astro](https://docs.astro.build/) 7
+- TypeScript
+- Vanilla JavaScript and CSS
+- `@astrojs/sitemap`
+- GitHub Actions
+- GitHub Pages
+
+## Local development
+
+Requires Node.js 22.12 or newer.
 
 ```sh
-npm create astro@latest -- --template minimal
+npm ci
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The development server runs at `http://localhost:4321`.
 
-## 🚀 Project Structure
+## Commands
 
-Inside of your Astro project, you'll see the following folders and files:
+| Command | Action |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Build the production site into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run astro ...` | Run Astro CLI commands |
+
+## Project structure
 
 ```text
-/
+.
 ├── public/
+│   └── assets/
+│       ├── fonts/
+│       └── images/
 ├── src/
-│   └── pages/
-│       └── index.astro
+│   ├── components/
+│   │   └── schemes/
+│   ├── content/
+│   ├── layouts/
+│   ├── pages/
+│   │   ├── en/
+│   │   └── de/
+│   ├── scripts/
+│   └── styles/
+├── astro.config.mjs
 └── package.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Astro routes are generated from `src/pages/`. Story and page text are maintained in the language-specific JSON files in `src/content/`.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## Editing content
 
-Any static assets, like images, can be placed in the `public/` directory.
+Most prose lives in JSON files rather than directly in Astro page components. Each supported page generally has:
 
-## 🧞 Commands
+- `*-en.json` for English text
+- `*-de.json` for German text
+- `*-meta.json` for shared metadata
 
-All commands are run from the root of the project, from a terminal:
+Page components connect this content to layouts, navigation, and word-count helpers. Static artwork and fonts are stored in `public/assets/`.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## Deployment
 
-## 👀 Want to learn more?
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the Astro site and deploys it to GitHub Pages. Manual deployments can also be started from the Actions tab.
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+The production domain is configured in `astro.config.mjs` and currently maps to `https://lucisstory.com`.
+
+## Usage and rights
+
+The story text is protected by copyright and must not be copied in full or in substantial part or redistributed elsewhere. Short, clearly identified quotations within customary bounds are unaffected.
+
+The project's universe, lore, and characters may be used as the basis for distinct creative projects. Commercial use requires prior agreement. Additional details are available on the [Usage Rights](https://lucisstory.com/en/about/usageRights/) page.

@@ -12,12 +12,15 @@ interface Props {
 
 const { wordCountPage, wordCountChildren, fileURL, language } = Astro.props;
 
+// PAGE COUNTS
+
 const pageWords = wordCountPage.toLocaleString(
     language === "en" ? "en-US" : "de-DE",
 );
 const childWords = wordCountChildren?.toLocaleString(
     language === "en" ? "en-US" : "de-DE",
 );
+const childWordsString = " (" + childWords + ")";
 
 // LAST UPDATE DATE
 
@@ -65,8 +68,8 @@ const dateDe = lastModified.toLocaleDateString("de-DE", {
 // TOOLTIPS
 
 const pageTooltip = language === "en" ? "Current page" : "Aktuelle Seite";
-const childrenTooltip =
-    language === "en" ? "All sub pages" : "Alle Unterseiten";
+const childrenTooltip = language === "en" ? "All sub pages" : "Alle Unterseiten";
+
 ---
 
 <img class="greyLine" src="/assets/images/hr-grey.png" />
@@ -75,11 +78,7 @@ const childrenTooltip =
     <span title={pageTooltip}>{pageWords}</span>
 
     {wordCountChildren != null && wordCountChildren > 0 && (
-        <>
-            {" ("}
-            <span title={childrenTooltip}>{childWords}</span>
-            {")"}
-        </>
+        <span title={childrenTooltip}>{childWordsString}</span>
     )}
 
     {language === "en" ? " words" : " Wörter"}
