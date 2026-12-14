@@ -1,8 +1,8 @@
 # Luci's Story
 
-The source for [luci story](https://lucisstory.com), a free, bilingual online literary project centered on **Luci's Quest for Reality**.
+The source for [Luci's Story](https://lucisstory.com), a free, bilingual online literary project centered on the novel **Luci's Quest for Reality**.
 
-The work is a four-part contemporary psychological novel with coming-of-age, philosophical, and fantastical elements. It follows Luci in her search for belonging, identity, love, and the meaning of reality. The website presents the complete story in English and German, together with project background, character and location information, and notes on the English translation.
+The work is a four-part contemporary psychological novel with coming-of-age, philosophical, and fantastical elements. It follows Luci in her search for belonging, identity, love, and the meaning of reality. The website presents the complete story in English and German, together with project background and character and location information.
 
 ## Features
 
