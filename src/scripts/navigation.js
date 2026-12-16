@@ -50,24 +50,20 @@ document.addEventListener('astro:page-load', () => {
     const currentPath = window.location.pathname;
 
     navSpans.forEach(span => {
+        if (span.classList.contains("highlightColor")) return;
+
         const link = span.querySelector('a');
         
         if (link) {
             const href = link.getAttribute('href');
             
-            // Condition 1: href matches currentPath exactly
-            const isExactMatch = (href === currentPath);
-            
-            // Condition 2: currentPath contains the path/href (avoiding root '/' matching everything)
-            const isPartialMatch = href && href !== '/' && currentPath.includes(href);
-
             if (href === currentPath) {
                 // Add class if not already present
                 if (!span.classList.contains('activeNavMenuElement')) {
                     span.classList.add('activeNavMenuElement');
                 }
             } else {
-                // Condition 3: Remove class if present and neither condition matched
+                // Remove class if present and neither condition matched
                 if (span.classList.contains('activeNavMenuElement')) {
                     span.classList.remove('activeNavMenuElement');
                 }

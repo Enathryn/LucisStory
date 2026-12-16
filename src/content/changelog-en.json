@@ -1,0 +1,36 @@
+{
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "en": "Changelog"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "en": "Here you can keep track of changes made to <i>Luci's Story</i> and its individual narratives. I'd like to note that I won't be listing every single correction or minor revision, but only significant changes and events. Even so, I think it can be helpful in giving an impression of what has changed since your last visit."
+        }
+    ],
+    "Changelog": [
+        {
+            "date": "2026-12-16",
+            "changes": [
+                "<i>Luci's Story</i> now has a place where changes can be tracked. And you've already found it!"
+            ]
+        },
+        {
+            "date": "2026-12-8",
+            "changes": [
+                "The initial revision of the English translation of <i>Luci's Quest for Reality</i> has now been completed through the end of Act Two."
+            ]
+        },
+        {
+            "date": "2026-12-5",
+            "changes": [
+                "<i>Luci's Story</i> and the novel <i>Luci and the Search for Reality</i> have now, in their own modest way, become part of the vast digital expanse known as the Internet."
+            ]
+        }
+    ]
+}

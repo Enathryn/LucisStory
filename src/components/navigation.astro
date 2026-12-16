@@ -5,8 +5,10 @@ import { getStoryHeading } from "../scripts/headingGatherer.ts";
 import { getAddendumHeading } from "../scripts/headingGatherer.ts";
 import { getAboutHeading } from "../scripts/headingGatherer.ts";
 import { getOtherHeading } from "../scripts/headingGatherer.ts";
+import changelogContent from "../content/changelog-de.json";
 
 const {lang} = Astro.props;
+const changelogEntryCount = changelogContent.Changelog.length;
 
 ---
 
@@ -514,6 +516,7 @@ const {lang} = Astro.props;
             </ul>
         </li>
 
+        <li><span><a id="changeLogMenuLink" data-entries={changelogEntryCount} href={`/${lang}/changelog/`} lang={lang}>{getOtherHeading("Changelog", lang)}</a></span></li>
         <li><span><a href={`/${lang}/contact/`} lang={lang}>{getOtherHeading("Contact", lang)}</a></span></li>
 
     </ul>
@@ -522,4 +525,5 @@ const {lang} = Astro.props;
 
 <script>
     import "../scripts/navigation.js";
+    import "../scripts/changelogHandler.js";
 </script>

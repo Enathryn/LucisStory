@@ -1,13 +1,16 @@
 ---
+
 import SchemaHandler from "./schemes/schemaHandler.astro";
 import BaseLayout from "../layouts/baseLayout.astro";
+import ChangelogReader from "../components/changelogReader.astro";
 import { addAddendumLinks } from "../scripts/storyParagraphLinkHandler.ts";
 import { styleTheText } from "../scripts/textStyler.ts";
 import { schemaDe as bookSchemaDe } from "./schemes/bookSchema.ts";
 import { schemaEn as bookSchemaEn } from "./schemes/bookSchema.ts";
-import { getChapterSchema} from "./schemes/chapterSchema.ts";
-import { getAboutMeSchema} from "./schemes/aboutMeSchema.ts";
-import { getContactSchema} from "./schemes/contactSchema.ts";
+import { getChapterSchema } from "./schemes/chapterSchema.ts";
+import { getAboutMeSchema } from "./schemes/aboutMeSchema.ts";
+import { getContactSchema } from "./schemes/contactSchema.ts";
+import { getChangelogSchema } from "./schemes/changelogSchema.ts";
 
 type GermanParagraph = {
   styles: string[];
@@ -26,7 +29,7 @@ interface Props {
   navPath: string;
   language: string;
   paragraphs: GermanParagraph[] | EnglishParagraph[];
-  kind: "root" | "contact" | "lucisQuest" | "story" | "aboutMe" | "about" | "addendumFellows" | "addendumPlaces";
+  kind: "root" | "contact" | "changelog" | "lucisQuest" | "story" | "aboutMe" | "about" | "addendumFellows" | "addendumPlaces";
   schemaProps?: Record<string, any>;
 }
 
@@ -56,7 +59,7 @@ const {contentID, title, description, navPath, language, paragraphs, kind, schem
 
     {kind === "aboutMe" && (<SchemaHandler slot="schema" data={getAboutMeSchema(language)} />)}
     {kind === "contact" && (<SchemaHandler slot="schema" data={getContactSchema(language)} />)}
-
+    {kind === "changelog" && (<SchemaHandler slot="schema" data={getChangelogSchema(language)} />)}
 
 
     {paragraphs.map((item, index) => {
@@ -89,6 +92,8 @@ const {contentID, title, description, navPath, language, paragraphs, kind, schem
             <p class={styles} id={id} lang={language} set:html={textContent}>{textContent}</p>
         );
     })}
+
+    {kind === "changelog" && (<ChangelogReader language={language} />)}
 
     <img class="greyLine" src="/assets/images/hr-grey.png">
 

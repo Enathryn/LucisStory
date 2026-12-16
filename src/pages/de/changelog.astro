@@ -1,0 +1,39 @@
+---
+
+import { resolve } from "node:path";
+import ChapterReader from "../../components/contentReader.astro";
+import PageInfo from "../../components/pageInfo.astro";
+import Data from "../../content/changelog-de.json";
+import MetaData from "../../content/changelog-meta.json";
+import { navPathRootDe } from "../../scripts/navigationRoot";
+import { countWords } from "../../scripts/wordCount.ts"; 
+import { countChangelog } from "../../scripts/wordCount.ts"; 
+import { getOtherHeading } from "../../scripts/headingGatherer.ts";
+
+const language = "de";
+const filePath = resolve(process.cwd(), "src", "content", "changelog-de.json");
+const computedWordCountPage = countWords(Data.Data, language);
+const computedWordCountChangelog = countChangelog(Data.Changelog);
+const computedWordCountCombined = computedWordCountPage + computedWordCountChangelog;
+const siteDescription = MetaData.SiteDescription.de;
+const title = MetaData.Title.de;
+
+---
+
+<ChapterReader 
+  contentID="changelog"
+  title={title}
+  description={siteDescription}
+  navPath={navPathRootDe + " > " + getOtherHeading("Changelog", language)}
+  language={language}
+  paragraphs={Data.Data}
+  kind="changelog"
+>
+
+<p class="pageBottomLink backLink"><a href="/de/root/" lang={language}>
+  Zurück zu Lucis Geschichten.
+</a></p>
+
+<PageInfo wordCountPage={computedWordCountCombined}, wordCountChildren={0}, fileURL={filePath} language={language}></PageInfo>
+
+</ChapterReader>

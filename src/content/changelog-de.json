@@ -1,0 +1,36 @@
+{
+    "Data": [
+        {
+            "styles": [
+                "chapterHeading"
+            ],
+            "de": "Änderungshistorie"
+        },
+        {
+            "styles": [
+                "normalText"
+            ],
+            "de": "An dieser Stelle können Änderungen an <i>Lucis Geschichte</i> und den einzelnen Erzählungen nachvollzogen werden. Ich möchte zu beachten geben, dass ich nicht jede einzelne Korrektur oder kleine Überarbeitung aufführen werde, sondern lediglich bedeutsame Ereignisse festhalten möchte. Dennoch gehe ich davon aus, dass es helfen kann, einen Eindruck von dem zu gewinnen, was sich seit dem letzten Besuch getan hat."
+        }
+    ],
+    "Changelog": [
+        {
+            "date": "2026-12-16",
+            "changes": [
+                "<i>Lucis Geschichte</i> verfügt nun über einen Ort, an dem Änderungen nachvollzogen werden können. Und du hast ihn bereits gefunden!"
+            ]
+        },
+        {
+            "date": "2026-12-8",
+            "changes": [
+                "Die initiale Überarbeitung der englischen Übersetzung von <i>Luci und die Suche nach der Wirklichkeit</i> ist nun bis inklusive des zweiten Akts abgeschlossen."
+            ]
+        },
+        {
+            "date": "2026-12-5",
+            "changes": [
+                "<i>Lucis Geschichte</i> und der Roman <i>Luci und die Suche nach der Wirklichkeit</i> sind nun in bescheidener Weise Teil der digitalen Weiten, die sich Internet nennen."
+            ]
+        }
+    ]
+}

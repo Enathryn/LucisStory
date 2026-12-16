@@ -124,6 +124,13 @@ export function getOtherHeading(type: string, lang: string) : string {
         console.log(`Language not supported: ${lang}`);
         return "";
     }
+    else if (type === "Changelog"){
+        if (lang === "de") return "Änderungshistorie";
+        else if (lang === "en") return "Changelog";
+
+        console.log(`Language not supported: ${lang}`);
+        return "";
+    }
     else if (type === "ProjectBackground"){
         if (lang === "de") return "Projekt-Hintergrund";
         else if (lang === "en") return "Project Background";

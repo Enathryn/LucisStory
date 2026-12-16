@@ -1,0 +1,37 @@
+---
+import "../styles/changelog.css";
+import DataEn from "../content/changelog-en.json";
+import DataDe from "../content/changelog-de.json";
+
+const { language } = Astro.props;
+
+const changeLogEntries = language === "en" ? DataEn.Changelog : DataDe.Changelog;
+
+function formatDate(dateStr: string, lang: string): string {
+    const [year, month, day] = dateStr.split("-").map(Number);
+
+    const date = new Date(year, month - 1, day);
+    const locale = lang === "en" ? "en-US" : "de-DE";
+
+    return new Intl.DateTimeFormat(locale, {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+    }).format(date);
+}
+---
+
+<section class="changelog">
+    {changeLogEntries.map((item) => (
+        <article class="changelog-entry">
+            <time class="changelog-date" datetime={item.date}>
+                {formatDate(item.date, language)}
+            </time>
+            <ul class="changelog-list">
+                {item.changes.map((change) => (
+                    <li set:html={change}></li>
+                ))}
+            </ul>
+        </article>
+    ))}
+</section>

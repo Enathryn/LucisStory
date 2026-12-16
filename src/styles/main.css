@@ -197,6 +197,10 @@ div {
 }
 
 
+.highlightColor {
+    color: var(--greenHighlighting);
+}
+
 
 .pageInfo {
     margin-bottom: 0;
