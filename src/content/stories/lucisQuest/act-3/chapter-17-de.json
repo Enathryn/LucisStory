@@ -401,14 +401,14 @@
                 "diaryEntry",
                 "handwritingLuci"
             ],
-            "de": "Ich weiß, ich bin etwas spät und gern hätte ich dir auch schon früher geschrieben, aber ich habe es einfach nicht geschafft. Es ist alles so... Ich weiß nicht. Schwer und traurig? Ich bin es auf jeden Fall. Traurig, meine ich."
+            "de": "Ich weiß, ich bin etwas spät und gern hätte ich dir auch schon früher geschrieben, aber ich habe es einfach nicht geschafft. Es ist alles so… Ich weiß nicht. Schwer und traurig? Ich bin es auf jeden Fall. Traurig, meine ich."
         },
         {
             "styles": [
                 "diaryEntry",
                 "handwritingLuci"
             ],
-            "de": "Früher habe ich mich immer sehr auf Weihnachten gefreut, weil es mit deinen Eltern immer unheimlich schön gewesen ist. Seit du fort bist, kommen mir die Tage nur noch dunkler und einsamer vor. Kann ich denn noch einsamer sein? Ich bin doch so schon immer allein und... Egal."
+            "de": "Früher habe ich mich immer sehr auf Weihnachten gefreut, weil es mit deinen Eltern immer unheimlich schön gewesen ist. Seit du fort bist, kommen mir die Tage nur noch dunkler und einsamer vor. Kann ich denn noch einsamer sein? Ich bin doch so schon immer allein und… Egal."
         },
         {
             "styles": [
@@ -483,7 +483,7 @@
                 "diaryEntry",
                 "handwritingLuci"
             ],
-            "de": "Sie machen das mit Absicht, oder? Sie machen die Wartezimmer beim Arzt mit Absicht so klein und lassen die Menschen dann so lange wie möglich warten, damit sie... Ich weiß gar nicht. Weil sie nicht wollen, dass sie wiederkommen?"
+            "de": "Sie machen das mit Absicht, oder? Sie machen die Wartezimmer beim Arzt mit Absicht so klein und lassen die Menschen dann so lange wie möglich warten, damit sie… Ich weiß gar nicht. Weil sie nicht wollen, dass sie wiederkommen?"
         },
         {
             "styles": [
@@ -497,7 +497,7 @@
                 "diaryEntry",
                 "handwritingLuci"
             ],
-            "de": "Als wir dann endlich reindurften, habe ich mich in eine Ecke gesetzt, nachdem ich mich angemeldet habe, und ein Comic gelesen. Ich habe es zumindest versucht, aber all diese Stimmen und Geräusche... Ich habe mich einfach nicht konzentrieren können und ich habe mich so unwohlgefühlt. Ich bin aber stark geblieben, weil ich so große Angst habe, dass da was Schlimmes mit meinem Bauch ist, aber es hat so lange gedauert und es war wieder so schwer zu ertragen."
+            "de": "Als wir dann endlich reindurften, habe ich mich in eine Ecke gesetzt, nachdem ich mich angemeldet habe, und ein Comic gelesen. Ich habe es zumindest versucht, aber all diese Stimmen und Geräusche… Ich habe mich einfach nicht konzentrieren können und ich habe mich so unwohlgefühlt. Ich bin aber stark geblieben, weil ich so große Angst habe, dass da was Schlimmes mit meinem Bauch ist, aber es hat so lange gedauert und es war wieder so schwer zu ertragen."
         },
         {
             "styles": [
@@ -549,7 +549,8 @@
         },
         {
             "styles": [
-                "text"
+                "diaryEntry",
+                "handwritingLuci"
             ],
             "de": "Es ist jetzt einen Monat her. Einen Monat nehme ich immer brav morgens und abends die Tabletten, aber noch immer tut mir mein Bauch weh. Vor allem, wenn ich etwas gegessen habe. Ich würde dich ja fragen, was ich machen soll, aber ich kann es mir denken. Die Sache ist nur, dass ich nicht nochmal in dieses Wartezimmer will. Oder in irgendein anderes. Ich will einfach nicht, dass da all die Menschen sind. Ich halte es nicht aus. Und ja, ich weiß, dass es dumm ist, aber ich werde einfach hoffen, dass es von allein wieder weggeht. Oder einfach nicht schlimmer wird. Oder dass es schnell geht, wenn es denn so sein muss. Vielleicht esse ich auch einfach nicht mehr so viel, auch wenn das sicher keine gute Idee ist."
         },
@@ -572,7 +573,7 @@
                 "diaryEntry",
                 "handwritingLuci"
             ],
-            "de": "Weil das aber nicht so ist, werde ich versuchen, noch etwas zu lernen, auch wenn es nichts bringen wird. Das Zeug, das wir in Mathe machen... Ich weiß einfach nicht, was mir das bringen soll. Ich hoffe, das ist bald alles zu Ende. Du bist ja mittlerweile schon fertig mit der Schule, nicht? Ob du dort, wo du jetzt bist, an ein College gehst? Du hast damals nie darüber gesprochen. Ob du es überhaupt willst? Und wenn ja, könntet ihr dafür aufkommen?"
+            "de": "Weil das aber nicht so ist, werde ich versuchen, noch etwas zu lernen, auch wenn es nichts bringen wird. Das Zeug, das wir in Mathe machen… Ich weiß einfach nicht, was mir das bringen soll. Ich hoffe, das ist bald alles zu Ende. Du bist ja mittlerweile schon fertig mit der Schule, nicht? Ob du dort, wo du jetzt bist, an ein College gehst? Du hast damals nie darüber gesprochen. Ob du es überhaupt willst? Und wenn ja, könntet ihr dafür aufkommen?"
         },
         {
             "styles": [
@@ -2458,7 +2459,7 @@
                 "letter",
                 "handwritingYearBook"
             ],
-            "de": "Lucienne Delilah war die kleine weinerliche Emo-Schlampe, die es offenbar an jeder Schule geben muss, und wie all ihre traurigen Freunde hat sie geglaubt, uns zwingen zu können, mit ihr befreundet zu sein, indem sie sich in eine Ecke hockt und heult oder sich die Arme aufschneidet. Sie war falsch, untalentiert und hat trotzdem immer geglaubt, was Besseres zu sein."
+            "de": "Lucienne Delilah war die kleine weinerliche Emo-Schlampe, die es offenbar an jeder Schule geben muss, und wie all ihre traurigen Zwillinge hat sie geglaubt, uns zwingen zu können, mit ihr befreundet zu sein, indem sie sich in eine Ecke hockt und heult oder sich die Arme aufschneidet. Sie war falsch, untalentiert und hat trotzdem immer geglaubt, was Besseres zu sein."
         },
         {
             "styles": [
@@ -2639,6 +2640,12 @@
             "styles": [
                 "text"
             ],
+            "de": "Das überforderte mich ein wenig. „Willst du nicht lieber noch bleiben? Jenna und Emily würden sich bestimmt…“"
+        },
+        {
+            "styles": [
+                "text"
+            ],
             "de": "Sie unterbrach mich sacht. „Jenna und Emily haben Familien, die sie lieben. Und mehr als genug andere Freunde.“ Sie reichte mir ihr Jahrbuch. „Wir haben uns, nicht?“"
         },
         {
@@ -2699,7 +2706,7 @@
             "styles": [
                 "text"
             ],
-            "de": "Groß und erwartungsvoll sah sie mich an. „Das wäre unheimlich schön. Außerdem… habe ich gehört, dass jemand ganz bestimmt nicht da sein wird.“ Sie grinste fast etwas schelmisch und legte die dünne Robe ab, die ich ebenfalls einsteckte."
+            "de": "Groß und erwartungsvoll sah sie mich an. „Das wäre unheimlich schön! Außerdem… habe ich gehört, dass jemand ganz bestimmt nicht da sein wird.“ Sie grinste fast etwas schelmisch und legte die dünne Robe ab, die ich ebenfalls einsteckte."
         },
         {
             "styles": [
@@ -4313,7 +4320,7 @@
                 "letter",
                 "handwritingKathy"
             ],
-            "de": "Ich hoffe, du findest das Licht, Luci. In welcher Weise oder Welt auch immer."
+            "de": "Ich hoffe, du findest das Licht, Luci. In welcher Weise oder Welt auch immer es auf dich warten mag."
         },
         {
             "styles": [
