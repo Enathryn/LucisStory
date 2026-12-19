@@ -63,7 +63,7 @@ const {contentID, title, description, navPath, language, paragraphs, kind, schem
 
 
     {paragraphs.map((item, index) => {
-
+        var isHandwriting = false;
         var styles = item.styles.join(" ");
         const id = kind + "_" + contentID + "_" + index;
 
@@ -80,7 +80,9 @@ const {contentID, title, description, navPath, language, paragraphs, kind, schem
             textContent = addAddendumLinks(textContent);
         }
 
-        textContent = styleTheText(textContent);
+        if (styles.includes("handwriting")) isHandwriting = true;
+
+        textContent = styleTheText(textContent, isHandwriting);
         
         // KIND PROCESSING
 

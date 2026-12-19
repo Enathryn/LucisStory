@@ -13,15 +13,6 @@
     top: 0;
 }
 
-#footer {
-    bottom: 0;
-}
-
-#footer-text {
-    font-size: var(--smallFontSize);
-    color: var(--normalText);
-}
-
 #outerContainer {
     display: grid;
     grid-template-columns: 1fr 40% 1fr;
@@ -105,4 +96,14 @@
     grid-column: 3;
     justify-self: start;
     height: 80%;
+}
+
+#footer {
+    bottom: 0;
+    overflow: hidden;
+}
+
+#footer-text {
+    font-size: var(--smallFontSize);
+    color: var(--normalText);
 }

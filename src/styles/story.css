@@ -230,6 +230,12 @@ p:has(.messageReceived) {
     color: black;
 }
 
+.ellipsis {
+  white-space: nowrap;
+}
+
+
+
 /* IMAGES */
 
 .chapterImage {

@@ -1,4 +1,4 @@
-export function styleTheText(text: string) {
+export function styleTheText(text: string, isHandwriting: boolean) {
     text = text.replace(/(„.*?“)/g, '<span class="speech">$1</span>');
     text = text.replace(/(“.*?”)/g, '<span class="speech">$1</span>');
     
@@ -9,6 +9,8 @@ export function styleTheText(text: string) {
     text = text.replace(/\[no\](.*?)\[\/no\]/g, '<br><span class="messageOwn">$1</span>');
     text = text.replace(/\[nhr\](.*?)\[\/nhr\]/g, '<span class="messageHeadReceived">$1</span>');
     text = text.replace(/\[nr\](.*?)\[\/nr\]/g, '<br><span class="messageReceived">$1</span>');
+
+    if (isHandwriting) text = text.replace('…', '<span class="ellipsis">...</span>');
 
     return text;
 }
