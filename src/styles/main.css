@@ -26,6 +26,8 @@
 
 * {
     transition: color var(--transitionTime), background-color var(--transitionTime), transform var(--transitionTime), font-size var(--transitionTime);
+    scrollbar-width: thin;
+    scrollbar-color: var(--normalText) transparent;
 }
 
 
